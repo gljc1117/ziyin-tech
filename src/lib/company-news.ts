@@ -1,3 +1,4 @@
+import { SI_MULTI_SITE_MODEL_DELIVERY } from "./si-multi-site-model-delivery";
 import { MANAGERIAL_EXPERTISE_JUDGMENT_BOUNDARIES } from "./managerial-expertise-judgment-boundaries";
 import { ZIYIN_CHUNYU_ROADSHOW } from "./ziyin-chunyu-roadshow";
 import { CALCAI_FRAGMENT_SEAM_VALIDATION_METHOD } from "./calcai-fragment-seam-validation-method-20261121";
@@ -151,6 +152,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  SI_MULTI_SITE_MODEL_DELIVERY,
   ZIYIN_CHUNYU_ROADSHOW,
   CALCAI_FRAGMENT_SEAM_VALIDATION_METHOD,
   CALCAI_MULTI_AGENT_REDUCTION_FOUR_ROUNDS,
