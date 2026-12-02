@@ -56,6 +56,7 @@ import { CT_FOUNDATION_MODELS_MEDICAL_ENGINEERING } from "./ct-foundation-models
 import { MEDICAL_3D_PRINTING_PRICING_POLICIES } from "./medical-3d-printing-pricing-policies";
 import { IMAGING_TO_IMPLANT_POROUS_TITANIUM } from "./imaging-to-implant-porous-titanium";
 import { AI_TRUST_VERIFIABLE_COLLABORATION } from "./ai-trust-verifiable-collaboration";
+import { HARNESS_ORCHESTRATION_MEDICAL_IMAGING } from "./harness-orchestration-medical-imaging-20261202";
 import { CHOICES_ORGANIZATIONAL_GROWTH } from "./choices-organizational-growth";
 import { AI_WORKFLOW_ORGANIZATIONAL_COLLABORATION } from "./ai-workflow-organizational-collaboration";
 import { ONE_PAGE_HOSPITAL_MARKET_RESEARCH } from "./one-page-hospital-market-research";
@@ -154,6 +155,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  HARNESS_ORCHESTRATION_MEDICAL_IMAGING,
   SI_MULTI_SITE_MODEL_DELIVERY,
   ZIYIN_CHUNYU_ROADSHOW,
   CALCAI_FRAGMENT_SEAM_VALIDATION_METHOD,

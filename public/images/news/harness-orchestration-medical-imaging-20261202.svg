@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a4a"/>
+      <stop offset="1" stop-color="#0e4d7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="80" y="150" font-family="sans-serif" font-size="56" font-weight="700" fill="#ffffff">运行框架与流程编排之辨</text>
+  <text x="80" y="215" font-family="sans-serif" font-size="30" fill="#bcd8ef">医学影像智能体的五层架构 · 子殷实践</text>
+  <g font-family="sans-serif" font-size="26" fill="#eaf4fc">
+    <rect x="80" y="290" width="1040" height="58" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="105" y="328">Model 模型层 · 推理、理解、识别、生成</text>
+    <rect x="80" y="362" width="1040" height="58" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="105" y="400">Harness 运行框架 · 工具、上下文、权限、执行与反馈</text>
+    <rect x="80" y="434" width="1040" height="58" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="105" y="472">Orchestration 编排层 · 任务、依赖、状态、异常处理</text>
+    <rect x="80" y="506" width="1040" height="58" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="105" y="544">Memory 记忆层 · 经验、决策、事实及证据</text>
+  </g>
+  <text x="80" y="650" font-family="sans-serif" font-size="24" fill="#9fc3e2">子殷科技 · 学术观点 · 2026年12月2日</text>
+</svg>
