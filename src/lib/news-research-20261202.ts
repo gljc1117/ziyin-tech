@@ -459,7 +459,7 @@ export const NEWS_RESEARCH_20261202: CompanyNewsArticle[] = [
     "category": "临床案例",
     "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为三维重建模型渲染图；内容为医学工程技术交流，不构成诊疗建议。",
     "eventDate": "2026-12-01",
-    "dateLabel": "2026年12月1日 · 子殷科技 · 临床案例",
+    "dateLabel": "2026年12月1日 · 陈倩 · 子殷科技 · 临床案例",
     "sourcePublishedAt": "2026-12-01",
     id: "distal-femur-virtual-reduction-20261202",
     title: "股骨远端骨折三维重建与虚拟复位规划一例",
