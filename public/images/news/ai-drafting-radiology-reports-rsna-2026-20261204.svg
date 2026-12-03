@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2748"/>
+      <stop offset="1" stop-color="#0e4d64"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="70" y="105" font-family="sans-serif" font-size="42" font-weight="bold" fill="#ffffff">AI 起草放射报告成 RSNA 最热话题</text>
+  <text x="70" y="160" font-family="sans-serif" font-size="27" fill="#bcd9e8">三家公司获突破性认定，FDA 说管法还没定</text>
+  <g font-family="sans-serif">
+    <rect x="150" y="225" width="900" height="72" rx="10" fill="#123f63" stroke="#7fb6cf" stroke-width="2"/>
+    <text x="190" y="272" font-size="26" font-weight="bold" fill="#ffffff">Harrison.ai 获突破性认定，试点报告时间缩短 49%</text>
+    <rect x="150" y="320" width="900" height="72" rx="10" fill="#123f63" stroke="#7fb6cf" stroke-width="2"/>
+    <text x="190" y="367" font-size="26" font-weight="bold" fill="#ffffff">Mosaic 视觉语言模型：胸片草稿 91% 完全无错</text>
+    <rect x="150" y="415" width="900" height="72" rx="10" fill="#123f63" stroke="#7fb6cf" stroke-width="2"/>
+    <text x="190" y="462" font-size="26" font-weight="bold" fill="#ffffff">放射科占 FDA 已授权 1,614 款 AI 器械的 76%</text>
+  </g>
+  <text x="70" y="565" font-family="sans-serif" font-size="22" fill="#bcd9e8">子殷科技 · 研究述评与方法探索 · 2026年12月3日</text>
+</svg>
