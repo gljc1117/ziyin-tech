@@ -1,3 +1,4 @@
+import { CALCAI_CORRESPONDENCE_IDENTIFIABILITY } from "./calcai-correspondence-identifiability-20261207";
 import { CHCOMCT_SI_AUTONOMOUS_AGENT_PLATFORM } from "./chcomct-si-autonomous-medical-engineering-agent-20261202";
 import { SI_MULTI_SITE_MODEL_DELIVERY } from "./si-multi-site-model-delivery";
 import { MANAGERIAL_EXPERTISE_JUDGMENT_BOUNDARIES } from "./managerial-expertise-judgment-boundaries";
@@ -161,6 +162,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  CALCAI_CORRESPONDENCE_IDENTIFIABILITY,
   CHCOMCT_SI_AUTONOMOUS_AGENT_PLATFORM,
   HARNESS_ORCHESTRATION_MEDICAL_IMAGING,
   SI_MULTI_SITE_MODEL_DELIVERY,
