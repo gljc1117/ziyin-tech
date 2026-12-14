@@ -49,6 +49,7 @@ import { NEWS_RESEARCH_20261208 } from "./news-research-20261208";
 import { NEWS_RESEARCH_20261209 } from "./news-research-20261209";
 import { NEWS_RESEARCH_20261210 } from "./news-research-20261210";
 import { NEWS_RESEARCH_20261214 } from "./news-research-20261214";
+import { XIAOGAN_PELVIS_3D_PRINTING } from "./xiaogan-pelvis-3d-printing-20261214";
 import { NEWS_RESEARCH_20261213 } from "./news-research-20261213";
 import { NEWS_RESEARCH_20261212 } from "./news-research-20261212";
 import { NEWS_RESEARCH_20261211 } from "./news-research-20261211";
@@ -169,6 +170,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  XIAOGAN_PELVIS_3D_PRINTING,
   CALCAI_CORRESPONDENCE_IDENTIFIABILITY,
   CHCOMCT_SI_AUTONOMOUS_AGENT_PLATFORM,
   HARNESS_ORCHESTRATION_MEDICAL_IMAGING,
