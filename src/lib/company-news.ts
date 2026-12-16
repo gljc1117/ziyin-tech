@@ -1,3 +1,4 @@
+import { MEDICAL_ENGINEERING_KNEE_01 } from "./yuxiutongxin-medical-engineering-knee-01-20261216";
 import { CALCAI_CORRESPONDENCE_IDENTIFIABILITY } from "./calcai-correspondence-identifiability-20261207";
 import { CHCOMCT_SI_AUTONOMOUS_AGENT_PLATFORM } from "./chcomct-si-autonomous-medical-engineering-agent-20261202";
 import { SI_MULTI_SITE_MODEL_DELIVERY } from "./si-multi-site-model-delivery";
@@ -173,6 +174,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  MEDICAL_ENGINEERING_KNEE_01,
   XIAOGAN_PELVIS_SURGERY,
   XIAOGAN_PELVIS_3D_PRINTING,
   CALCAI_CORRESPONDENCE_IDENTIFIABILITY,
