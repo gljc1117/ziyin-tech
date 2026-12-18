@@ -688,4 +688,205 @@ export const NEWS_RESEARCH_20261219: CompanyNewsArticle[] = [
 }
 ]
 },
+{
+  "category": "临床案例",
+  "numberedReferences": true,
+  "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+  "eventDate": "2026-12-17",
+  "dateLabel": "2026年12月19日 · 臧文旭 · 子殷科技 · 临床案例",
+  "sourcePublishedAt": "2026-12-19",
+  "id": "left-coracoid-fracture-guide-3d-20261219",
+  "title": "左侧肩胛骨喙突骨折：虚拟复位与螺钉定位导板设计一例",
+  "sourceTitle": "左侧肩胛骨喙突骨折：虚拟复位与螺钉定位导板设计一例",
+  "summary": "58 岁男性左肩胛骨喙突骨折一例。基于薄层 CT 数据完成肩胛骨、锁骨及肱骨近端三维重建，将喙突骨折块单独着色，明确骨折线走行与移位方向；在数字化平台上进行虚拟复位，恢复喙突解剖形态及喙锁韧带附着处的对位关系。以复位后模型为基准设计喙突螺钉定位导板，使其与喙突表面及肩胛骨上缘骨性标志贴合，预设导向孔及克氏针固定孔，并标定进针角度与深度：导针从导板口最深可进入 64.93 mm、从骨骼表面最深可进入 54.81 mm，两枚固定克氏针深度与导针、克氏针口径均已标定。本例为单病例技术应用记录；原始记录未明确给出骨折分型归属与随访结果，文中已标注缺项；病例信息已经脱敏处理。",
+  "referenceNote": "资料核验截至2026年12月18日。年龄、性别、骨折部位、导板参数与模型所见来自病例总结文档；骨折分型归属（Ogawa/Eyres）、致伤机制、合并损伤与随访结果原始记录未提供，文中标注缺项，未作推测性填充。总结文档中两张导板图带患者姓名缩写刻字，已剔除不予刊用，相关深度与口径数值以文字表格呈现；参考文献出处与 DOI 已逐条核对。",
+  "cover": {
+    "url": "/images/news/left-coracoid-fracture-guide-3d-20261219.svg",
+    "width": 1200,
+    "height": 630,
+    "alt": "原创示意：左侧肩胛骨喙突骨折：虚拟复位与螺钉定位导板设计一例。图示为本文框架。"
+  },
+  "gallery": [
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-ct-coronal.png",
+      "width": 795,
+      "height": 750,
+      "alt": "图 1　CT 冠状位切面：左侧肩胛骨喙突骨折处断层影像"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-ct-axial.png",
+      "width": 761,
+      "height": 660,
+      "alt": "图 2　CT 轴状位切面：喙突骨折块与肩关节对应关系可见"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-ct-sagittal.png",
+      "width": 462,
+      "height": 471,
+      "alt": "图 3　CT 矢状位切面：喙突骨折线走行可见"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-model-front.png",
+      "width": 603,
+      "height": 582,
+      "alt": "图 4　三维模型（主视图）：肩胛骨、锁骨、肱骨近端分区着色，喙突骨折块单独着色"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-model-left.png",
+      "width": 618,
+      "height": 597,
+      "alt": "图 5　三维模型（左视图）：喙突骨折块移位方向可见"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-model-back.png",
+      "width": 591,
+      "height": 585,
+      "alt": "图 6　三维模型（后视图）：肩胛骨整体形态与喙突位置"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-reduction-compare.png",
+      "width": 999,
+      "height": 1002,
+      "alt": "图 7　虚拟复位前后模型对比：复位后喙突解剖形态恢复"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-guide.png",
+      "width": 933,
+      "height": 876,
+      "alt": "图 8　螺钉定位导板整体设计：导板与喙突表面及肩胛骨上缘贴合"
+    },
+    {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-guide-depth.png",
+      "width": 744,
+      "height": 744,
+      "alt": "图 9　导针深度标定：从导板口最深 64.93 mm、从骨骼表面最深 54.81 mm"
+    }
+  ],
+  "status": "approved",
+  "sections": [
+    {
+      "heading": "病例要点",
+      "paragraphs": [
+        "58 岁男性，左肩胛骨喙突骨折。完成三维重建与虚拟复位，并以复位后模型为基准设计喙突螺钉定位导板，标定导针与固定克氏针的深度和口径。"
+      ]
+    },
+    {
+      "heading": "一、病例与难点",
+      "paragraphs": [
+        "本例为 58 岁男性左肩胛骨喙突骨折。喙突是喙锁韧带与联合腱的附着点，骨折块小、位置深，周围有神经血管走行；二维断层图像对骨折线走行、骨块移位方向与韧带附着处对位关系的呈现有限（图 1–图 3），螺钉置入的角度与深度规划是难点。原始记录未提供致伤机制、骨折分型归属与合并损伤情况，文中标注缺项。"
+      ]
+    },
+    {
+      "heading": "二、三维重建与术前规划",
+      "paragraphs": [
+        "基于薄层 CT 数据完成肩胛骨、锁骨及肱骨近端三维重建，将喙突骨折块单独着色，明确骨折线走行与移位方向（图 4–图 6）；在数字化平台上进行虚拟复位，恢复喙突解剖形态及喙锁韧带附着处的对位关系（图 7）。以复位后模型为基准设计喙突螺钉定位导板，使其与喙突表面及肩胛骨上缘骨性标志贴合，预设导向孔及克氏针固定孔，并标定进针角度与深度（图 8、图 9）：导针从导板口最深可进入 64.93 mm、从骨骼表面最深可进入 54.81 mm；1 号（左侧）克氏针从导板口最深可进入 15.83 mm、从骨骼表面最深可进入 10.01 mm，2 号（右侧）克氏针分别为 15.57 mm 与 9.27 mm；导针口径 1.20 mm（用 1.0 mm 导针），固定克氏针口径 1.70 mm（用 1.5 mm 克氏针）。术中导板就位后经导向孔置入克氏针与螺钉，设计意图在于减少反复透视与软组织剥离，并降低喙突周围神经血管损伤的风险；实际手术与随访结果原始记录未提供，不作疗效断言。"
+      ]
+    },
+    {
+      "heading": "讨论",
+      "paragraphs": [
+        "喙突骨折相对少见，治疗指征与固定方式尚无统一共识，移位明显或合并肩胛带悬吊复合体损伤者多考虑手术固定，空心螺钉是常用方式[1]；系统综述提示，Ogawa I 型合并多处悬吊复合体损伤者可考虑手术，其余类型保守治疗多可获得良好结果[2]。本例的技术路径是把虚拟复位与导板设计连成一条链：先恢复喙突形态，再以复位模型反推导板贴合面与进针参数，并把深度、口径标定到毫米级。其局限在于单病例设计记录，无分型归属、术中实际应用情况与随访结果，导板贴合精度与临床获益尚待实际应用验证。"
+      ]
+    },
+    {
+      "heading": "声明",
+      "paragraphs": [
+        "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+      ]
+    }
+  ],
+  "sectionTables": {
+    "病例要点": {
+      "caption": "病例要点",
+      "columns": [
+        "项目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "年龄/性别",
+          "58 岁 / 男性"
+        ],
+        [
+          "部位",
+          "左侧肩胛骨喙突"
+        ],
+        [
+          "技术路径",
+          "三维重建＋虚拟复位＋螺钉定位导板设计"
+        ],
+        [
+          "缺项",
+          "分型归属、致伤机制、合并损伤、随访"
+        ]
+      ]
+    },
+    "二、三维重建与术前规划": {
+      "caption": "表 1　导板标定参数（设计标定值，非术中实测）",
+      "columns": [
+        "项目",
+        "标定值"
+      ],
+      "rows": [
+        [
+          "导针深度（导板口/骨面）",
+          "64.93 mm / 54.81 mm"
+        ],
+        [
+          "1 号克氏针深度（导板口/骨面）",
+          "15.83 mm / 10.01 mm"
+        ],
+        [
+          "2 号克氏针深度（导板口/骨面）",
+          "15.57 mm / 9.27 mm"
+        ],
+        [
+          "导针口径",
+          "1.20 mm（用 1.0 mm 导针）"
+        ],
+        [
+          "固定克氏针口径",
+          "1.70 mm（用 1.5 mm 克氏针）"
+        ]
+      ]
+    }
+  },
+  "sectionImages": {
+    "一、病例与难点": {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-ct-coronal.png",
+      "width": 795,
+      "height": 750,
+      "alt": "图 1　CT 冠状位切面：左侧肩胛骨喙突骨折处断层影像"
+    },
+    "二、三维重建与术前规划": {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-model-front.png",
+      "width": 603,
+      "height": 582,
+      "alt": "图 4　三维模型（主视图）：肩胛骨、锁骨、肱骨近端分区着色，喙突骨折块单独着色"
+    },
+    "讨论": {
+      "url": "/images/news/left-coracoid-fracture-guide-3d-20261219-guide.png",
+      "width": 933,
+      "height": 876,
+      "alt": "图 8　螺钉定位导板整体设计：导板与喙突表面及肩胛骨上缘贴合"
+    }
+  },
+  "references": [
+    {
+      "title": "Fractures of the Coracoid Process: Evaluation, Management, and Outcomes. J Am Acad Orthop Surg. 2020;28(16):e706-e715. DOI: 10.5435/JAAOS-D-19-00148",
+      "url": "https://doi.org/10.5435/JAAOS-D-19-00148",
+      "verification": "search_summary"
+    },
+    {
+      "title": "Treatment of Coracoid Process Fractures: A Systematic Review. Arch Orthop Trauma Surg. 2020. DOI: 10.1007/s00402-020-03496-2",
+      "url": "https://doi.org/10.1007/s00402-020-03496-2",
+      "verification": "search_summary"
+    },
+    {
+      "title": "Meta-Analysis of 3D Printing Applications in Traumatic Fractures. Front Surg. 2021;8:696391. DOI: 10.3389/fsurg.2021.696391",
+      "url": "https://doi.org/10.3389/fsurg.2021.696391",
+      "verification": "search_summary"
+    }
+  ]
+}
 ];
