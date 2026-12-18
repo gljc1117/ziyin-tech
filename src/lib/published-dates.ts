@@ -91,6 +91,7 @@ export const PUBLISHED_DATES: Record<string, string> = {
   "grassland-talent-08-specialty-database-knowledge-graph-medical-llm-20260927": "2026-09-27",
   "grassland-talent-09-medical-engineering-competency-training-20260927": "2026-09-27",
   "guangyuan-chaotian-3d-printing-center-visit-20260929": "2026-09-29",
+  "guangyuan-first-hospital-center-launch-20261217": "2026-12-18",
   "henan-tcm-3d-printing-coordination-20260928": "2026-09-29",
   "henan-tcm-3d-printing-service-2026": "2026-09-06",
   "henan-tcm-center-operation-20261112": "2026-11-12",
