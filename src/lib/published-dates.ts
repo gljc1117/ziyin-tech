@@ -222,6 +222,7 @@ export const PUBLISHED_DATES: Record<string, string> = {
   "xiaogan-respiratory-meeting-3d-guide-20261114": "2026-11-14",
   "xiaogan-smart-medicine-research-20260820": "2026-09-13",
   "xiaogan-urology-department-exchange-20260910": "2026-09-29",
+  "xinxiang-3d-printing-alliance-20261208": "2026-12-18",
   "ziyin-intelligence-rag-memory-research-20261005": "2026-10-05",
   "ziyin-xinxiang-university-recruitment-20261114": "2026-11-14",
 };
