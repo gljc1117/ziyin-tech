@@ -1,3 +1,4 @@
+import { XINXIANG_3D_PRINTING_ALLIANCE_20261208 } from "./xinxiang-3d-printing-alliance-20261208";
 import { MEDICAL_ENGINEERING_TIBIAL_PLATEAU_02 } from "./yuxiutongxin-medical-engineering-tibial-plateau-02-20261218";
 import { MEDICAL_ENGINEERING_KNEE_01 } from "./yuxiutongxin-medical-engineering-knee-01-20261216";
 import { CALCAI_CORRESPONDENCE_IDENTIFIABILITY } from "./calcai-correspondence-identifiability-20261207";
@@ -177,6 +178,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  XINXIANG_3D_PRINTING_ALLIANCE_20261208,
   MEDICAL_ENGINEERING_TIBIAL_PLATEAU_02,
   MEDICAL_ENGINEERING_KNEE_01,
   XIAOGAN_PELVIS_SURGERY,
