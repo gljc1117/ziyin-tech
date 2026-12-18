@@ -31,12 +31,6 @@ export const TIANJIN_HOSPITAL_SPINE_WARD1_20261216: CompanyNewsArticle = {
     },
   ],
   sectionImages: {
-    "让医学信息具象化：从二维影像到实体模型的四步闭环": {
-      url: "/images/news/tianjin-hospital-spine-ward1-20261216/presentation.jpg",
-      alt: "科室会现场展示“医学信息具象化”理念及CT/MRI影像数据至术前预演的四步3D打印服务流程",
-      width: 1280,
-      height: 1280,
-    },
     "聚焦脊柱外科特点，赋能术前规划与医患沟通": {
       url: "/images/news/tianjin-hospital-spine-ward1-20261216/discussion.jpg",
       alt: "天津市天津医院脊柱外科一病区医护团队在科室会现场听取医学3D打印技术服务介绍并交流",
