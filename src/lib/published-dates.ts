@@ -198,6 +198,7 @@ export const PUBLISHED_DATES: Record<string, string> = {
   "thermoplastic-mask": "2026-09-26",
   "tianjin-fifth-center-orthopedics-3d-printing-20260929": "2026-09-29",
   "tianjin-hospital-3d-printing-operation-20261112": "2026-11-12",
+  "tianjin-hospital-spine-ward1-20261216": "2026-12-18",
   "transfer": "2026-09-23",
   "tripartite-specialty-database-education-20261009": "2026-10-09",
   "understanding-deep-learning-medical-engineering-20260926": "2026-09-26",
