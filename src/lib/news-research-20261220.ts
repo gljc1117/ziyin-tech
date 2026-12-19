@@ -699,5 +699,184 @@ export const NEWS_RESEARCH_20261220: CompanyNewsArticle[] = [
 "summary": "2026年12月19日读卖新闻报道，广岛大学医院等团队12月18日宣布开发牙周炎缺损再生疗法：培养间充质干细胞，用九州大学背景医疗企业Cyfuse开发的生物3D打印机把细胞堆叠成约1毫米细胞团，移植到牙槽骨与牙周韧带缺损处。大鼠实验中，骨髓干细胞细胞团移植到口腔后1至2个月内变成牙槽骨与牙周韧带组织并定着，未变成其他组织；更易取材的脂肪来源干细胞确认同等效果，团队计划用患者腹部脂肪组织制作细胞团，目标两三年内启动用患者自身细胞的临床研究。教授称不用人工材料、只用患者自身细胞治疗牙周炎可能是世界首次尝试。须注意：目前仍是大鼠阶段，两三年内启动临床研究是团队目标，不是已获批时间表。",
 "title": "不用人工材料、只用自身细胞：广岛生物3D打印干细胞团修复牙周组织，大鼠阶段目标两三年内临床研究"
 
+},
+{
+  "category": "临床案例",
+  "numberedReferences": true,
+  "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+  "eventDate": "2026-12-16",
+  "dateLabel": "2026年12月20日 · 陈倩 · 子殷科技 · 临床案例",
+  "sourcePublishedAt": "2026-12-20",
+  "id": "right-proximal-humerus-fracture-3d-20261220",
+  "title": "右侧肱骨近端骨折：肱骨头与大小结节移位的三维重建与虚拟复位一例",
+  "sourceTitle": "右侧肱骨近端骨折：肱骨头与大小结节移位的三维重建与虚拟复位一例",
+  "summary": "89 岁男性右侧肱骨近端骨折一例。基于薄层 CT 影像完成骨骼三维重建与虚拟复位，立体还原肱骨头、大小结节及肱骨干骨折块的空间移位关系，清晰呈现骨折损伤构型，辅助临床完成骨折分型判定。相较于传统二维断层图像，三维可视化可直观判断骨折移位方向与关节面受累范围，并在虚拟环境中模拟复位过程、评估复位难度，为医生制定个体化手术方案提供形态参考，立体模型也便于向患者及家属讲解损伤情况与手术思路。本例为单病例技术应用记录；原始记录未明确给出骨折分型归属、关键测量值与拟行术式，文中已标注缺项；病例信息已经脱敏处理。",
+  "referenceNote": "资料核验截至2026年12月18日。年龄、性别、骨折部位与模型所见来自病例总结文档；骨折分型归属（Neer/AO）、致伤机制、关键测量值（骨块移位距离、颈干角等）、拟行术式与随访结果原始记录未提供，文中标注缺项，未作推测性填充；参考文献出处与 DOI 已逐条核对。",
+  "cover": {
+    "url": "/images/news/right-proximal-humerus-fracture-3d-20261220.svg",
+    "width": 1200,
+    "height": 630,
+    "alt": "原创示意：右侧肱骨近端骨折：肱骨头与大小结节移位的三维重建与虚拟复位一例。图示为本文框架。"
+  },
+  "gallery": [
+    {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-ct-coronal.png",
+      "width": 546,
+      "height": 407,
+      "alt": "图 1　CT 冠状位切面：右侧肱骨近端骨折，肱骨头与结节部骨折线可见"
+    },
+    {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-ct-axial.png",
+      "width": 482,
+      "height": 352,
+      "alt": "图 2　CT 轴状位切面：右侧肱骨近端骨折区域断层影像"
+    },
+    {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-ct-sagittal.png",
+      "width": 525,
+      "height": 410,
+      "alt": "图 3　CT 矢状位切面：右侧肱骨头与肱骨干骨折移位可见"
+    },
+    {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-model-before.png",
+      "width": 563,
+      "height": 657,
+      "alt": "图 4　三维重建视图：肱骨头、大小结节与肱骨干分区着色，骨块移位关系可见"
+    },
+    {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-model-reduced.png",
+      "width": 447,
+      "height": 634,
+      "alt": "图 5　模拟复位视图：虚拟复位后肱骨头与结节部对位恢复"
+    }
+  ],
+  "status": "approved",
+  "sections": [
+    {
+      "heading": "病例要点",
+      "paragraphs": [
+        "89 岁男性，右侧肱骨近端骨折。基于薄层 CT 完成三维重建与虚拟复位，呈现肱骨头、大小结节及肱骨干骨折块的空间移位关系。"
+      ]
+    },
+    {
+      "heading": "一、病例与难点",
+      "paragraphs": [
+        "本例为 89 岁男性右侧肱骨近端骨折。肱骨近端由肱骨头、大小结节与肱骨干构成，骨折后各骨块受肌腱牵拉移位方向不一，二维断层图像难以完整呈现骨块的空间位置与关节面受累范围，分型判定与复位难度评估存在局限（图 1–图 3）。原始记录未提供致伤机制与骨折分型归属，文中标注缺项。"
+      ]
+    },
+    {
+      "heading": "二、三维重建与术前规划",
+      "paragraphs": [
+        "基于薄层 CT 影像完成骨骼三维重建，将肱骨头、大小结节及肱骨干骨折块分区着色，立体还原各骨块的空间移位关系，清晰呈现骨折损伤构型，辅助临床完成骨折分型判定（图 4）。模型可旋转观察，直观判断骨折移位方向与关节面受累范围。"
+      ]
+    },
+    {
+      "heading": "三、虚拟复位规划",
+      "paragraphs": [
+        "在虚拟环境中模拟复位过程，将移位的结节部骨块与肱骨头复位至解剖位置（图 5），评估复位难度与骨块对位关系，为医生制定个体化手术方案提供形态参考。原始记录未提供拟行术式与内固定选择，文中标注缺项，不作推测。"
+      ]
+    },
+    {
+      "heading": "讨论",
+      "paragraphs": [
+        "肱骨近端骨折在高龄人群中常见，骨块移位构型直接影响分型与治疗决策。文献综述指出，三维影像与打印技术在肱骨近端骨折中主要用于术前规划与诊断支持，有助于呈现移位骨块的空间关系[1]；针对复杂肱骨近端骨折的术前规划技术综述亦认为，计算机辅助虚拟手术与三维打印可改善规划质量[2]。本例的价值在于以分区着色模型与虚拟复位呈现骨块构型；其局限同样明确：单病例记录，无分型归属、关键测量值、术式与随访结果，不能据此推断疗效。"
+      ]
+    },
+    {
+      "heading": "声明",
+      "paragraphs": [
+        "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+      ]
+    }
+  ],
+  "sectionTables": {
+    "病例要点": {
+      "caption": "病例要点",
+      "columns": [
+        "项目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "年龄/性别",
+          "89 岁 / 男性"
+        ],
+        [
+          "部位",
+          "右侧肱骨近端"
+        ],
+        [
+          "技术路径",
+          "薄层 CT 三维重建＋虚拟复位"
+        ],
+        [
+          "缺项",
+          "分型归属、致伤机制、关键测量值、拟行术式、随访"
+        ]
+      ]
+    },
+    "二、三维重建与术前规划": {
+      "caption": "表 1　三维模型观察要点（模型观察结果，反映本次 CT 扫描时点的骨折状态）",
+      "columns": [
+        "观察项",
+        "所见"
+      ],
+      "rows": [
+        [
+          "骨块构成",
+          "肱骨头、大小结节、肱骨干分区着色（图 4）"
+        ],
+        [
+          "移位关系",
+          "结节部骨块与肱骨干分离移位，空间关系可在模型上确认"
+        ],
+        [
+          "虚拟复位",
+          "模拟复位后对位恢复（图 5）"
+        ],
+        [
+          "量化测量",
+          "原始记录未提供"
+        ]
+      ]
+    }
+  },
+  "sectionImages": {
+    "一、病例与难点": {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-ct-coronal.png",
+      "width": 546,
+      "height": 407,
+      "alt": "图 1　CT 冠状位切面：右侧肱骨近端骨折，肱骨头与结节部骨折线可见"
+    },
+    "二、三维重建与术前规划": {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-model-before.png",
+      "width": 563,
+      "height": 657,
+      "alt": "图 4　三维重建视图：肱骨头、大小结节与肱骨干分区着色，骨块移位关系可见"
+    },
+    "三、虚拟复位规划": {
+      "url": "/images/news/right-proximal-humerus-fracture-3d-20261220-model-reduced.png",
+      "width": 447,
+      "height": 634,
+      "alt": "图 5　模拟复位视图：虚拟复位后肱骨头与结节部对位恢复"
+    }
+  },
+  "references": [
+    {
+      "title": "A Comprehensive Review of 3D Imaging and Printing in Proximal Humerus Fractures and Sequelae. J Clin Med. 2025;14(21):7711. DOI: 10.3390/jcm14217711",
+      "url": "https://doi.org/10.3390/jcm14217711",
+      "verification": "search_summary"
+    },
+    {
+      "title": "Advanced Preoperative Planning Techniques in the Management of Complex Proximal Humerus Fractures. Cureus. 2024;16(1):e51551. DOI: 10.7759/cureus.51551",
+      "url": "https://doi.org/10.7759/cureus.51551",
+      "verification": "search_summary"
+    },
+    {
+      "title": "Meta-Analysis of 3D Printing Applications in Traumatic Fractures. Front Surg. 2021;8:696391. DOI: 10.3389/fsurg.2021.696391",
+      "url": "https://doi.org/10.3389/fsurg.2021.696391",
+      "verification": "search_summary"
+    }
+  ]
 }
 ];
