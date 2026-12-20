@@ -701,4 +701,183 @@ export const NEWS_RESEARCH_20261221: CompanyNewsArticle[] = [
  "title": "活组织内激光3D打印需要闭环控制：穿透仅0.5–2毫米，观点论文尚无可用设备"
 
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-17",
+ "dateLabel": "2026年12月21日 · 臧文旭 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2026-12-21",
+ "id": "right-tibial-plateau-fracture-3d-20261221",
+ "title": "右侧胫骨平台骨折：多发碎骨块与关节面塌陷的三维重建与术前规划一例",
+ "sourceTitle": "右侧胫骨平台骨折：多发碎骨块与关节面塌陷的三维重建与术前规划一例",
+ "summary": "72 岁男性右胫骨平台骨折一例。基于薄层 CT 数据完成膝关节骨性结构三维数字化重建，对平台各碎骨块逐块分离着色，呈现骨块数目、大小、移位方向及相互毗邻关系，清晰显示内、外侧髁的劈裂塌陷范围、关节面破坏程度与平台横径增宽情况。模型可任意角度旋转及逐块观察，弥补二维断层图像对多发碎块与塌陷细节显示不足的局限；结合三维打印实体模型，有助于术前立体把握骨折构型、判断骨折分型，为手术入路、复位顺序及内固定方式选择提供可视化参考，亦便于医患沟通。本例为单病例技术应用记录；原始记录未明确给出骨折分型归属、关键测量值与拟行术式，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至2026年12月18日。年龄、性别、骨折部位与模型所见来自病例总结文档；骨折分型归属（Schatzker/AO）、致伤机制、关键测量值（塌陷深度、平台增宽量等）、拟行术式与随访结果原始记录未提供，文中标注缺项，未作推测性填充；参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/right-tibial-plateau-fracture-3d-20261221.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：右侧胫骨平台骨折：多发碎骨块与关节面塌陷的三维重建与术前规划一例。图示为本文框架。"
+ },
+ "gallery": [
+  {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-ct-coronal.png",
+   "width": 663,
+   "height": 645,
+   "alt": "图 1　CT 冠状位切面：右侧胫骨平台骨折，平台劈裂塌陷可见"
+  },
+  {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-ct-axial.png",
+   "width": 750,
+   "height": 636,
+   "alt": "图 2　CT 轴状位切面：胫骨平台多发碎骨块断层影像"
+  },
+  {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-ct-sagittal.png",
+   "width": 423,
+   "height": 504,
+   "alt": "图 3　CT 矢状位切面：平台关节面破坏与骨块移位可见"
+  },
+  {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-model-front.png",
+   "width": 330,
+   "height": 372,
+   "alt": "图 4　三维模型（正视图）：平台碎骨块逐块分离着色，内、外侧髁劈裂塌陷可见"
+  },
+  {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-model-left.png",
+   "width": 276,
+   "height": 332,
+   "alt": "图 5　三维模型（左视图）：平台骨块毗邻关系与横径增宽可见"
+  },
+  {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-model-back.png",
+   "width": 375,
+   "height": 413,
+   "alt": "图 6　三维模型（后视图）：胫骨平台后方骨块分布"
+  }
+ ],
+ "status": "approved",
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "72 岁男性，右胫骨平台骨折。基于薄层 CT 完成三维重建，平台碎骨块逐块分离着色，呈现劈裂塌陷范围、关节面破坏程度与平台横径增宽情况。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 72 岁男性右胫骨平台骨折。胫骨平台为膝关节负重关节面，骨折常伴多发碎块、劈裂与塌陷并存；二维断层图像对碎块数目、塌陷细节与骨块毗邻关系的呈现有限（图 1–图 3），分型判断与复位顺序规划存在难点。原始记录未提供致伤机制与骨折分型归属，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "基于薄层 CT 数据完成膝关节骨性结构三维数字化重建，对平台各碎骨块逐块分离着色，呈现骨块数目、大小、移位方向及相互毗邻关系，清晰显示内、外侧髁的劈裂塌陷范围、关节面破坏程度与平台横径增宽情况（图 4–图 6）。模型可任意角度旋转及逐块观察；结合三维打印实体模型，有助于术前立体把握骨折构型、判断骨折分型，为手术入路、复位顺序及内固定方式选择提供可视化参考，亦便于医患沟通。原始记录未提供拟行术式与关键测量值，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "胫骨平台骨折的关节面复位质量与力线恢复是治疗关键。系统综述显示，三维辅助手术在胫骨平台骨折中与手术时间、出血量及透视次数减少相关[1]；针对术前决策的研究亦提示，实体模型有助于体位、入路与内固定选择[2]。本例以逐块着色呈现碎块构型，价值在于术前立体把握；局限在于单病例记录，无分型归属、塌陷深度等量化测量、术式与随访结果，不能据此推断疗效。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "72 岁 / 男性"
+    ],
+    [
+     "部位",
+     "右侧胫骨平台"
+    ],
+    [
+     "技术路径",
+     "薄层 CT 三维重建＋实体模型辅助规划"
+    ],
+    [
+     "缺项",
+     "分型归属、致伤机制、关键测量值、拟行术式、随访"
+    ]
+   ]
+  },
+  "二、三维重建与术前规划": {
+   "caption": "表 1　三维模型观察要点（模型观察结果，反映本次 CT 扫描时点的骨折状态）",
+   "columns": [
+    "观察项",
+    "所见"
+   ],
+   "rows": [
+    [
+     "骨块构成",
+     "平台多发碎骨块逐块分离着色（图 4）"
+    ],
+    [
+     "劈裂塌陷",
+     "内、外侧髁劈裂塌陷范围与关节面破坏可见"
+    ],
+    [
+     "平台横径",
+     "增宽情况可在模型上确认（图 5）"
+    ],
+    [
+     "量化测量",
+     "原始记录未提供"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-ct-coronal.png",
+   "width": 663,
+   "height": 645,
+   "alt": "图 1　CT 冠状位切面：右侧胫骨平台骨折，平台劈裂塌陷可见"
+  },
+  "二、三维重建与术前规划": {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-model-front.png",
+   "width": 330,
+   "height": 372,
+   "alt": "图 4　三维模型（正视图）：平台碎骨块逐块分离着色，内、外侧髁劈裂塌陷可见"
+  },
+  "讨论": {
+   "url": "/images/news/right-tibial-plateau-fracture-3d-20261221-model-back.png",
+   "width": 375,
+   "height": 413,
+   "alt": "图 6　三维模型（后视图）：胫骨平台后方骨块分布"
+  }
+ },
+ "references": [
+  {
+   "title": "Does 3D-Assisted Surgery of Tibial Plateau Fractures Improve Surgical and Patient Outcomes? A Systematic Review of 1074 Patients. Eur J Trauma Emerg Surg. 2021. DOI: 10.1007/s00068-021-01773-2",
+   "url": "https://doi.org/10.1007/s00068-021-01773-2",
+   "verification": "search_summary"
+  },
+  {
+   "title": "3D Printing Improves Preoperative Decision Making for Patient Positioning and Surgical Approach Selection for Tibial Plateau Fractures. Sci Rep. 2025. DOI: 10.1038/s41598-025-11995-8",
+   "url": "https://doi.org/10.1038/s41598-025-11995-8",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Meta-Analysis of 3D Printing Applications in Traumatic Fractures. Front Surg. 2021;8:696391. DOI: 10.3389/fsurg.2021.696391",
+   "url": "https://doi.org/10.3389/fsurg.2021.696391",
+   "verification": "search_summary"
+  }
+ ]
+},
 ];
