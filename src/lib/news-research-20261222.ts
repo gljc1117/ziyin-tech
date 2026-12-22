@@ -557,4 +557,208 @@ export const NEWS_RESEARCH_20261222: CompanyNewsArticle[] = [
  ]
 
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-21",
+ "dateLabel": "2026年12月22日 · 陈倩 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2026-12-22",
+ "id": "tibial-plateau-comminuted-fracture-3d-20261222",
+ "title": "胫骨平台粉碎性骨折：关节面塌陷劈裂的三维重建与虚拟复位一例",
+ "sourceTitle": "胫骨平台粉碎性骨折：关节面塌陷劈裂的三维重建与虚拟复位一例",
+ "summary": "63 岁男性外伤后膝关节损伤一例。膝关节 CT 原始数据经三维分割重建，清晰可视化胫骨平台粉碎性骨折：多枚骨折块分离移位，关节面塌陷、劈裂，立体呈现骨折空间分布。相较于传统二维断层图像，三维重建可精准区分各骨折碎片边界，辅助临床快速判断骨折分型与关节面缺损范围，为术前手术规划、入路选择与内固定方案设计提供立体参考；虚拟复位进一步模拟骨块对位恢复，评估复位难度。老年患者还需同时评估骨质情况与合并损伤风险。本例为单病例技术应用记录；原始记录未明确给出患侧、骨折分型归属、关键测量值与拟行术式，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至2026年12月22日。年龄、性别、骨折部位与模型所见来自病例总结文档；患侧、骨折分型归属（Schatzker/AO）、致伤机制细节、关键测量值（关节面塌陷深度、骨块移位距离等）、拟行术式与随访结果原始记录未提供，文中标注缺项，未作推测性填充；参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：胫骨平台粉碎性骨折：关节面塌陷劈裂的三维重建与虚拟复位一例。图示为本文框架。"
+ },
+ "gallery": [
+  {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-ct-coronal.png",
+   "width": 835,
+   "height": 870,
+   "alt": "图 1　CT 冠状位切面：胫骨平台骨折，关节面塌陷与骨折块分离可见"
+  },
+  {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-ct-sagittal.png",
+   "width": 894,
+   "height": 976,
+   "alt": "图 2　CT 矢状位切面：胫骨平台关节面塌陷、劈裂可见"
+  },
+  {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-ct-axial.png",
+   "width": 793,
+   "height": 700,
+   "alt": "图 3　CT 轴状位切面：胫骨平台骨折区域断层影像"
+  },
+  {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-model-before.png",
+   "width": 1027,
+   "height": 1063,
+   "alt": "图 4　三维重建整体视图：胫骨、腓骨骨折块分区着色，多枚骨块分离移位"
+  },
+  {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-model-reduced.png",
+   "width": 1000,
+   "height": 1179,
+   "alt": "图 5　虚拟复位整体视图：模拟复位后关节面与骨块对位恢复"
+  }
+ ],
+ "status": "approved",
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "63 岁男性，外伤后膝关节损伤，胫骨平台粉碎性骨折。基于膝关节 CT 完成三维分割重建与虚拟复位，呈现多枚骨折块分离移位与关节面塌陷、劈裂的空间构型。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 63 岁男性，外伤后膝关节损伤。胫骨平台为膝关节承重关节面，粉碎性骨折时多枚骨折块分离移位、关节面塌陷并劈裂，二维断层图像难以完整呈现各骨块的空间位置与关节面缺损范围，分型判定、入路选择与复位难度评估存在局限（图 1–图 3）。老年患者还需同时评估骨质情况与合并损伤风险。原始记录未提供患侧与骨折分型归属，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "膝关节 CT 原始数据经三维分割重建，将胫骨、腓骨各骨折块分区着色，清晰可视化胫骨平台粉碎性骨折的立体空间分布（图 4）。相较于传统二维断层图像，三维重建可精准区分各骨折碎片边界，辅助临床快速判断骨折分型、关节面缺损范围，为术前手术规划、入路选择、内固定方案设计提供立体参考。"
+   ]
+  },
+  {
+   "heading": "三、虚拟复位规划",
+   "paragraphs": [
+    "在虚拟环境中模拟复位过程，将分离移位的骨折块复位至解剖位置、恢复关节面平整（图 5），评估复位难度与骨块对位关系，为医生制定个体化手术方案提供形态参考，立体模型也便于向患者及家属讲解损伤情况与手术思路。原始记录未提供拟行术式与内固定选择，文中标注缺项，不作推测。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "胫骨平台骨折是典型的关节内骨折，关节面复位质量与力线恢复直接影响治疗决策。系统综述汇总 1074 例患者指出，三维辅助技术（含虚拟可视化、打印模型、预弯钢板与导板等五类）在胫骨平台骨折中与手术时间、失血量与透视次数减少相关，功能结局未见显著差异[1]；随机对照试验的系统综述与荟萃分析亦报告三维辅助在胫骨平台亚组减少手术时间与失血量[2]；伞状综述结论方向一致[3]。本例的价值在于以分区着色模型与虚拟复位呈现粉碎骨块构型与关节面塌陷；其局限同样明确：单病例记录，无患侧、分型归属、关键测量值、术式与随访结果，不能据此推断疗效。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "63 岁 / 男性"
+    ],
+    [
+     "部位",
+     "胫骨平台（患侧原始记录未注明）"
+    ],
+    [
+     "技术路径",
+     "膝关节 CT 三维分割重建＋虚拟复位"
+    ],
+    [
+     "缺项",
+     "患侧、分型归属、关键测量值、拟行术式、随访"
+    ]
+   ]
+  },
+  "二、三维重建与术前规划": {
+   "caption": "表 1　三维模型观察要点（模型观察结果，反映本次 CT 扫描时点的骨折状态）",
+   "columns": [
+    "观察项",
+    "所见"
+   ],
+   "rows": [
+    [
+     "骨折构型",
+     "胫骨平台粉碎性骨折，多枚骨折块分离移位（图 4）"
+    ],
+    [
+     "关节面",
+     "塌陷、劈裂，缺损范围可在模型上确认"
+    ],
+    [
+     "虚拟复位",
+     "模拟复位后关节面与骨块对位恢复（图 5）"
+    ],
+    [
+     "量化测量",
+     "原始记录未提供"
+    ]
+   ]
+  },
+  "三、虚拟复位规划": {
+   "caption": "表 2　复位前后对照（虚拟复位模拟，非术后影像）",
+   "columns": [
+    "对照项",
+    "复位前（图 4）",
+    "虚拟复位后（图 5）"
+   ],
+   "rows": [
+    [
+     "骨块位置",
+     "多枚骨块分离移位",
+     "骨块对位恢复"
+    ],
+    [
+     "关节面",
+     "塌陷、劈裂",
+     "模拟恢复平整"
+    ],
+    [
+     "力线",
+     "平台构型紊乱",
+     "模拟恢复力线"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-ct-coronal.png",
+   "width": 835,
+   "height": 870,
+   "alt": "图 1　CT 冠状位切面：胫骨平台骨折，关节面塌陷与骨折块分离可见"
+  },
+  "二、三维重建与术前规划": {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-model-before.png",
+   "width": 1027,
+   "height": 1063,
+   "alt": "图 4　三维重建整体视图：胫骨、腓骨骨折块分区着色，多枚骨块分离移位"
+  },
+  "三、虚拟复位规划": {
+   "url": "/images/news/tibial-plateau-comminuted-fracture-3d-20261222-model-reduced.png",
+   "width": 1000,
+   "height": 1179,
+   "alt": "图 5　虚拟复位整体视图：模拟复位后关节面与骨块对位恢复"
+  }
+ },
+ "references": [
+  {
+   "title": "Assink N, Reininga IHF, ten Duis K, et al. Does 3D-assisted surgery of tibial plateau fractures improve surgical and patient outcome? A systematic review of 1074 patients. Eur J Trauma Emerg Surg. 2022;48:1737-1749. DOI: 10.1007/s00068-021-01773-2",
+   "url": "https://doi.org/10.1007/s00068-021-01773-2",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Mazzola MA, et al. Impact of 3D technology on perioperative outcomes of articular and periarticular fractures: A systematic review and meta-analysis of RCT studies. J Orthop. 2026;76:39-48. DOI: 10.1016/j.jor.2026.03.015",
+   "url": "https://doi.org/10.1016/j.jor.2026.03.015",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Xiao et al. Comparing the efficacy of 3D-printing-assisted surgery with traditional surgical treatment of fracture: an umbrella review. J Orthop Traumatol. 2025;26:3. DOI: 10.1186/s10195-025-00819-0",
+   "url": "https://doi.org/10.1186/s10195-025-00819-0",
+   "verification": "search_summary"
+  }
+ ]
+}
 ];
