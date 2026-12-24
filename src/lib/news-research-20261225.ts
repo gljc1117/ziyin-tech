@@ -565,4 +565,158 @@ export const NEWS_RESEARCH_20261225: CompanyNewsArticle[] = [
  ]
 
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-24",
+ "dateLabel": "2026年12月25日 · 臧文旭 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2026-12-25",
+ "id": "left-shoulder-fracture-3d-20261225",
+ "title": "左肩关节骨折：肱骨头与骨干分离、大结节碎裂的三维重建与术前规划一例",
+ "sourceTitle": "左肩关节骨折：肱骨头与骨干分离、大结节碎裂的三维重建与术前规划一例",
+ "summary": "68 岁女性左肩关节骨折一例。基于薄层 CT 数据完成肩关节骨性结构三维数字化重建，将肩胛骨、锁骨、肱骨干与肱骨头及各结节骨块分别着色，显示肱骨头与骨干分离、大结节碎裂为多枚骨块及其移位方向，明确盂肱关节对位关系与关节面完整性；模型可任意角度旋转观察，并可结合三维打印实体模型辅助术前把握骨折构型，为手术入路及内固定方式选择提供可视化参考。本例为单病例技术应用记录；原始记录未明确给出骨折分型、致伤机制、测量值、拟行术式与随访结果，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至2026年12月24日。年龄、性别、骨折部位与模型所见来自病例总结文档；分割清单含肩胛骨骨折块 1–2、肱骨骨折块 1–6 与锁骨骨折块 1–3 文件，总结文档正文以肱骨头与骨干分离、大结节碎裂为主线，文中按总结口径表述。骨折分型、致伤机制、合并损伤细节、测量值、拟行术式、CT 层厚与随访结果原始记录未提供，文中标注缺项，未作推测性填充。总结文档内嵌 6 图逐张脱敏检查通过，无姓名、编号与日期烧录；参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/left-shoulder-fracture-3d-20261225.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：左肩关节骨折：肱骨头与骨干分离、大结节碎裂的三维重建与术前规划一例。图示为本文框架。"
+ },
+ "gallery": [
+  {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-ct-coronal.png",
+   "width": 1095,
+   "height": 939,
+   "alt": "图 1　CT 冠状位切面：左肩关节断层影像，肱骨头与骨干关系可见"
+  },
+  {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-ct-axial.png",
+   "width": 531,
+   "height": 380,
+   "alt": "图 2　CT 轴状位切面：左肩关节断层影像，肱骨头与关节盂对应关系可见"
+  },
+  {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-ct-sagittal.png",
+   "width": 558,
+   "height": 572,
+   "alt": "图 3　CT 矢状位切面：左肩关节断层影像，肩胛骨与肱骨头关系可见"
+  },
+  {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-model-front.png",
+   "width": 462,
+   "height": 516,
+   "alt": "图 4　三维模型（正视图）：肩胛骨、锁骨、肱骨干与肱骨头及结节骨块分别着色"
+  },
+  {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-model-left.png",
+   "width": 465,
+   "height": 462,
+   "alt": "图 5　三维模型（左视图）：肩部骨性结构整体形态与肱骨头、结节骨块位置"
+  },
+  {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-model-back.png",
+   "width": 426,
+   "height": 510,
+   "alt": "图 6　三维模型（后视图）：肩胛骨与肱骨头、骨干相对位置可见"
+  }
+ ],
+ "status": "approved",
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "68 岁女性，左肩关节骨折。完成肩关节骨性结构三维重建，肩胛骨、锁骨、肱骨干与肱骨头及各结节骨块分别着色，呈现肱骨头与骨干分离、大结节碎裂为多枚骨块及其移位方向，并核对盂肱关节对位关系与关节面完整性，可结合三维打印实体模型辅助术前规划。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 68 岁女性左肩关节骨折。肩部骨性结构相互重叠，肱骨头、大小结节与骨干的空间关系在二维断层图像上不易整体把握；本例肱骨头与骨干分离、大结节碎裂为多枚骨块，骨块移位方向、盂肱关节对位关系与关节面完整性需要在三维空间中逐块辨认（图 1–图 3）。原始记录未提供致伤机制、骨折分型与合并损伤细节，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "基于薄层 CT 数据完成肩关节骨性结构三维数字化重建，将肩胛骨、锁骨、肱骨干与肱骨头及各结节骨块分别着色，显示肱骨头与骨干分离、大结节碎裂为多枚骨块及其移位方向，明确盂肱关节对位关系与关节面完整性（图 4–图 6）。模型可任意角度旋转观察，弥补二维断层图像对肩部重叠结构及细小结节骨块显示不足的局限；结合三维打印实体模型，有助于术前立体把握骨折构型与骨折分型，为手术入路及内固定方式选择提供可视化参考，亦便于医患沟通与术前谈话。原始记录未提供测量值与拟行术式，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "肱骨近端骨折的经典 Neer 四部分分类以肱骨头、大结节、小结节与骨干四个解剖节段为基础，以骨块分离超过 1 cm 或成角超过 45° 界定移位，据此区分一部分至四部分骨折[1]；本例肱骨头与骨干分离、大结节碎裂的构型，正需要先把各节段骨块及其移位方向辨认清楚，分型判断才有依据，而原始记录未给出分型结论，文中不作推断。系统综述与荟萃分析提示，三维打印辅助肱骨近端骨折手术在手术时间、术中出血与功能评分等方面显示出改善信号[2]；近年的综合综述亦指出，三维成像与打印在肱骨近端骨折中主要用于术前规划与诊断支持，尤其适用于移位型骨折，但纳入研究样本较小、异质性较大，仍需更大规模前瞻性研究验证[3]。本例的技术路径在于把肩胛骨、锁骨与肱骨各节段分别着色，使肱骨头、结节骨块与骨干的相对位置在术前即可逐块核对；仅作单病例技术应用记录，不作疗效推断。模型基于骨组织分割生成，受扫描层厚、金属伪影及骨质密度等因素影响，骨折线走行与碎骨块边界可能与术中实际存在细微差异，仅供术前评估与手术规划参考，不作为诊断或精确测量依据；本例分型、测量值、拟行术式与随访结果原始记录未提供，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "68 岁 / 女性"
+    ],
+    [
+     "部位",
+     "左肩关节（肱骨头与骨干分离、大结节碎裂）"
+    ],
+    [
+     "技术路径",
+     "三维重建＋分别着色＋三维打印实体模型辅助术前规划"
+    ],
+    [
+     "缺项",
+     "分型、致伤机制、合并损伤细节、测量值、拟行术式、CT 层厚、随访"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-ct-coronal.png",
+   "width": 1095,
+   "height": 939,
+   "alt": "图 1　CT 冠状位切面：左肩关节断层影像，肱骨头与骨干关系可见"
+  },
+  "二、三维重建与术前规划": {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-model-front.png",
+   "width": 462,
+   "height": 516,
+   "alt": "图 4　三维模型（正视图）：肩胛骨、锁骨、肱骨干与肱骨头及结节骨块分别着色"
+  },
+  "讨论": {
+   "url": "/images/news/left-shoulder-fracture-3d-20261225-model-left.png",
+   "width": 465,
+   "height": 462,
+   "alt": "图 5　三维模型（左视图）：肩部骨性结构整体形态与肱骨头、结节骨块位置"
+  }
+ },
+ "references": [
+  {
+   "title": "Carofino BC, Leopold SS. Classifications in Brief: The Neer Classification for Proximal Humerus Fractures. Clin Orthop Relat Res. 2013;471(1):39-43. DOI: 10.1007/s11999-012-2454-9",
+   "url": "https://doi.org/10.1007/s11999-012-2454-9",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Li K, Liu Z, Li X, Wang J. 3D Printing-Assisted Surgery for Proximal Humerus Fractures: A Systematic Review and Meta-Analysis. Eur J Trauma Emerg Surg. 2022;48:3493-3503. DOI: 10.1007/s00068-021-01851-5",
+   "url": "https://doi.org/10.1007/s00068-021-01851-5",
+   "verification": "search_summary"
+  },
+  {
+   "title": "de Giovanni R, Coppola M, Rossi V, Mariconda M, Cozzolino A. A Comprehensive Review of 3D Imaging and Printing in Proximal Humerus Fractures and Sequelae. J Clin Med. 2025;14(21):7711. DOI: 10.3390/jcm14217711",
+   "url": "https://doi.org/10.3390/jcm14217711",
+   "verification": "search_summary"
+  }
+ ]
+},
 ];
