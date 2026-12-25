@@ -1,3 +1,8 @@
+import { LET_ME_SEE_MY_OWN_BONES_20261224 } from "./let-me-see-my-own-bones-20261224";
+import { GUANGYUAN_ORTHOPEDICS_DEPARTMENT_20261223 } from "./guangyuan-orthopedics-department-3d-printing-20261223";
+import { GUANGYUAN_NEUROSURGERY_DEPARTMENT_20261223 } from "./guangyuan-neurosurgery-department-3d-printing-20261223";
+import { GUANGYUAN_GYNECOLOGY_DEPARTMENT_20261223 } from "./guangyuan-gynecology-department-3d-printing-20261223";
+import { XINXIANG_CAMPUS_RECRUITMENT_20261221 } from "./xinxiang-campus-recruitment-20261221";
 import { PERSONALIZED_MEDICAL_MODELS_COMMUNICATION_20261224 } from "./personalized-medical-models-doctor-patient-communication-20261224";
 import { GUANGYUAN_FIRST_HOSPITAL_CENTER_LAUNCH_20261217 } from "./guangyuan-first-hospital-center-launch-20261217";
 import { TIANJIN_HOSPITAL_SPINE_WARD1_20261216 } from "./tianjin-hospital-spine-ward1-20261216";
@@ -189,6 +194,11 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  LET_ME_SEE_MY_OWN_BONES_20261224,
+  GUANGYUAN_ORTHOPEDICS_DEPARTMENT_20261223,
+  GUANGYUAN_NEUROSURGERY_DEPARTMENT_20261223,
+  GUANGYUAN_GYNECOLOGY_DEPARTMENT_20261223,
+  XINXIANG_CAMPUS_RECRUITMENT_20261221,
   PERSONALIZED_MEDICAL_MODELS_COMMUNICATION_20261224,
   GUANGYUAN_FIRST_HOSPITAL_CENTER_LAUNCH_20261217,
   TIANJIN_HOSPITAL_SPINE_WARD1_20261216,
