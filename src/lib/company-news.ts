@@ -7,6 +7,7 @@ import { PERSONALIZED_MEDICAL_MODELS_COMMUNICATION_20261224 } from "./personaliz
 import { GUANGYUAN_FIRST_HOSPITAL_CENTER_LAUNCH_20261217 } from "./guangyuan-first-hospital-center-launch-20261217";
 import { TIANJIN_HOSPITAL_SPINE_WARD1_20261216 } from "./tianjin-hospital-spine-ward1-20261216";
 import { XINXIANG_3D_PRINTING_ALLIANCE_20261208 } from "./xinxiang-3d-printing-alliance-20261208";
+import { MEDICAL_ENGINEERING_LEG_ALIGNMENT_04 } from "./yuxiutongxin-medical-engineering-leg-alignment-04-20261225";
 import { MEDICAL_ENGINEERING_MENISCUS_03 } from "./yuxiutongxin-medical-engineering-meniscus-03-20261222";
 import { MEDICAL_ENGINEERING_TIBIAL_PLATEAU_02 } from "./yuxiutongxin-medical-engineering-tibial-plateau-02-20261218";
 import { MEDICAL_ENGINEERING_KNEE_01 } from "./yuxiutongxin-medical-engineering-knee-01-20261216";
@@ -203,6 +204,7 @@ export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
   GUANGYUAN_FIRST_HOSPITAL_CENTER_LAUNCH_20261217,
   TIANJIN_HOSPITAL_SPINE_WARD1_20261216,
   XINXIANG_3D_PRINTING_ALLIANCE_20261208,
+  MEDICAL_ENGINEERING_LEG_ALIGNMENT_04,
   MEDICAL_ENGINEERING_MENISCUS_03,
   MEDICAL_ENGINEERING_TIBIAL_PLATEAU_02,
   MEDICAL_ENGINEERING_KNEE_01,
