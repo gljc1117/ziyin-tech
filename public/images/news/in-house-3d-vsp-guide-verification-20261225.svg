@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a2748"/><stop offset="1" stop-color="#0e4d64"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<text x="70" y="100" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffffff">院内3D规划与导板：错误传播与逐级核验</text>
+<text x="70" y="152" font-family="sans-serif" font-size="27" fill="#bcd9e8">萨尔格伦斯卡大学医院五年经验述评</text>
+<g font-family="sans-serif">
+<rect x="150" y="215" width="900" height="72" rx="10" fill="#123f63" stroke="#7fb6cf" stroke-width="2"/><text x="190" y="262" font-size="26" font-weight="bold" fill="#ffffff">五年300余台规划手术，100余台导板辅助</text>
+<rect x="150" y="310" width="900" height="72" rx="10" fill="#123f63" stroke="#7fb6cf" stroke-width="2"/><text x="190" y="357" font-size="26" font-weight="bold" fill="#ffffff">早期错误向后传播，每一步都要留核验</text>
+<rect x="150" y="405" width="900" height="72" rx="10" fill="#123f63" stroke="#7fb6cf" stroke-width="2"/><text x="190" y="452" font-size="26" font-weight="bold" fill="#ffffff">结构化流程 · 明确责任 · 医工协作</text></g>
+<text x="70" y="560" font-family="sans-serif" font-size="22" fill="#bcd9e8">子殷科技 · 学术观点 · 瑜秀瞳芯 · 2026-12-25</text>
+</svg>
