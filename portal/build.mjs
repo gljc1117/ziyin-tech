@@ -50,3 +50,33 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
 console.log('Ziyin V7 | '+pages.size+' public pages | '+files.size+' verified files');
+
+// One-off V7 migration check, before Vercel changes production aliases.
+// No drafts, authentication sessions or database payloads are copied into the build.
+if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_MESSAGE||'').includes('[verify-feed]')) {
+  const endpoint=process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  assert(endpoint && key,'Missing public news configuration');
+  const headers={apikey:key,Accept:'application/json'};
+  if(key.startsWith('eyJ')) headers.Authorization='Bearer '+key;
+  const url=new URL('/rest/v1/news',endpoint);
+  url.searchParams.set('select','id,title,summary,category,byline,published_at,is_published,content');
+  url.searchParams.set('is_published','eq.true');
+  url.searchParams.set('order','published_at.desc.nullslast,id.asc');
+  url.searchParams.set('offset','0');
+  url.searchParams.set('limit','1');
+  let verified=false;
+  for(let attempt=1;attempt<=3&&!verified;attempt++) {
+    try {
+      const res=await fetch(url,{headers,cache:'no-store',redirect:'error',signal:AbortSignal.timeout(8500)});
+      if(res.ok){
+        const rows=await res.json();
+        verified=Array.isArray(rows)&&rows.length===1&&rows[0]?.is_published===true&&!!rows[0]?.title;
+      }
+    } catch {}
+    if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
+  }
+  assert(verified,'V7 migration: anonymous public news read failed');
+  console.log('V7 migration: anonymous published news read verified');
+}
+
