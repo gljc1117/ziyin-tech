@@ -143,3 +143,5 @@ details[open]>summary:after{content:"−"}
  .inner .inside-hero .scene.field-photo:after,.hero .hero-media.field-hero:after{background:linear-gradient(0deg,#041a2b 0%,#041a2b55 15%,transparent 38%)}
  .inner .inside-hero .real-label{right:4.8vw;font-size:12px}
 }
+
+.product-intro .visual.machine{margin:24px 0 0}.machine button,.machine img[src*="/photo/"]{background:#f0f5f7!important}.inner .machine img[src*="/photo/"],.product-intro .machine img{object-fit:contain!important;width:100%;height:auto;padding:6%;aspect-ratio:1.95;box-sizing:border-box}#gallery #large[src$="/s260.webp"]{background:#f2f7fa;padding:2vw;border-radius:9px}

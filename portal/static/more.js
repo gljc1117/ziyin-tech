@@ -51,7 +51,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
  feed.load().then(()=>{
   if(!feed.published.size)return;
   const panel=document.createElement('div');panel.className='news-stream';
-  const head=newsNode('h3','近期发布'),allLink=newsNode('a','全部文章 →');allLink.href='/news';
+  const head=newsNode('h3','子殷研究与实践'),allLink=newsNode('a','全部文章 →');allLink.href='/news';
   head.append(allLink);panel.append(head);
   for(const [path,item] of [...feed.published].slice(0,3)){
    const a=document.createElement('a');a.href=path;
