@@ -548,4 +548,158 @@ export const NEWS_RESEARCH_20261229: CompanyNewsArticle[] = [
  ]
 
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-28",
+ "dateLabel": "2026年12月29日 · 臧文旭 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2026-12-29",
+ "id": "left-distal-radius-fracture-3d-20261229",
+ "title": "左桡骨远端骨折：关节面塌陷与尺骨茎突撕脱的三维重建与术前规划一例",
+ "sourceTitle": "左桡骨远端骨折：关节面塌陷与尺骨茎突撕脱的三维重建与术前规划一例",
+ "summary": "64 岁女性左桡骨远端骨折一例。基于薄层 CT 数据完成腕关节骨性结构三维数字化重建，将桡骨、尺骨、腕骨及掌骨按部位分别着色，对桡骨远端各骨折块单独标记，显示骨折线走行、背侧缘及桡骨茎突骨块数目与移位方向，明确关节面塌陷程度、桡腕关节对应关系及合并的尺骨茎突撕脱；模型可任意角度旋转、逐块观察，并可结合三维打印实体模型辅助术前把握骨折构型，为复位方式及内固定选择提供可视化参考。本例为单病例技术应用记录；原始记录未明确给出骨折分型、致伤机制、测量值、拟行术式与随访结果，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至2026年12月28日。年龄、性别、骨折部位与模型所见来自病例总结文档；分割清单含桡骨骨折块（未编号及 2–7）与尺骨骨折块 1–2 文件，以及腕骨、掌骨与指骨文件，总结文档正文以关节面塌陷、背侧缘及桡骨茎突骨块、尺骨茎突撕脱为主线，文中按总结口径表述。骨折分型、致伤机制、测量值、拟行术式、CT 层厚与随访结果原始记录未提供，文中标注缺项，未作推测性填充。总结文档内嵌 6 图逐张脱敏检查通过，无姓名、编号与日期烧录；参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/left-distal-radius-fracture-3d-20261229.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：左桡骨远端骨折：关节面塌陷与尺骨茎突撕脱的三维重建与术前规划一例。图示为本文框架。"
+ },
+ "gallery": [
+  {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-ct-coronal.png",
+   "width": 414,
+   "height": 330,
+   "alt": "图 1　CT 冠状位切面：左腕部断层影像，桡骨远端骨折与桡腕关节关系可见"
+  },
+  {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-ct-sagittal.png",
+   "width": 228,
+   "height": 293,
+   "alt": "图 2　CT 矢状位切面：左腕部断层影像，桡骨远端骨折块与腕骨对应关系可见"
+  },
+  {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-ct-axial.png",
+   "width": 282,
+   "height": 257,
+   "alt": "图 3　CT 轴状位切面：左腕部断层影像，桡骨远端与尺骨远端横断面可见"
+  },
+  {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-model-front.png",
+   "width": 606,
+   "height": 690,
+   "alt": "图 4　三维模型（正视图）：桡骨、尺骨、腕骨及掌骨分别着色，桡骨远端骨折块单独标记"
+  },
+  {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-model-left.png",
+   "width": 369,
+   "height": 708,
+   "alt": "图 5　三维模型（左视图）：腕关节骨性结构侧面形态与桡骨远端骨折块位置"
+  },
+  {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-model-back.png",
+   "width": 558,
+   "height": 714,
+   "alt": "图 6　三维模型（后视图）：桡骨远端背侧缘骨折块与尺骨远端相对位置可见"
+  }
+ ],
+ "status": "approved",
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "64 岁女性，左桡骨远端骨折。完成腕关节骨性结构三维重建，桡骨、尺骨、腕骨及掌骨分别着色、桡骨远端各骨折块单独标记，呈现骨折线走行、背侧缘及桡骨茎突骨块与移位方向，并核对关节面塌陷、桡腕关节对应关系及合并的尺骨茎突撕脱，可结合三维打印实体模型辅助术前规划。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 64 岁女性左桡骨远端骨折。桡骨远端关节面与多块腕骨相邻，骨折线走行、背侧缘及桡骨茎突骨块在二维断层图像上容易与腕骨重叠，关节面塌陷程度、桡腕关节对应关系以及合并的尺骨茎突撕脱需要在三维空间中逐块辨认（图 1–图 3）。原始记录未提供致伤机制与骨折分型，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "基于薄层 CT 数据完成腕关节骨性结构三维数字化重建，将桡骨、尺骨、腕骨及掌骨按部位分别着色，对桡骨远端各骨折块单独标记，显示骨折线走行、背侧缘及桡骨茎突骨块数目与移位方向，明确关节面塌陷程度、桡腕关节对应关系及合并的尺骨茎突撕脱（图 4–图 6）。模型可任意角度旋转、逐块观察，弥补二维断层图像对关节内碎块与腕骨重叠显示不足的局限；结合三维打印实体模型，有助于术前把握骨折构型，为复位方式及内固定选择提供可视化参考，亦便于医患沟通。原始记录未提供测量值与拟行术式，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "桡骨远端骨折手术的目标包括恢复桡骨力线、改善关节面一致性并提供稳定固定，常规 X 线与二维 CT 均为单平面观察，难以给出骨折块的三维全貌，复位策略与内固定、螺钉位置规划因此受限[1]。针对关节内桡骨远端骨折的系统综述（纳入 12 项研究、718 例）显示，三维辅助技术可分为三维虚拟手术规划、三维打印手持模型与三维术中导板三类；与二维辅助相比，三维辅助手术时间平均缩短约 6 分钟、透视次数减少，螺钉长度合适比例提高，但骨折复位与功能结局改善的证据仍不足[1]。三维打印辅助治疗关节内桡骨远端骨折的对照研究与 AO C 型桡骨远端骨折的随机临床试验亦提示，三维模型有助于术前规划与医患沟通，术中透视、出血与手术时间方面显示出改善信号，但术后功能未见明确改善[2][3]。本例的技术路径在于把桡骨远端各骨折块单独标记、与尺骨、腕骨及掌骨分别着色，使背侧缘、桡骨茎突骨块、关节面塌陷与尺骨茎突撕脱在术前即可逐块核对；仅作单病例技术应用记录，不作疗效推断。模型基于骨组织分割生成，受扫描层厚、金属伪影及骨质密度等因素影响，骨折线走行与碎骨块边界可能与术中实际存在细微差异，仅供术前评估与手术规划参考，不作为诊断或精确测量依据；本例分型、测量值、拟行术式与随访结果原始记录未提供，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "64 岁 / 女性"
+    ],
+    [
+     "部位",
+     "左桡骨远端（关节面塌陷，合并尺骨茎突撕脱）"
+    ],
+    [
+     "技术路径",
+     "三维重建＋分别着色＋骨折块单独标记＋三维打印实体模型辅助术前规划"
+    ],
+    [
+     "缺项",
+     "分型、致伤机制、测量值、拟行术式、CT 层厚、随访"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-ct-coronal.png",
+   "width": 414,
+   "height": 330,
+   "alt": "图 1　CT 冠状位切面：左腕部断层影像，桡骨远端骨折与桡腕关节关系可见"
+  },
+  "二、三维重建与术前规划": {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-model-front.png",
+   "width": 606,
+   "height": 690,
+   "alt": "图 4　三维模型（正视图）：桡骨、尺骨、腕骨及掌骨分别着色，桡骨远端骨折块单独标记"
+  },
+  "讨论": {
+   "url": "/images/news/left-distal-radius-fracture-3d-20261229-model-back.png",
+   "width": 558,
+   "height": 714,
+   "alt": "图 6　三维模型（后视图）：桡骨远端背侧缘骨折块与尺骨远端相对位置可见"
+  }
+ },
+ "references": [
+  {
+   "title": "Roelofs LJM, Assink N, Kraeima J, ten Duis K, Doornberg JN, de Vries JPPM, Meesters AML, IJpma FFA. Clinical Application of 3D-Assisted Surgery Techniques in Treatment of Intra-Articular Distal Radius Fractures: A Systematic Review in 718 Patients. J Clin Med. 2024;13(23):7296. DOI: 10.3390/jcm13237296",
+   "url": "https://doi.org/10.3390/jcm13237296",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Kong L, Yang G, Yu J, Zhou Y, Li S, Zheng Q, Zhang B. Surgical treatment of intra-articular distal radius fractures with the assistance of three-dimensional printing technique. Medicine (Baltimore). 2020;99(8):e19259. DOI: 10.1097/MD.0000000000019259",
+   "url": "https://doi.org/10.1097/MD.0000000000019259",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Chen C, Cai L, Zheng W, Wang J, Guo X, Chen H. The efficacy of using 3D printing models in the treatment of fractures: a randomised clinical trial. BMC Musculoskelet Disord. 2019;20:65. DOI: 10.1186/s12891-019-2448-9",
+   "url": "https://doi.org/10.1186/s12891-019-2448-9",
+   "verification": "search_summary"
+  }
+ ]
+},
 ];
