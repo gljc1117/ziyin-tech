@@ -20,6 +20,7 @@ const nextConfig: NextConfig = {
       source,
       destination: "/zy-v6/" + name
     }));
+    beforeFiles.unshift({source: "/news/:id([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})", destination: "/api/public-news/:id"});
     return { beforeFiles, afterFiles: [
       {
         source: "/quiz",

@@ -25,7 +25,7 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 const pages=new Set(Object.values(routes));
-assert.equal(pages.size,512);
+assert.equal(pages.size,484);
 for(const f of pages) {
   const s=files.get(f);
   assert(s && s.includes('rel="canonical"') && !/内部审阅|私密预览|预览页/.test(s),f);
@@ -49,4 +49,4 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V6 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V7 | '+pages.size+' public pages | '+files.size+' verified files');

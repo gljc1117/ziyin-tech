@@ -40,7 +40,7 @@ selectors.forEach((button,i)=>button.onclick=()=>{
  d.querySelector('.close').onclick=()=>d.close();
  d.addEventListener('click',e=>{if(e.target!==d)return;const b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()});
 });
-const images={hero:['.hero-media img','手持骨盆模型 · AI 创意示意图，非临床影像'],center:['#center-img',''],si:['.si-photo img','chcomct SI 研发界面 · 合成骨盆数据，未审核']};
+const images={hero:['.hero-media img','子殷制造设备 · 历史实拍'],center:['#center-img',''],si:['.si-photo img','chcomct SI 研发界面 · 合成骨盆数据，未审核']};
 all('[data-open-image]').forEach(button=>button.onclick=()=>{
  const [source,caption]=images[button.dataset.openImage];
  $('#large').src=$(source).src;$('#large').alt=$(source).alt;
