@@ -25,13 +25,24 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 const pages=new Set(Object.values(routes));
-assert.equal(pages.size,484);
+assert.equal(pages.size,488);
 for(const f of pages) {
   const s=files.get(f);
   assert(s && s.includes('rel="canonical"') && !/内部审阅|私密预览|预览页/.test(s),f);
 }
 assert(files.get('cert-iso13485.html').includes('已撤销'));
 assert(!files.has('phone.html')&&!files.has('review.js'));
+for(const key of ['xiaogan','guangyuan','henan','tianjin']) {
+  const route='/centers/'+key;
+  const html=files.get(routes[route]);
+  assert(html && html.includes('assets/field/'+key+'-') && html.includes('id="reports"'), route);
+  assert(files.get('index-text.js').includes('"'+route+'":'), 'Missing search record '+route);
+}
+for (const f of pages) {
+ const refs=[...files.get(f).matchAll(/<img\b[^>]*?\bsrc="\/zy-v6\/(assets\/field\/[^"]+)"/g)].map(m=>m[1]);
+ assert.equal(new Set(refs).size,refs.length,'Duplicate field photograph '+f);
+ for(const path of refs) assert(files.has(path),path);
+}
 for(const [path,data] of files) {
   const retired=/assets\/(?:news\/|steps\/|(?:si|01-track|02-section)\.webp)/;
   assert(!retired.test(path),'Retired asset: '+path);
@@ -54,7 +65,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V8 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V9 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -81,7 +92,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V8 release: anonymous public news read failed');
-  console.log('V8 release: anonymous published news read verified');
+  assert(verified,'V9 release: anonymous public news read failed');
+  console.log('V9 release: anonymous published news read verified');
 }
 

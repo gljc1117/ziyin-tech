@@ -19,11 +19,7 @@ function external(parent){
 }
 external(document);
 const base='https://www.chcomct.cn';
-const centers=[
- {name:'广元市第一人民医院',desc:$('#center-note')?.textContent,path:$('#center-link')?.getAttribute('href'),label:'阅读科室交流记录'},
- {name:'孝感市中心医院',desc:'骨科提出需要观察复杂骨盆骨折的空间关系。中心将影像转化为等比例实物，供医生在术前讨论时结合原始影像查看。',path:'/news/xiaogan-pelvic-fractures-3d-printing-20261104',label:'阅读骨科案例记录'},
- {name:'河南中医药大学第一附属医院',desc:'中心投入运行后，临床科室可以围绕具体需求与工程师沟通，确定需要重建的结构、模型的呈现方式和交付内容。',path:'/news/henan-tcm-center-operation-20261112',label:'阅读中心运行记录'}
-];
+const centers=[{"name": "广元市第一人民医院", "desc": "中心启动六天后，驻点团队走进骨科、神经外科和妇科。面对同一个三维模型，不同科室的医生会问哪些问题？", "path": "/centers/guangyuan", "label": "进入广元专题　→", "report": "/news/guangyuan-first-hospital-center-launch-20261217", "src": "/zy-v6/assets/field/guangyuan-entry.webp", "alt": "广元市第一人民医院 · 3D 打印创新研究中心入口"}, {"name": "孝感市中心医院", "desc": "骨盆骨折的术前讨论需要看清骨块的位置，膝关节置换的规划则要落实到导板。走进孝感中心，看医生和工程师怎样选择交付方式。", "path": "/centers/xiaogan", "label": "进入孝感专题　→", "report": "/news/xiaogan-smart-medicine-research-20260820", "src": "/zy-v6/assets/field/xiaogan-gallery.webp", "alt": "孝感市中心医院 · 中心成果展示区"}, {"name": "河南中医药大学第一附属医院", "desc": "从院内专项协调会到中心投入使用，沿着科室提出需求、医工沟通、打印与质检这条路径，了解一项服务怎样落地。", "path": "/centers/henan", "label": "进入河南专题　→", "report": "/news/henan-tcm-center-operation-20261112", "src": "/zy-v6/assets/field/henan-collaboration.webp", "alt": "河南中医药大学第一附属医院 · 医工协作区"}, {"name": "天津市天津医院", "desc": "影像要覆盖哪些节段，哪些相邻结构需要保留，何时需要实体模型？从脊柱外科一病区的一次科室会，了解项目如何对接临床。", "path": "/centers/tianjin", "label": "进入天津专题　→", "report": "/news/tianjin-hospital-spine-ward1-20261216", "src": "/zy-v6/assets/field/tianjin-spine.webp", "alt": "天津市天津医院 · 脊柱外科一病区医学 3D 打印服务交流"}];
 const selectors=all('[data-center]');
 selectors.forEach((button,i)=>button.onclick=()=>{
  const c=centers[i];
@@ -32,6 +28,11 @@ selectors.forEach((button,i)=>button.onclick=()=>{
  $('#center-note').textContent=c.desc;
  $('#center-link').href=c.path;
  $('#center-link').textContent=c.label;
+ $('#center-report').href=c.report;
+ const centerImg=$('#center-img');
+ centerImg.alt=c.alt;centerImg.src=c.src;
+ $('#center-photo button').setAttribute('aria-label','放大查看'+c.alt);
+ $('#center-desc').textContent=c.alt;
 });
 [detail,gallery].forEach(d=>{
  d.querySelector('.close').onclick=()=>d.close();
@@ -45,7 +46,7 @@ all('[data-open-image]').forEach(button=>button.onclick=()=>{
 });
 const stories={
  pelvis:['骨科 · 孝感市中心医院','把骨块的位置看清楚',
- '<p>两例复杂骨盆骨折，医生想结合影像，从不同角度观察骨块之间的位置关系。</p><p>工程师根据影像重建骨盆结构，制作等比例实体模型。讨论时，医生可以转动实物，并与影像逐一对照。</p><small>配图为子殷设备实拍。案例以项目记录为准。</small>',centers[1].path,'阅读案例记录'],
+ '<p>两例复杂骨盆骨折，医生想结合影像，从不同角度观察骨块之间的位置关系。</p><p>工程师根据影像重建骨盆结构，制作等比例实体模型。讨论时，医生可以转动实物，并与影像逐一对照。</p><small>配图为孝感中心智造工坊环境，案例详见项目记录。</small>','/news/xiaogan-pelvic-fractures-3d-printing-20261104','阅读案例记录'],
  lung:['胸外科 · 重建需求','哪些肺部结构需要放在一起看？',
  '<p>先明确要观察的肺叶、气道或血管，再选择数字模型或实体模型。可将整理好的说明复制给工程师。</p><small>需求单只保存在当前页面。</small>','/cases/lung-case','填写重建需求单'],
  center:['医院合作 · 中心共建','从一个科室开始',

@@ -484,5 +484,9 @@
  "/search": "search.html",
  "/support": "support.html",
  "/solutions": "centers.html",
- "/demo": "contact.html"
+ "/demo": "contact.html",
+ "/centers/guangyuan": "center-guangyuan.html",
+ "/centers/xiaogan": "center-xiaogan.html",
+ "/centers/henan": "center-henan.html",
+ "/centers/tianjin": "center-tianjin.html"
 }
