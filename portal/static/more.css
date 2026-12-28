@@ -321,3 +321,124 @@ article.prose .threshold-compare tbody th{background:#f0f8f7;color:#14394c}
 .inner .field-shelf-cases{padding:32px 0 18px}
 .inner .field-shelf .field-thumb img[src*="tianjin-team"]{object-position:50% 65%}
 .inner .inside-hero .scene.field-photo img[src*="guangyuan-discussion"]{object-position:100% 50%}
+
+/* V10 | Project and production stories */
+#home .caption{background:#03162480;border-radius:4px;padding-inline:8px}
+#cases .study .study-image{aspect-ratio:2.32;background:#062139}
+#cases .study-image img[src*="im-models"]{object-position:50% 62%}
+#cases .study-image img[src*="sixth-calcai"]{object-position:26% 49%}
+#cases .study-copy .textbtn{margin-top:auto}
+#cases .home-route{display:flex;align-items:center;justify-content:center;gap:12px 28px;flex-wrap:wrap;margin-top:20px}
+#centers .tabs{gap:clamp(8px,1.6vw,24px);justify-content:space-between}
+#centers .tabs button{white-space:nowrap;flex:0 0 auto}
+#centers .home-partner a{min-height:36px}
+.product-intro>.internal,.research-detail>.internal{margin-right:20px}
+#journal{border-top:1px solid #dce6e7}
+.inner .field-shelf{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.7vw,26px)}
+.inner .field-nav a{white-space:nowrap}
+.inner .field-nav{column-gap:clamp(12px,1.3vw,20px)}
+.inner .field-shelf strong{font-size:14px}
+.inner .hospital-panel .prose h3 a{color:#0b3045}
+.inner .field-shelf .field-thumb img[src*="sixth-"]{object-position:center 56%}
+.inner .worktop.focus-six{grid-template-columns:4fr 6fr;gap:4.5%}
+.inner .worktop.firm-top{grid-template-columns:.96fr 1.14fr;gap:5%}
+.inner .stories-page .worktop h1,.inner .worktop.focus-six h1{font-size:clamp(31px,2.66vw,45px);line-height:1.38;letter-spacing:.012em;white-space:normal;text-wrap:balance}
+.inner .story-image img{background:#eaf3f5}
+.inner .story-image button{display:block;max-height:none}
+.inner .story-image button img{border-radius:0}
+.inner .feature-split .story-image{min-width:0}
+.base-duet,.tour,.pulse,.duo,.place-row,.mini-rooms,.mini-research{display:grid;min-width:0}
+.base-duet{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,53px);margin:36px 0 0}
+.base-duet a{display:block;border-bottom:1px solid #c6dada;padding-bottom:20px}
+.base-duet a>div{height:auto;aspect-ratio:2.1;border-radius:10px;overflow:hidden;background:#d5e1e6}
+.base-duet img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.base-duet a:hover img{transform:scale(1.025)}
+.base-duet a>span,.place-text>span{color:var(--teal);font-size:15px;font-weight:600;line-height:1.6;display:block;letter-spacing:.04em}
+.base-duet a>span{margin:23px 0 6px}
+.base-duet a h3,.inner .base-duet h3{display:flex;align-items:center;justify-content:space-between;margin:0;font-size:clamp(23px,2.15vw,34px)}
+.base-duet a h3 span{color:var(--teal);font-weight:400}
+.base-duet p,.tour p,.pulse p,.place-text p{line-height:1.85;font-size:17px;color:var(--quiet);margin:12px 0 0}
+.base-duet p{max-width:32em}
+.inner .duo{grid-template-columns:.83fr 1.23fr;gap:3%}
+.inner .duo .story-image button{height:clamp(270px,25.5vw,400px)}
+.inner .duo .story-image button img{width:100%;height:100%;object-fit:cover;max-height:none}
+.inner .duo .im-8 img{object-position:50% 46%}
+.inner .duo .im-13 img{object-position:65% 55%}
+.inner .tour,.inner .pulse{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(17px,2.55vw,34px);margin-top:38px}
+.inner .tour .story-image button img{width:100%;aspect-ratio:1.46;object-fit:cover}
+.inner .tour .im-26 button img{object-position:50% 71%}
+.inner .tour h3,.inner .pulse h3{font-size:clamp(20px,1.65vw,27px);margin:24px 0 0;line-height:1.5}
+.inner .tour div,.inner .pulse>div{min-width:0}
+.inner .tour>div{display:flex;flex-direction:column;align-items:flex-start}
+.inner .tour a{margin-top:auto;padding-top:14px}
+.inner .tour p,.inner .pulse p{font-size:16px}
+.inner .company-ledger{margin-top:36px}
+.inner .company-ledger .field-log a{grid-template-columns:94px 1fr 22px}
+.inner .company-ledger .field-log a strong{font-weight:500}
+.inner .pulse>div{border-top:2px solid var(--teal)}
+.inner .pulse h3{margin-top:18px}
+.inner .place-row{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8%;align-items:center;margin-top:34px;border-top:1px solid var(--line);padding-top:42px}
+.inner .place-row+.place-row{margin-top:42px}
+.inner .place-row .place-text h3,.inner .conference-ten h3{font-size:clamp(23px,2.05vw,32px);margin:13px 0}
+.place-row .internal{margin-top:15px}
+.inner .mini-rooms,.inner .mini-research{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:505px;width:100%;justify-self:center}
+.inner .mini-rooms .im-137{grid-column:1/-1}
+.inner .mini-rooms .im-138 button img,.inner .mini-rooms .im-139 button img{height:clamp(144px,15.5vw,235px);width:100%;object-fit:cover}
+.inner .mini-rooms figcaption,.inner .mini-research figcaption{font-size:13px;margin-top:7px}
+.inner .mini-research .story-image img{max-height:none}
+.inner .mini-research{max-width:462px}
+.inner .mini-rooms figcaption::before,.inner .mini-research figcaption::before{display:none}
+.inner .henan-places{background:#f5f9f9;border-bottom:1px solid #dbe7e9}
+.inner .henan-places h2{margin:10px 0 17px}
+.inner .henan-places .feature-split{margin-top:0}
+.inner .focus-six .im-show button img,.inner .worktop .im-show button img,.inner .conference-ten .im-speech button img{object-fit:cover;aspect-ratio:2.24;object-position:24% 50%}
+.inner .stories-page .im-hall button img{aspect-ratio:1.78;object-fit:cover;object-position:50% 78%}
+@media(max-width:1080px){
+ #centers .tabs{gap:4px}#centers .tabs button{padding-inline:4px}
+ .inner .field-shelf{gap:14px}
+ .inner .worktop.focus-six,.inner .worktop.firm-top{grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);gap:3%}
+ .inner .tour{gap:20px}.inner .tour h3{font-size:20px}
+ .inner .place-row{gap:5%}
+}
+@media(max-width:975px){
+ .inner .worktop.focus-six,.inner .worktop.firm-top{grid-template-columns:1fr;gap:24px}
+ .inner .field-shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 20px}
+ .inner .place-row{gap:4%}
+ .inner .mini-research,.inner .mini-rooms{gap:12px}
+ .inner .tour h3{margin-top:17px}
+ #centers .tabs button{font-size:16px}
+ .inner .firm-top .duo .story-image button{height:clamp(250px,40vw,390px)}
+}
+@media(max-width:760px){
+ .inner .place-row,.inner .tour,.inner .pulse,.base-duet{grid-template-columns:minmax(0,1fr);gap:26px}
+ .inner .place-row,.inner .place-row+.place-row{padding-top:29px;margin-top:27px}
+ .inner .tour,.inner .pulse,.base-duet{margin-top:26px}
+ .inner .field-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+ .inner .field-shelf a:last-child{display:grid;grid-column:1/-1;grid-template-columns:calc(50% - 7px) 1fr;column-gap:14px;align-items:start;align-content:center}
+ .inner .field-shelf a:last-child .field-thumb{grid-row:1/3}
+ .inner .field-shelf a:last-child span{align-self:end}
+ .inner .field-shelf a strong{font-size:13px}
+ .inner .field-nav{width:100%;max-width:448px;gap:0 4px}
+ .inner .field-nav a{font-size:14px}
+ .inner .field-nav:has(a:nth-child(5)) a span{display:none}
+ .inner .stories-page .worktop h1,.inner .worktop.focus-six h1{font-size:clamp(24px,6.4vw,31px)}
+ .inner .mini-rooms .im-138 button img,.inner .mini-rooms .im-139 button img{height:clamp(144px,43vw,250px)}
+ .inner .mini-rooms figcaption,.inner .mini-research figcaption,.inner .duo .story-image figcaption{font-size:12px}
+ .inner .duo .story-image figcaption::before{display:none}
+ .inner .firm-top .duo .story-image button{height:clamp(192px,53vw,300px)}
+ .inner .firm-top .duo{grid-template-columns:.95fr 1.1fr}
+ .inner .company-ledger .field-log a{grid-template-columns:minmax(0,1fr) 18px}
+ .inner .pulse{gap:20px}.inner .pulse h3{margin-top:12px}
+ .inner .pulse p,.inner .tour p,.base-duet p,.place-text p{font-size:16px;margin-top:6px}
+ #cases .study .study-image{aspect-ratio:2.15}
+ #centers .tabs{justify-content:space-between}
+ #centers .tabs button{padding-inline:3px;font-size:16px}
+ #cases .home-route{margin-top:14px}
+ .base-duet a>span{margin-top:14px}
+ .inner .mini-research{max-width:405px}
+}
+@media(max-width:365px){
+ #centers .tabs button{padding-inline:1px;font-size:15px}
+ .inner .field-nav a{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.base-duet img{transition:none}}
