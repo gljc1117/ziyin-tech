@@ -123,7 +123,7 @@ details[open] .textbtn svg{transform:none}
 .research-detail{border-left:2px solid #28bcaa;padding-left:9%}
 .research-detail p{margin:14px 0}
 .journal-grid{grid-template-columns:1fr 1.15fr}
-.feature{background:linear-gradient(110deg,#08243ef5 15%,#08243e8c),url("assets/steps/journal.svg") center/cover;display:flex;flex-direction:column;align-items:start;justify-content:center;gap:22px;color:white;border-radius:10px;padding:clamp(30px,3.5vw,62px)}
+.feature{background:linear-gradient(110deg,#08243ef5 15%,#08243e8c),url("assets/photo/office.webp") center/cover;display:flex;flex-direction:column;align-items:start;justify-content:center;gap:22px;color:white;border-radius:10px;padding:clamp(30px,3.5vw,62px)}
 .feature>span{gap:10px}
 .feature .out{color:var(--mint)}
 .feature h3{font-size:clamp(26px,2.4vw,39px)}

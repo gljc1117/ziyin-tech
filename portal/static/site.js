@@ -30,9 +30,6 @@ selectors.forEach((button,i)=>button.onclick=()=>{
  selectors.forEach(a=>a.setAttribute('aria-pressed',String(a===button)));
  $('#center-title').textContent=c.name;
  $('#center-note').textContent=c.desc;
- $('#center-img').src='/zy-v6/assets/steps/center-'+i+'.svg';
- $('#center-img').alt=c.name+'流程示意';
- $('#center-desc').textContent=c.name+' · 流程示意';
  $('#center-link').href=c.path;
  $('#center-link').textContent=c.label;
 });
@@ -40,7 +37,7 @@ selectors.forEach((button,i)=>button.onclick=()=>{
  d.querySelector('.close').onclick=()=>d.close();
  d.addEventListener('click',e=>{if(e.target!==d)return;const b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()});
 });
-const images={hero:['.hero-media img','子殷制造设备 · 历史实拍'],center:['#center-img',''],si:['.si-photo img','chcomct SI 研发界面 · 合成骨盆数据，未审核']};
+const images={hero:['.hero-media img','子殷制造设备 · 历史实拍'],center:['#center-img',''],si:['.si-photo img','联合实验室工作台 · 历史实拍']};
 all('[data-open-image]').forEach(button=>button.onclick=()=>{
  const [source,caption]=images[button.dataset.openImage];
  $('#large').src=$(source).src;$('#large').alt=$(source).alt;
@@ -48,9 +45,9 @@ all('[data-open-image]').forEach(button=>button.onclick=()=>{
 });
 const stories={
  pelvis:['骨科 · 孝感市中心医院','把骨块的位置看清楚',
- '<p>两例复杂骨盆骨折，医生想结合影像，从不同角度观察骨块之间的位置关系。</p><p>工程师根据影像重建骨盆结构，制作等比例实体模型。讨论时，医生可以转动实物，并与影像逐一对照。</p><small>本页以工作流程示意说明协作方式。</small>',centers[1].path,'阅读案例记录'],
- lung:['胸外科 · 技术演示','在屏幕上分层看肺部结构',
- '<p>打开图层演示，拖动角度滑块，尝试关闭一层，再打开它。观察角度和遮挡关系怎样改变。</p><small>演示采用几何图形，不使用病例数据。</small>','/cases/lung-case','进入三维演示'],
+ '<p>两例复杂骨盆骨折，医生想结合影像，从不同角度观察骨块之间的位置关系。</p><p>工程师根据影像重建骨盆结构，制作等比例实体模型。讨论时，医生可以转动实物，并与影像逐一对照。</p><small>配图为子殷设备实拍。案例以项目记录为准。</small>',centers[1].path,'阅读案例记录'],
+ lung:['胸外科 · 重建需求','哪些肺部结构需要放在一起看？',
+ '<p>先明确要观察的肺叶、气道或血管，再选择数字模型或实体模型。可将整理好的说明复制给工程师。</p><small>需求单只保存在当前页面。</small>','/cases/lung-case','填写重建需求单'],
  center:['医院合作 · 中心共建','从一个科室开始',
  '<ol><li><b>确定试点。</b> 医院选择首批科室，双方约定使用场景和首项交付。</li><li><b>明确分工。</b> 共同核对场地、人员、投入、数据处理方式及院内审批要求。</li><li><b>试运行。</b> 科室确认需求，工程师建模与复核，按需制造、质检和交接。</li><li><b>共同评估。</b> 回看交付时间、返工原因和科室反馈，再决定是否扩展。</li></ol>','/centers','查看共建方案']
 };
@@ -78,7 +75,17 @@ all('[data-story]').forEach(b=>b.onclick=()=>{
 });
 
 (()=>{const el=document.getElementById('layers-demo');if(!el)return;
- const range=el.querySelector('[type=range]'),checks=[...el.querySelectorAll('[type=checkbox]')],parts=[...el.querySelectorAll('i')];
- function redraw(){el.querySelector('.stacking').style.transform='rotateX(57deg) rotateZ('+range.value+'deg)';el.querySelector('output').textContent=range.value+'°';checks.forEach((c,i)=>parts[i].hidden=!c.checked);el.querySelector('[role=status]').textContent='已显示 '+checks.filter(c=>c.checked).length+' 层'}
- el.addEventListener('input',redraw);el.addEventListener('change',redraw);el.querySelector('button').onclick=()=>{range.value=25;checks.forEach(c=>c.checked=true);redraw()};redraw()
+ const result=el.querySelector('textarea'),copy=el.querySelector('[data-copy]'),note=el.querySelector('[role=status]');
+ function refresh(){
+  const selected=[...el.querySelectorAll('[name=focus]:checked')].map(e=>e.value);
+  const format=el.querySelector('[name=format]:checked').value;
+  result.value=selected.length?'我想沟通'+el.dataset.topic+'三维重建，重点观察'+selected.join('、')+'。'+(format==='先与工程师商议'?'交付形式想先与工程师商议。':'希望交付'+format+'。')+'请协助确认影像要求和交付周期。':'';
+  copy.disabled=!selected.length;
+  note.textContent=selected.length?'':'请至少选择一项观察重点。';
+ }
+ el.addEventListener('change',refresh);
+ el.querySelector('[data-reset]').onclick=()=>{el.querySelectorAll('input').forEach(i=>i.checked=i.defaultChecked);refresh()};
+ copy.onclick=async()=>{try{await navigator.clipboard.writeText(result.value);note.textContent='需求说明已复制。'}catch{result.focus();result.select();note.textContent='已选中说明，请使用系统复制功能。'}};
+ refresh();
 })();
+

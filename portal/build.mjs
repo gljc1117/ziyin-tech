@@ -32,6 +32,11 @@ for(const f of pages) {
 }
 assert(files.get('cert-iso13485.html').includes('已撤销'));
 assert(!files.has('phone.html')&&!files.has('review.js'));
+for(const [path,data] of files) {
+  const retired=/assets\/(?:news\/|steps\/|(?:si|01-track|02-section)\.webp)/;
+  assert(!retired.test(path),'Retired asset: '+path);
+  if(/\.(?:js|css|html)$/.test(path)) assert(!retired.test(data.toString()),'Retired reference: '+path);
+}
 if(fs.existsSync(root)) {
   assert(fs.existsSync(root+'/entry.js'),'Unexpected output directory');
   fs.rmSync(root,{recursive:true});
@@ -49,9 +54,9 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V7 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V8 | '+pages.size+' public pages | '+files.size+' verified files');
 
-// One-off V7 migration check, before Vercel changes production aliases.
+// Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
 if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_MESSAGE||'').includes('[verify-feed]')) {
   const endpoint=process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -76,7 +81,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V7 migration: anonymous public news read failed');
-  console.log('V7 migration: anonymous published news read verified');
+  assert(verified,'V8 release: anonymous public news read failed');
+  console.log('V8 release: anonymous published news read verified');
 }
 
