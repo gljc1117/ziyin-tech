@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "build": "next build",
+    "build": "node portal/build.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "test:trust": "node scripts/verify-candidate.mjs",
@@ -45,3 +45,4 @@
     "typescript": "^5"
   }
 }
+
