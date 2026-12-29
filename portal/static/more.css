@@ -705,3 +705,42 @@ article.prose .threshold-compare tbody th{background:#f0f8f7;color:#14394c}
 #gallery #large:is([src*="/sixth-"],[src*="/tianjin-"],[src*="/guangyuan-"],[src*="/xiaogan-"],[src*="/henan-"]){width:min(94vw,1060px);max-height:74dvh}
 #gallery #large:is([src*="/sixth-scanner."],[src*="/sixth-cabinets."],[src*="/sixth-equipment."],[src*="/sixth-exhibition."],[src*="/sixth-table."],[src*="/sixth-projects."],[src*="/sixth-discussion."],[src*="/sixth-corridor."],[src*="/tianjin-workshop."],[src*="/tianjin-window."],[src*="/tianjin-controls."]){width:min(94vw,480px)}
 @media(max-width:640px){.inner .dept13 h1,.detail12 .worktop h1{max-width:100%;text-wrap:pretty}}
+
+.inner .dept13 .scene13{max-width:460px;align-self:center}
+.inner .dept13 .scene13 .shot13{max-width:none}
+.inner .dept13 .scene13 button,.inner .pair14 button{border:1px solid #d4e3e4;background:#f5f9f9;border-radius:10px;overflow:hidden}
+.inner .dept13 .scene13 img,.inner .pair14 .shot13 img{display:block;object-fit:contain;object-position:center;width:100%;height:auto;max-height:354px;margin:0 auto}
+.inner :is(.plate-hip,.plate-pelvis,.plate-bronchus,.plate-lung,.plate-bones,.plate-socket) button{background:#141718;border-color:#263035}
+.inner .scene13 p{max-width:32em;color:#435e6c}
+.inner .scene13 figcaption,.inner .pair14 figcaption,.inner .set14 figcaption{white-space:normal;text-wrap:pretty}
+.inner .scene13 .plate-legs button{background:#b4b2b3}
+.inner .scene13 .plate-brace button{background:#d6d6d3}
+.inner .pair14{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:clamp(20px,2.1vw,36px);margin:8px 0 42px;padding:24px;background:#f2f7f7;align-items:center;border-radius:10px}
+.inner .pair14 .shot13 img{max-height:304px}
+.inner .pair14 .shot13{justify-self:start}
+.inner .pair14 .shot13 figcaption{font-size:14px;line-height:1.62;margin-top:10px}
+.inner .pair14 small{color:#007266;font-size:14px;font-weight:600;display:block;line-height:1.6;letter-spacing:.055em}
+.inner .pair14 h3{margin:8px 0 12px;font-size:clamp(20px,1.55vw,25px);line-height:1.5;color:#092a3e;text-wrap:pretty}
+.inner .pair14 p,.inner .set14 p{margin:0;color:#345265;font-size:16px;line-height:1.86}
+.inner .set14{border-top:1px solid #c1d3da;margin:24px 0 0;padding:24px 0 0}
+.inner .set14 figure{max-width:336px;justify-self:auto}
+.inner .set14 p{margin:9px 0 0;font-size:14px}
+.inner .campus12 .pair12{row-gap:22px}
+@media(max-width:1100px){.inner .pair14{padding:18px;gap:18px}}
+@media(max-width:740px){
+ .inner .pair14{grid-template-columns:minmax(0,1fr);margin:0 0 32px;gap:15px;padding:16px}
+ .inner .pair14 .shot13{max-width:none}
+ .inner .pair14 h3{margin:5px 0 8px}
+ .inner .dept13 .scene13 img,.inner .pair14 .shot13 img{max-height:min(86vw,338px)}
+ .inner .dept13 .scene13 p,.inner .pair14 .shot13 figcaption{margin-left:0;font-size:14px}
+ .inner .scene13 figcaption{margin-top:10px}
+ .inner .campus12 .pair12{row-gap:13px}
+}
+
+.inner .scene13 .shot13 button img,.inner .pair14 .shot13 button img{background:transparent}
+.inner .dept13 .scene13 :is(.plate-hip,.plate-bronchus) button,.inner .pair14 :is(.plate-pelvis,.plate-lung,.plate-bones,.plate-socket) button{background:#141718}
+.inner .dept13 .scene13 .plate-legs button{background:#b4b2b3}
+.inner .dept13 .scene13 .plate-brace button{background:#cececb}
+.inner .dept13 .scene13 .plate-digital svg{top:9px;right:9px;bottom:auto;width:38px;height:38px;padding:9px}
+.inner .dept13 h1 .phrase14{display:block;color:inherit;text-wrap:balance}
+@media(max-width:390px){.inner .detail12 .dept13 h1{font-size:6.45vw}}

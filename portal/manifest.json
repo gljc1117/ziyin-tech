@@ -9,10 +9,10 @@
       "pages.04.br",
       "pages.05.br"
     ],
-    "sha256": "3c9deb224048bf90615925663b3a2a571b3abc587ef7d34b59db898f4d530e7a"
+    "sha256": "94ac36fd746694b037ffbd78b8cbdbb5c2b92d4095e4ffb4705045db2cc4a5f4"
   },
   "art": {
-    "count": 118,
+    "count": 130,
     "parts": [
       "art.00.br",
       "art.01.br",
@@ -41,9 +41,11 @@
       "art.24.br",
       "art.25.br",
       "art.26.br",
-      "art.27.br"
+      "art.27.br",
+      "art.28.br",
+      "art.29.br"
     ],
-    "sha256": "df1995648cb1abebbea78fa8adcb19c10521dbf5c1bd4af854ae8e3c96e0612c"
+    "sha256": "b3f2b50155782c504e9257ec87087e5c06c17007a5b144832cbb07f8a6b54175"
   },
   "search": {
     "count": 1,
@@ -54,6 +56,6 @@
       "search.03.br",
       "search.04.br"
     ],
-    "sha256": "a3428cfe6326a5a95f3f8ecf2aaa7f104bfcbae99b56ea57fe2c399b3b24657a"
+    "sha256": "b8c18ae01d2ffc929e19b501f0e62308d9caf51eca1494abea01f323b4120f07"
   }
 }
