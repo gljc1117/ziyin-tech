@@ -1,0 +1,100 @@
+/* Scoped layouts for the company, campus and physical sample photographs. */
+.scope17,.xxlead17,.xxpair17,.specimens17,.twins17{display:grid;min-width:0}
+.scope17>* , .xxlead17>*,.xxpair17>*,.specimens17>*,.twins17>*{min-width:0}
+.scope17{grid-template-columns:2.55fr 1fr;gap:9%;align-items:end;margin:12px 0 clamp(28px,3vw,48px)}
+.inner .scope17 h2,.inner #samples17 h2{margin:0}
+.inner .scope17 p,.inner .xxcopy17 p,.inner .specintro17{font-size:clamp(16px,1.17vw,18px);line-height:1.88;color:var(--quiet);margin:15px 0 0;text-wrap:pretty}
+.routes17{display:grid;gap:0}
+.routes17 a,.xxnews17 a{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--teal);font-size:16px;font-weight:600;line-height:1.45;padding:11px 0;border-bottom:1px solid var(--line)}
+.routes17 a:hover,.xxnews17 a:hover{text-decoration:underline;text-underline-offset:5px}
+.routes17 span,.xxnews17 span{font-weight:400}
+#xinxiang{border-top:1px solid #c6dadd;padding-top:clamp(30px,3.2vw,50px)}
+.xxlead17{grid-template-columns:minmax(0,.85fr) minmax(0,1.33fr);gap:5%;align-items:center}
+.status17,.xxnews17,.links17{display:flex;align-items:center;flex-wrap:wrap}
+.status17{font-weight:600;gap:10px 20px;font-size:16px;color:var(--teal);letter-spacing:.04em}
+.status17 span{border-left:1px solid #a6c6c2;padding-left:18px;font-weight:500;letter-spacing:0}
+.inner .xxcopy17 h3{margin:15px 0 19px;font-size:clamp(26px,2.27vw,38px);line-height:1.4;letter-spacing:-.025em;color:var(--ink)}
+.xxnews17{gap:4px 26px;margin:16px 0 0}
+.xxnews17 a{padding:6px 0;border-bottom-color:#91c6bf}
+.xxpair17{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,34px);margin-top:clamp(22px,2.4vw,38px)}
+.plate17{min-width:0;margin:0}
+.plate17 button{background:#e4ebed;cursor:zoom-in;width:100%;padding:0;border:none;position:relative;display:block;overflow:hidden;border-radius:10px;aspect-ratio:16/9;color:#fff}
+.plate17 button img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .38s ease}
+.plate17 button:hover img{transform:scale(1.02)}
+.plate17 button:focus-visible,.xxcontrols17 button:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.plate17 button svg{position:absolute;right:14px;bottom:14px;background:#041c2dd9;color:#fff;border-radius:100%;width:43px;height:43px;padding:10px}
+.tag17{position:absolute;top:14px;left:14px;padding:6px 10px;border-radius:4px;line-height:1.45;font-size:13px;font-weight:500;background:#051828d6;color:white;letter-spacing:.04em}
+.plate17 figcaption,.inner .plate17 figcaption{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:4px 9px;text-align:left;padding:0;margin:12px 0 0;color:var(--ink);font-size:clamp(15px,1.12vw,17px);font-weight:600;line-height:1.5}
+.plate17 figcaption span{color:var(--quiet);font-size:14px;font-weight:400}
+.plate17:has(.tag17) figcaption span{display:none}
+.base-links .base-duet{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.5vw,40px)}
+.base-links .base-duet a>div{aspect-ratio:16/9}
+.base-links .base-duet .henan17{min-width:0;border-bottom:1px solid #c6dada}
+.base-links .henan17 a{border:0;padding-bottom:20px}
+.base-links .henan17 figcaption{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.base-links .base-duet p,.inner .base-links .base-duet p{margin-top:11px;font-size:clamp(16px,1.1vw,17px);line-height:1.8}
+.base-links .base-duet h3,.inner .base-links .base-duet h3{font-size:clamp(23px,1.89vw,31px)}
+.links17{gap:12px 24px;margin:22px 0}
+.products .links17 a.internal{margin:0}
+.inner #samples17{margin-inline:auto;padding-top:0}
+#samples17>.wrap{border-top:1px solid #c6dadd;padding-top:clamp(38px,4vw,66px)}
+#samples17 .headrow{margin:11px 0 0}
+.inner .specintro17{max-width:49em}
+.specimens17{grid-template-columns:1fr 1.21fr;gap:clamp(18px,1.8vw,32px);margin-top:30px}
+.twins17{gap:20px;grid-template-rows:1fr 1fr}
+.specimens17 .plate17{display:flex;flex-direction:column}
+.specimens17 .plate17 button{height:100%;aspect-ratio:auto;min-height:0;flex:1}
+.specimens17 .plate17 button img{position:absolute;inset:0}
+.specimens17>.plate17{min-height:min(55vw,840px)}
+.specimens17 .plate17 figcaption span{display:none}
+.specimens17 .plate-specimen-foot img{object-position:center 44%}
+.inner .note17{font-size:14px;line-height:1.75;color:var(--quiet);margin:24px 0 0}
+#gallery.group17{overflow:auto;max-height:95dvh}
+#gallery.group17 #large{display:block;object-fit:contain;object-position:center;width:auto;height:auto;max-width:94vw;max-height:calc(94dvh - 112px)}
+#gallery.group17 #gallery-title{margin:0 auto;line-height:1.55;color:#edf6fb;padding:11px 14px 5px}
+.xxcontrols17{display:flex;justify-content:center;align-items:center;gap:18px;padding:0 0 8px}
+.xxcontrols17[hidden]{display:none}
+.xxcontrols17 button{color:#fff;padding:0 8px;min-height:44px;background:transparent;font-weight:500;cursor:pointer;font-size:15px}
+.xxcontrols17 button:hover{color:var(--mint)}
+.xxcontrols17 span{color:var(--mint);font-size:14px;letter-spacing:.06em;min-width:46px}
+@media(max-width:1070px){
+ .scope17{gap:5%;grid-template-columns:2fr 1fr}
+ .xxlead17{grid-template-columns:1fr 1.16fr;gap:3%}
+ .xxlead17 .plate17 button{aspect-ratio:1.44}
+ .specimens17{grid-template-columns:1fr 1.2fr}
+ .specimens17>.plate17{min-height:56vw}
+ .specimens17 .plate17 button svg{width:35px;height:35px;right:9px;bottom:9px;padding:8px}
+}
+@media(max-width:840px){
+ .scope17,.xxlead17{grid-template-columns:1fr;gap:24px}
+ .routes17{display:flex;flex-wrap:wrap;gap:4px 20px}
+ .routes17 a,.xxnews17 a{font-size:15px;padding:5px 0;gap:7px}
+ .xxlead17 .plate17 button{aspect-ratio:16/9}
+ .base-links .base-duet{grid-template-columns:minmax(0,1fr);gap:32px}
+ .base-links .base-duet p{max-width:none}
+
+}
+@media(max-width:640px){
+ .specimens17{grid-template-columns:minmax(0,1fr);gap:21px}
+ .twins17{display:contents}
+ .specimens17>.plate17,.specimens17 .plate17{min-height:0}
+ .specimens17 .plate17 button{flex:none;height:auto;aspect-ratio:1.65}
+ .specimens17 .plate-specimen-tibia button{aspect-ratio:4/5}
+ .specimens17 .plate-specimen-tibia button img{object-position:center 62%}
+ .scope17{margin-top:10px;gap:13px}
+ .inner .scope17 h2,.inner #samples17 h2,.inner .base-links h2,.base-links h2{font-size:clamp(23px,6.8vw,30px);letter-spacing:-.02em}
+ .routes17{gap:9px 18px}
+ .xxcopy17 .status17{font-size:15px;gap:12px}
+ .xxcopy17 .status17 span{padding-left:12px}
+ .inner .xxcopy17 h3{margin:12px 0 8px;font-size:clamp(24px,6.65vw,31px)}
+ .inner .xxcopy17 p,.inner .scope17 p{margin-top:10px;line-height:1.78}
+ .xxpair17{grid-template-columns:1fr;gap:22px}
+ .plate17 button svg{width:37px;height:37px;bottom:10px;right:10px;padding:8px}
+ .tag17{font-size:12px;top:10px;left:10px;padding:4px 8px}
+ .plate17 figcaption,.inner .plate17 figcaption{margin-top:8px}
+ .inner .specimens17 .plate17 figcaption{font-size:14px}
+ .inside-hero .actions .samplebtn17{grid-column:1/-1}
+ .links17{gap:10px 16px}
+ #gallery.group17 #large{max-height:calc(94dvh - 148px)}
+}
+@media(prefers-reduced-motion:reduce){.plate17 button img{transition:none}}
