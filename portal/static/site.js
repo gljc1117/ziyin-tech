@@ -19,8 +19,9 @@ function external(parent){
 }
 external(document);
 const base='https://www.chcomct.cn';
-const centers=[{"name": "广元市第一人民医院", "desc": "中心启动六天后，驻点团队走进骨科、神经外科和妇科。面对同一个三维模型，不同科室的医生会问哪些问题？", "path": "/centers/guangyuan", "label": "进入广元专题　→", "report": "/news/guangyuan-first-hospital-center-launch-20261217", "src": "/zy-v6/assets/field/guangyuan-entry.webp", "alt": "广元市第一人民医院 · 3D 打印创新研究中心入口"}, {"name": "孝感市中心医院", "desc": "骨盆骨折的术前讨论需要看清骨块的位置，膝关节置换的规划则要落实到导板。走进孝感中心，看医生和工程师怎样选择交付方式。", "path": "/centers/xiaogan", "label": "进入孝感专题　→", "report": "/news/xiaogan-smart-medicine-research-20260820", "src": "/zy-v6/assets/field/xiaogan-gallery.webp", "alt": "孝感市中心医院 · 中心成果展示区"}, {"name": "河南中医药大学第一附属医院", "desc": "从院内专项协调会到中心投入使用，沿着科室提出需求、医工沟通、打印与质检这条路径，了解一项服务怎样落地。", "path": "/centers/henan", "label": "进入河南专题　→", "report": "/news/henan-tcm-center-operation-20261112", "src": "/zy-v6/assets/field/henan-collaboration.webp", "alt": "河南中医药大学第一附属医院 · 医工协作区"}, {"name": "天津市天津医院", "desc": "影像要覆盖哪些节段，哪些相邻结构需要保留，何时需要实体模型？从脊柱外科一病区的一次科室会，了解项目如何对接临床。", "path": "/centers/tianjin", "label": "进入天津专题　→", "report": "/news/tianjin-hospital-spine-ward1-20261216", "src": "/zy-v6/assets/field/tianjin-spine.webp", "alt": "天津市天津医院 · 脊柱外科一病区医学 3D 打印服务交流"}, {"name": "上海市第六人民医院", "desc": "从医学 3D 打印到跟骨骨折复位研究，上海六院临床团队和子殷工程师共同讨论怎样观察骨块、比较方案、复核局部。CalcAI 目前处于科研验证阶段。", "path": "/centers/shanghai-sixth", "label": "进入上海六院专题　→", "report": "/news/calcai-shanghai-sixth-foot-ankle-alliance-2026", "src": "/zy-v6/assets/field/sixth-meeting.webp", "alt": "足踝外科专科联盟第三次会议暨足踝联盟学术研讨会现场"}];
+const centers=[{"name": "广元市第一人民医院", "desc": "中心启动六天后，驻点团队走进骨科、神经外科和妇科。面对同一个三维模型，不同科室的医生会问哪些问题？", "path": "/centers/guangyuan", "label": "广元专题", "report": "/news/guangyuan-first-hospital-center-launch-20261217", "src": "/zy-v6/assets/field/guangyuan-entry.webp", "alt": "广元市第一人民医院 · 3D 打印创新研究中心入口", "work": "/cases/guangyuan-orthopedics", "study": "/research/guangyuan"}, {"name": "孝感市中心医院", "desc": "骨盆骨折的术前讨论需要看清骨块的位置，膝关节置换的规划则要落实到导板。走进孝感中心，看医生和工程师怎样选择交付方式。", "path": "/centers/xiaogan", "label": "孝感专题", "report": "/news/xiaogan-smart-medicine-research-20260820", "src": "/zy-v6/assets/field/xiaogan-gallery.webp", "alt": "孝感市中心医院 · 中心成果展示区", "work": "/cases/breath", "study": "/research/xiaogan"}, {"name": "河南中医药大学第一附属医院", "desc": "从院内专项协调会到中心投入使用，沿着科室提出需求、医工沟通、打印与质检这条路径，了解一项服务怎样落地。", "path": "/centers/henan", "label": "河南专题", "report": "/news/henan-tcm-center-operation-20261112", "src": "/zy-v6/assets/field/henan-collaboration.webp", "alt": "河南中医药大学第一附属医院 · 医工协作区", "work": "/cases/henan-tcm-3d-printing-service-2026", "study": "/research/henan"}, {"name": "天津市天津医院", "desc": "影像要覆盖哪些节段，哪些相邻结构需要保留，何时需要实体模型？从脊柱外科一病区的一次科室会，了解项目如何对接临床。", "path": "/centers/tianjin", "label": "天津专题", "report": "/news/tianjin-hospital-spine-ward1-20261216", "src": "/zy-v6/assets/field/tianjin-spine.webp", "alt": "天津市天津医院 · 脊柱外科一病区医学 3D 打印服务交流", "work": "/cases/spine", "study": "/research/tianjin"}, {"name": "上海市第六人民医院", "desc": "从医学 3D 打印到跟骨骨折复位研究，上海六院临床团队和子殷工程师共同讨论怎样观察骨块、比较方案、复核局部。CalcAI 目前处于科研验证阶段。", "path": "/centers/shanghai-sixth", "label": "上海六院专题", "report": "/news/calcai-shanghai-sixth-foot-ankle-alliance-2026", "src": "/zy-v6/assets/field/sixth-room.webp", "alt": "上海六院 · 3D 打印中心设备区", "work": "/cases/shanghai-sixth-calcai", "study": "/research/shanghai-sixth"}, {"name": "内蒙古医科大学第二附属医院", "desc": "从关节外科的个性化截骨导板，到运动医学中心的股骨骨道定位，内蒙古医科大学第二附属医院与子殷围绕骨科需求开展设计协作和成果转化。", "path": "/centers/inner-mongolia", "report": "/news/439c666a-4637-40fc-b7b6-cec39c6400ce", "label": "内医大二附院专题", "work": "/cases/b15c7b06-de83-4ecc-b7ab-00ef1510e883", "study": "/research/inner-mongolia", "src": "/zy-v6/assets/field/inner-mongolia-exchange.webp", "alt": "内蒙古医大二附院专家团赴沪 · 上海九院现场交流"}];
 const selectors=all('[data-center]');
+let latestCenter=0;
 selectors.forEach((button,i)=>button.onclick=()=>{
  const c=centers[i];
  selectors.forEach(a=>a.setAttribute('aria-pressed',String(a===button)));
@@ -28,12 +29,17 @@ selectors.forEach((button,i)=>button.onclick=()=>{
  $('#center-note').textContent=c.desc;
  $('#center-link').href=c.path;
  $('#center-link').textContent=c.label;
- $('#center-report').href=c.report;
+ latestCenter=i;
+ $('#center-case').href=c.work;
+ $('#center-study').href=c.study;
+ const news=$('#center-report');
+ news.textContent=i===5?'同院动态':'项目报道';
+ news.href=i===5&&!document.documentElement.hasAttribute('data-visit-live')?'/centers/inner-mongolia#reports':c.report;
  const centerImg=$('#center-img');
  centerImg.alt=c.alt;centerImg.src=c.src;
  $('#center-photo button').setAttribute('aria-label','放大查看'+c.alt);
  $('#center-desc').textContent=c.alt;
- const moreShanghai=$('.home-partner'); if(moreShanghai)moreShanghai.hidden=i===4;
+
 });
 [detail,gallery].forEach(d=>{
  d.querySelector('.close').onclick=()=>d.close();

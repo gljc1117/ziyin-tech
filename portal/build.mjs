@@ -25,7 +25,7 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 const pages=new Set(Object.values(routes));
-assert.equal(pages.size,491);
+assert.equal(pages.size,500);
 for(const f of pages) {
   const s=files.get(f);
   assert(s && s.includes('rel="canonical"') && !/内部审阅|私密预览|预览页/.test(s),f);
@@ -37,6 +37,14 @@ for(const key of ['xiaogan','guangyuan','henan','tianjin']) {
   const html=files.get(routes[route]);
   assert(html && html.includes('assets/field/'+key+'-') && html.includes('id="reports"'), route);
   assert(files.get('index-text.js').includes('"'+route+'":'), 'Missing search record '+route);
+}
+for(const slug of ['guangyuan','xiaogan','tianjin','henan','shanghai-sixth','inner-mongolia']){
+  const hub='/centers/'+slug;
+  const topic='/research/'+slug;
+  const a=files.get(routes[hub]),b=files.get(routes[topic]);
+  for(const section of ['scene','practice','studies','reports']) assert(a.includes('id="'+section+'"'),hub);
+  assert(a.includes('href="'+topic+'"')&&b.includes('href="'+hub+'"')&&b.includes('href="/cases/'),slug);
+  assert(files.get('index-text.js').includes('"'+topic+'":'),topic);
 }
 const hero='assets/hero.webp';
 assert.equal(createHash('sha256').update(files.get(hero)).digest('hex'),'dd8ef8e77663fbaf6765b4cd40250b583d4321903364ba4b56b7c4419ec860e6');
@@ -73,7 +81,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V10 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V11 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -100,7 +108,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V10 release: anonymous public news read failed');
-  console.log('V10 release: anonymous published news read verified');
+  assert(verified,'V11 release: anonymous public news read failed');
+  console.log('V11 release: anonymous published news read verified');
 }
 

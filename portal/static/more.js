@@ -47,7 +47,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
 (()=>{
  const section=document.querySelector('#journal .journal-grid,.journal-page #more .related');
  if(!section)return;
- const feed=createNewsFeed();
+ const feed=window.zyHomepageFeed=createNewsFeed();
  feed.load().then(()=>{
   if(!feed.published.size)return;
   const panel=document.createElement('div');panel.className='news-stream';
@@ -174,3 +174,44 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
   catch{const el=[...document.querySelectorAll('dd')].find(d=>d.textContent===b.dataset.number);if(el){const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);el.scrollIntoView({block:'center'})} info.textContent='已选中编号，可使用系统复制功能'}
  })
 })();
+
+/* Centre links follow the publishing desk. Never retain a withdrawn article as a static page. */
+(()=>{
+ const visit='/news/439c666a-4637-40fc-b7b6-cec39c6400ce';
+ if(location.pathname===visit){
+   const host=document.querySelector('.storybody .prose');
+   if(host&&!host.querySelector('.field-origin')){
+     const area=newsNode('div','');area.className='field-origin';
+     area.append(newsNode('span','沪蒙交流 · 相关专题'));
+     for(const [path,title] of [['/centers/inner-mongolia','内医大二附院 · 医工协作'],['/cases/b15c7b06-de83-4ecc-b7ab-00ef1510e883','同院案例 · 运动医学导板'],['/research/inner-mongolia','内医大二附院 · 成果转化'],['/centers/shanghai-sixth','上海六院 · 足踝科研']]){
+       const el=newsNode('a',title);el.href=path;el.className='arrowlink';el.append(newsNode('b','→'));area.append(el)
+     }
+     host.insertBefore(area,host.querySelector(':scope > .endlinks'))
+   }
+ }
+ const links=[...document.querySelectorAll('[data-visit]')];
+ const home=document.querySelector('#center-report');
+ if(links.length||home){
+   function switchLinks(available){
+     document.documentElement.toggleAttribute('data-visit-live',available);
+     for(const a of links){
+       if(available){a.href=visit;a.hidden=false}
+       else{a.href='/news?q=赴沪探访';a.hidden=true}
+     }
+     if(home&&document.querySelector('[data-center="5"][aria-pressed="true"]'))home.href=available?visit:'/centers/inner-mongolia#reports';
+   }
+   function update(){
+     const feed=window.zyHomepageFeed||createNewsFeed();
+     feed.load().then(()=>switchLinks(feed.published.has(visit))).catch(()=>switchLinks(false))
+   }
+   update();
+   if(!home)window.addEventListener('pageshow',e=>{if(e.persisted){switchLinks(false);update()}});
+ }
+ function go(){
+   if(!/^#(im-joint|im-transfer|sixth-filing|im-holder)$/.test(location.hash))return;
+   const li=document.getElementById(location.hash.slice(1)),year=li?.closest('details');
+   if(year){year.open=true;requestAnimationFrame(()=>li.scrollIntoView({block:'center',behavior:'instant'}))}
+ }
+ if(document.getElementById('history')){go();window.addEventListener('hashchange',go)}
+})();
+

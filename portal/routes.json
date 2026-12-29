@@ -491,5 +491,14 @@
  "/centers/tianjin": "center-tianjin.html",
  "/centers/shanghai-sixth": "center-shanghai-sixth.html",
  "/about/shanghai": "about-shanghai.html",
- "/about/inner-mongolia": "about-inner-mongolia.html"
+ "/about/inner-mongolia": "about-inner-mongolia.html",
+ "/research/guangyuan": "research-guangyuan.html",
+ "/research/xiaogan": "research-xiaogan.html",
+ "/research/henan": "research-henan.html",
+ "/research/tianjin": "research-tianjin.html",
+ "/research/shanghai-sixth": "research-shanghai-sixth.html",
+ "/research/inner-mongolia": "research-inner-mongolia.html",
+ "/cases/guangyuan-orthopedics": "case-guangyuan-orthopedics.html",
+ "/cases/shanghai-sixth-calcai": "case-shanghai-sixth-calcai.html",
+ "/centers/inner-mongolia": "center-inner-mongolia.html"
 }
