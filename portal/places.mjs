@@ -81,7 +81,7 @@ export function addPlaces(files,routes,read) {
  const terms=JSON.parse(original.slice(16,i));
  let results=get('/search');
  for (const [p,summary] of [
-  ['/about','上海子殷、内蒙古子殷与河南子殷科技有限公司。了解三地分工，查看新乡 3D 打印产业园内筹建中的运营中心设计效果图。'],
+  ['/about','上海子殷、内蒙古子殷与河南子殷科技有限公司。新乡运营中心筹建中，可查看医学工程展示厅、会议培训室、项目运营办公室和研发与数据中心的设计效果图。'],
   ['/products','产品注册资料、医学模型与截骨导板样件实拍。查看足部骨模型和膝关节导板的组合外观。']]) {
   const start='<a class="readrow" data-cat="网站栏目" href="'+p+'">';
   const pos=results.indexOf(start);
@@ -90,10 +90,16 @@ export function addPlaces(files,routes,read) {
   const row=results.slice(pos,end);
   results=once(results,row,row.replace(/<p>[\s\S]*?<\/p>/,()=>'<p>'+summary+'</p>'));
   assert(results.includes(summary));
-  terms[p]=terms[p]+' '+summary;
+  // Keep new text searchable even when the card summary is shorter than the page.
+  const section=p==='/about'?visit:samples;
+  const words=section.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+  terms[p]+=' '+summary+' '+words;
  }
- terms['/about']=terms['/about'].replace(/子殷科技门厅 · 历史实拍|子殷办公环境 · 历史实拍/g,'')+' 医学工程展示厅 会议培训室 研发与数据中心 项目运营办公室';
+ terms['/about']=terms['/about'].replace(/子殷科技门厅 · 历史实拍|子殷办公环境 · 历史实拍/g,'');
  terms['/products']+=' 足部骨模型 胫骨 股骨 截骨导板与骨模型';
+ for(const phrase of ['河南子殷科技有限公司','新乡运营中心','筹建中','设计效果图']){
+  assert(terms['/about'].includes(phrase) && results.includes(phrase),phrase);
+ }
  files.set(routes['/search'],results);
  files.set('index-text.js','window.siteText='+JSON.stringify(terms)+original.slice(i));
 }
