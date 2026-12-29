@@ -72,7 +72,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
   const search=$('#lookup'),bar=$('.filteropts'),buttons=all('[data-type]'),pages=$('.pages'),rows=all('[data-cat]'),list=$('.records'),order=$('#sorter'),limit=Number(box.dataset.limit);
   let active=buttons.find(x=>x.dataset.type===qs.get('channel'))?.dataset.type||'全部',page=Number(qs.get('p')||qs.get('page'))||1,asc=qs.get('order')==='asc';
   const strip=s=>s.toLowerCase().replace(/\s+/g,'');
-  const catalog=rows.map(row=>({row,text:strip(row.textContent+(row.dataset.author||'')+(window.siteText?.[row.getAttribute('href')]||''))}));
+  const catalog=rows.map(row=>({row,text:strip(row.textContent+(row.dataset.keywords||'')+(row.dataset.author||'')+(window.siteText?.[row.getAttribute('href')]||''))}));
   const global=!!document.querySelector('.search-page'),isArticles=global||!!order;
   const staticRows=rows.slice(),feed=createNewsFeed(),message=newsNode('p','正在同步已发布文章…');
   message.className='news-sync';message.setAttribute('role','status');
@@ -82,7 +82,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
    catalog.length=0;
    for(const row of rows){
     const key=row.getAttribute('href');
-    catalog.push({row,text:strip(row.querySelector('h3').textContent+(feed.published.get(key)?.summary??row.querySelector('p').dataset.original??row.querySelector('p').textContent)+(row.dataset.author||'')+(row.dataset.label||'')+row.dataset.cat+(row.querySelector('time')?.textContent||'')+(feed.bodies.get(key)||window.siteText?.[key]||''))});
+    catalog.push({row,text:strip(row.querySelector('h3').textContent+(feed.published.get(key)?.summary??row.querySelector('p').dataset.original??row.querySelector('p').textContent)+(row.dataset.keywords||'')+(row.dataset.author||'')+(row.dataset.label||'')+row.dataset.cat+(row.querySelector('time')?.textContent||'')+(feed.bodies.get(key)||window.siteText?.[key]||''))});
    }
   }
   function fullIndex(){
@@ -152,10 +152,19 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
  if($('#topic')){
   const topic=$('#topic'),draft=$('#draft'),copy=$('#copy'),msg=$('#copied');
   topic.value=/^[0-8]$/.test(qs.get('topic'))?qs.get('topic'):'2';
+  const docChoice=$('#doc-choice'),regDoc=$('#reg-doc');
+  if(regDoc){
+   // The query string can only select an existing public entry.
+   if(topic.value==='7'&&Array.from(regDoc.options).some(o=>o.value===qs.get('item')))regDoc.value=qs.get('item');
+   regDoc.onchange=refresh;
+  }
   function refresh(){
+   if(docChoice)docChoice.hidden=topic.value!=='7';
+   const requested=topic.value==='7'&&regDoc?.value?regDoc.selectedOptions[0]:null;
    const opt=topic.selectedOptions[0],title='合作咨询｜'+opt.textContent;
    $('#advice').textContent=opt.dataset.info;
-   draft.textContent='子殷团队，您好！\n我想咨询'+opt.textContent+'。\n\n单位与科室：\n需求说明：'+(opt.dataset.hint||opt.dataset.info)+'\n期望沟通时间：\n工作联系方式：';
+   const hint=requested?'请提供'+requested.textContent+'（'+requested.dataset.ref+'）的资料及适用的变更文件。\n具体型号与用途：':opt.dataset.hint||opt.dataset.info;
+   draft.textContent='子殷团队，您好！\n我想咨询'+opt.textContent+'。\n\n单位与科室：\n需求说明：'+hint+'\n期望沟通时间：\n工作联系方式：';
    $('.compose a').href='mailto:chcomct@163.com?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(draft.textContent);
    msg.textContent='';
   }
