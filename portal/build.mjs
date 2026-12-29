@@ -61,6 +61,26 @@ for (const item of ["/cases/shanghai-sixth-pediatric", "/cases/shanghai-sixth-an
 }
 assert(files.get(routes['/research/shanghai-sixth']).includes('CN 122721151 B'));
 assert(files.get(routes['/research/inner-mongolia']).includes('201920503726.5'));
+
+const photoUsage13=new Map();
+for (const f of pages) {
+ const html=files.get(f);
+ for(const tag of html.matchAll(/<main\b[^>]*>([\s\S]*?)<\/main>/g)) for(const match of tag[1].matchAll(/<img\b[^>]*?\bsrc="\/zy-v6\/(assets\/(?:field|photo)\/[^"]+\.webp)"/g)){
+  const key=match[1];
+  assert(files.has(key),key);
+  assert(!photoUsage13.has(key),'Repeated photo: '+key+' in '+f);
+  photoUsage13.set(key,f);
+ }
+ if(html.includes('class="scene13"')) assert(html.includes('data-zoom') && html.includes('#sources'),f);
+}
+const homeData=JSON.parse(files.get('site.js').toString().match(/const centers=(\[.*?\]);/)[1]);
+for(const {src} of homeData) {
+ const key=src.slice('/zy-v6/'.length);
+ assert(files.has(key) && (!photoUsage13.has(key)||photoUsage13.get(key)==='index.html'),key);
+ photoUsage13.set(key,'index.html');
+}
+assert.equal(homeData.length,6);
+assert([...pages].filter(f=>files.get(f).includes('class="scene13"')).length===6);
 const hero='assets/hero.webp';
 assert.equal(createHash('sha256').update(files.get(hero)).digest('hex'),'dd8ef8e77663fbaf6765b4cd40250b583d4321903364ba4b56b7c4419ec860e6');
 assert(files.get('index.html').includes('骨盆模型 · AI 示意图'));
@@ -96,7 +116,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V12 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V13 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -123,7 +143,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V12 release: anonymous public news read failed');
-  console.log('V12 release: anonymous published news read verified');
+  assert(verified,'V13 release: anonymous public news read failed');
+  console.log('V13 release: anonymous published news read verified');
 }
 

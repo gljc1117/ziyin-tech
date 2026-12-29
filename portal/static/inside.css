@@ -1,7 +1,7 @@
 [hidden]{display:none!important}
 .internal{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;color:var(--teal);line-height:1.55}
 .internal:hover{text-decoration:underline;text-underline-offset:5px}
-.feature{background-image:linear-gradient(104deg,#042138f5 4%,#052139ba 55%,#05213955),url(assets/photo/office.webp)}
+.feature{background-image:linear-gradient(104deg,#042138f5 4%,#052139ba 55%,#05213955)}
 .feature .internal{color:var(--mint)}
 .home-route{text-align:center;margin-top:34px}
 .inside-hero{background:#041a2b;isolation:isolate;color:white;position:relative;overflow:hidden}
