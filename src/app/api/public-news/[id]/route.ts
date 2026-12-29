@@ -1,15 +1,19 @@
+import reading from "../../../../../portal/reading.json";
 import { findPortalNews, responseHeaders } from "@/lib/portal-news";
 import { escapeText as esc, publicBody } from "@/lib/portal-markdown";
 import { navigation, footer } from "@/lib/portal-shell";
 export const dynamic = "force-dynamic";
 
-function respond(status: number, title: string, main: string, meta = "") {
+function respond(status: number, title: string, main: string, meta = "", educational = false) {
+  const top = educational ? navigation.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/, reading.nav)
+    .replace(/<a class="consult"[^>]*>[\s\S]*?<\/a>/g, "") : navigation;
+  const bottom = educational ? footer.replace(/<footer\b[\s\S]*?<\/footer>/, reading.foot) : footer;
   return new Response(
     '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">' +
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">' +
     '<meta name="theme-color" content="#041728"><title>' + esc(title) + '｜子殷科技</title>' +
-    meta + navigation + '<main id="main" tabindex="-1" class="inner articlepage">' +
-    main + '</main>' + footer,
+    meta + top + '<main id="main" tabindex="-1" class="inner articlepage">' +
+    main + '</main>' + bottom,
     { status, headers: {
       ...responseHeaders, "Content-Type": "text/html; charset=utf-8",
       "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; object-src 'none'",
@@ -40,7 +44,8 @@ export async function GET(_request: Request, context: {params: Promise<{id:strin
       '<a class="arrowlink" href="/news"><span>全部文章</span><b aria-hidden="true">→</b></a>' +
       '<a class="arrowlink" href="/journal"><span>医学工程专栏</span><b aria-hidden="true">→</b></a>' +
       '</div></div></aside></div>';
-    return respond(200, item.title, main, meta);
+    const educational = item.category === "学术观点" || /医学工程科普|瑜秀瞳芯讲医学工程|健康科普/.test(item.byline + " " + item.title);
+    return respond(200, item.title, main, meta, educational);
   } catch {
     return notice(503, "文章暂时无法读取，请稍后重试");
   }
