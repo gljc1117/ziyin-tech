@@ -560,5 +560,159 @@ export const NEWS_RESEARCH_20261230: CompanyNewsArticle[] = [
   }
  ]
 
+},
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图、三维重建模型图与三维打印实体模型照片，均取自病例总结文档（实体模型照片原图右侧的报告二维码已裁除）；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-28",
+ "dateLabel": "2026年12月30日 · 焦帅 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2026-12-30",
+ "id": "right-lower-limb-complex-fracture-3d-20261230",
+ "title": "右下肢股骨、髌骨与胫腓骨复杂骨折：多部位骨折块分色标记与等比例打印模型辅助术前规划一例",
+ "sourceTitle": "右下肢股骨、髌骨与胫腓骨复杂骨折：多部位骨折块分色标记与等比例打印模型辅助术前规划一例",
+ "summary": "63 岁男性右下肢股骨、髌骨与胫腓骨复杂骨折一例。普通 CT 冠状位、轴位与矢状位断层切片中骨折碎块互相重叠，难以直观看清全貌；基于 CT 数据完成右下肢骨性结构数字化三维重建，将各部位骨折碎块分色标记，使骨折移位与关节面破损立体呈现；再按重建模型制作等比例三维打印实体模型（股骨、髌骨与胫腓骨分段打印），不同骨折块区分展示，清晰还原骨折移位与关节面缺损形态，可供术前反复评估伤情、规划复位方案与钢板螺钉放置位置，并便于与患者家属沟通病情与手术思路。本例为单病例技术应用记录；原始记录未明确给出骨折分型、致伤机制、测量值、拟行术式与随访结果，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至2026年12月29日。年龄、性别以病例报告为准，骨折部位与模型所见来自病例总结文档；分割清单含股骨骨折块（编号至 23）、髌骨骨折块 1–6、胫骨骨折块 1–5、腓骨骨折块 1–2 及籽骨文件，打印文件为股骨上端/下端、胫腓骨上端/下端与髌骨分段部件，总结文档正文以股骨、髌骨、胫腓骨复杂骨折与等比例打印模型为主线，文中按总结口径表述。骨折分型、致伤机制、测量值、拟行术式、CT 层厚与随访结果原始记录未提供，文中标注缺项，未作推测性填充。总结文档内嵌 6 图逐张脱敏检查：CT 切面图与三维重建图无姓名、编号与日期烧录；2 张实体模型照片原图右侧带报告二维码，已裁除报告部分、仅保留模型后刊用。参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：右下肢股骨、髌骨与胫腓骨复杂骨折：多部位骨折块分色标记与等比例打印模型辅助术前规划一例。图示为本文框架。"
+ },
+ "gallery": [
+  {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-coronal.png",
+   "width": 1158,
+   "height": 753,
+   "alt": "图 1　CT 冠状位切面：右下肢断层影像，股骨远端、膝关节与胫腓骨对应关系可见"
+  },
+  {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-axial.png",
+   "width": 1277,
+   "height": 837,
+   "alt": "图 2　CT 轴状位切面：膝关节水平横断面，股骨远端骨折块与髌骨碎块可见"
+  },
+  {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-sagittal.png",
+   "width": 1226,
+   "height": 862,
+   "alt": "图 3　CT 矢状位切面：右下肢纵行断层影像，股骨远端、髌骨与胫腓骨骨折形态可见"
+  },
+  {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-model-reconstruction.png",
+   "width": 1097,
+   "height": 1002,
+   "alt": "图 4　三维重建整体视图：股骨、髌骨、胫骨与腓骨全长呈现，各部位骨折块分色标记"
+  },
+  {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-full.png",
+   "width": 250,
+   "height": 681,
+   "alt": "图 5　三维打印等比例实体模型（整体摆放）：膝关节周围骨折块与胫腓骨骨折形态实物呈现（原图右侧报告二维码已裁除）"
+  },
+  {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-parts.png",
+   "width": 287,
+   "height": 326,
+   "alt": "图 6　三维打印实体模型（分段部件）：股骨、髌骨与胫腓骨分段打印部件并列展示（原图右侧报告二维码已裁除）"
+  }
+ ],
+ "status": "approved",
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "63 岁男性，右下肢股骨、髌骨与胫腓骨复杂骨折。完成右下肢骨性结构三维重建并将各部位骨折碎块分色标记，立体呈现骨折移位与关节面破损；按重建模型制作等比例三维打印实体模型，辅助术前评估、复位与内固定规划及医患沟通。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 63 岁男性右下肢股骨、髌骨与胫腓骨复杂骨折，骨折跨越膝关节上下多个部位。普通 CT 只能输出冠状位、轴位、矢状位一张张断层切片，骨折碎块互相重叠，很难直观看清全貌，骨折移位与关节面破损情况需要在三维空间中逐块辨认（图 1–图 3）。原始记录未提供致伤机制与骨折分型，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "借助数字化三维重建技术，把每一块骨折碎片分色标记，原本藏在二维影像里的骨折移位、关节面破损问题立体地展现在眼前（图 4）。随后进行三维打印，按重建好的三维模型制作出等比例骨折实物模型，股骨、髌骨与胫腓骨分段打印、不同骨折块区分展示，清晰还原骨折移位、关节面缺损的形态（图 5、图 6）。医生可以借助模型术前反复评估伤情，规划复位方案，确定钢板、螺钉的放置位置，有助于减少术中反复透视、提升手术精准度与安全性；模型也便于和患者家属沟通病情，直观讲解手术思路，帮助家属更好理解治疗方案。原始记录未提供测量值与拟行术式，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "股骨远端、胫骨平台等膝关节周围复杂骨折同属关节周围骨折，二维断层图像难以给出多部位骨折块的三维全貌，复位策略与内固定、螺钉位置规划因此受限。针对复杂关节周围骨折的系统综述（纳入 7 项比较研究，部位包括股骨远端与胫骨平台）显示，三维辅助技术（含术前骨模型、手术导板与个体化植入物）与传统固定相比，多数研究中手术时间与出血量更少，部分研究复位精度更高、关节面台阶更小，功能结局多相近、并发症呈减少趋势，术前打印模型对复杂形态骨折的几何理解与钢板预塑形尤为有用[1]。胫骨平台骨折的系统综述与荟萃分析亦提示，三维打印辅助手术在手术时间、术中出血与骨折愈合时间方面显示出改善信号[2]；纳入 1074 例胫骨平台骨折的系统综述显示，三维辅助手术可缩短手术时间、减少出血与透视次数，但功能结局未见明确差异[3]。本例的技术路径在于把股骨、髌骨与胫腓骨各骨折块分色标记并制作等比例实体模型，使多部位骨折移位与关节面破损在术前即可逐块核对、反复模拟；仅作单病例技术应用记录，不作疗效推断。模型基于骨组织分割生成，受扫描层厚、金属伪影及骨质密度等因素影响，骨折线走行与碎骨块边界可能与术中实际存在细微差异，仅供术前评估与手术规划参考，不作为诊断或精确测量依据；本例分型、测量值、拟行术式与随访结果原始记录未提供，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "63 岁 / 男性"
+    ],
+    [
+     "部位",
+     "右下肢股骨、髌骨与胫腓骨复杂骨折（骨折移位、关节面破损）"
+    ],
+    [
+     "技术路径",
+     "三维重建＋骨折块分色标记＋等比例三维打印实体模型辅助术前规划"
+    ],
+    [
+     "缺项",
+     "分型、致伤机制、测量值、拟行术式、CT 层厚、随访"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-coronal.png",
+   "width": 1158,
+   "height": 753,
+   "alt": "图 1　CT 冠状位切面：右下肢断层影像，股骨远端、膝关节与胫腓骨对应关系可见"
+  },
+  "二、三维重建与术前规划": {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-model-reconstruction.png",
+   "width": 1097,
+   "height": 1002,
+   "alt": "图 4　三维重建整体视图：股骨、髌骨、胫骨与腓骨全长呈现，各部位骨折块分色标记"
+  },
+  "讨论": {
+   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-full.png",
+   "width": 250,
+   "height": 681,
+   "alt": "图 5　三维打印等比例实体模型（整体摆放）：膝关节周围骨折块与胫腓骨骨折形态实物呈现（原图右侧报告二维码已裁除）"
+  }
+ },
+ "references": [
+  {
+   "title": "Gong J, Sun Y, Ma Y, Han D, Ge J. Three-dimensional assisted techniques vs. conventional fixation in complex periarticular fractures: a systematic review of outcomes and complications. Front Bioeng Biotechnol. 2025;13:1725872. DOI: 10.3389/fbioe.2025.1725872",
+   "url": "https://doi.org/10.3389/fbioe.2025.1725872",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Xie L, Chen C, Zhang Y, Zheng W, Chen H, Cai L. Three-dimensional printing assisted ORIF versus conventional ORIF for tibial plateau fractures: a systematic review and meta-analysis. Int J Surg. 2018;57:35-44. DOI: 10.1016/j.ijsu.2018.07.012",
+   "url": "https://doi.org/10.1016/j.ijsu.2018.07.012",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Assink N, Reininga IHF, ten Duis K. Does 3D-assisted surgery of tibial plateau fractures improve surgical and patient outcome? A systematic review of 1074 patients. Eur J Trauma Emerg Surg. 2022;48(3):1737-1749. DOI: 10.1007/s00068-021-01773-2",
+   "url": "https://doi.org/10.1007/s00068-021-01773-2",
+   "verification": "search_summary"
+  }
+ ]
 }
 ];
