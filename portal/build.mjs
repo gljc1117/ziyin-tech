@@ -1,3 +1,4 @@
+import { addIssue05 } from './issue-05.mjs';
 import fs from 'node:fs';
 import {join,dirname} from 'node:path';
 import {brotliDecompressSync} from 'node:zlib';
@@ -24,8 +25,9 @@ for(const f of fs.readdirSync('portal/static')) {
   assert(/^[\w-]+\.(css|js)$/.test(f));
   files.set(f,read('static/'+f));
 }
+addIssue05(files, routes, read);
 const pages=new Set(Object.values(routes));
-assert.equal(pages.size,506);
+assert.equal(pages.size,507);
 for(const f of pages) {
   const s=files.get(f);
   assert(s && s.includes('rel="canonical"') && !/内部审阅|私密预览|预览页/.test(s),f);

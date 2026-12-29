@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="35" fill="#f5faff">
+<title>同一托盘平移前后的覆盖变化</title><rect width="1200" height="530" rx="24" fill="#09283c"/>
+<defs>
+<path id="bone" d="M0 -118 C-65 -179 -215 -155 -220 -12 C-227 155 -71 127 0 154 C64 134 220 153 220 -15 C218 -155 65 -179 0 -118Z"/>
+<path id="tray" d="M0 -62 C-68 -146 -182 -126 -184 -8 C-190 97 -91 102 0 117 C90 102 190 97 184 -8 C182 -126 68 -146 0 -62Z"/>
+<clipPath id="edge"><use href="#bone"/></clipPath></defs>
+<g transform="translate(300 257)">
+<text y="-191">平移前</text>
+<use href="#bone" fill="#efd7ae"/>
+<use href="#tray" x="0" fill="#ff854b"/>
+<g clip-path="url(#edge)"><use href="#tray" x="0" fill="#31caba"/></g>
+<use href="#bone" fill="none" stroke="#fff0d2" stroke-width="5"/>
+<text y="224" fill="#f1e0c5">边缘露出一圈骨面</text></g><g transform="translate(900 257)">
+<text y="-191">向右平移后</text>
+<use href="#bone" fill="#efd7ae"/>
+<use href="#tray" x="87" fill="#ff854b"/>
+<g clip-path="url(#edge)"><use href="#tray" x="87" fill="#31caba"/></g>
+<use href="#bone" fill="none" stroke="#fff0d2" stroke-width="5"/>
+<text y="224" fill="#ffab7c">右边伸出，左边露得更多</text></g>
+<path d="M544 257H650L624 235M650 257L624 279" stroke="#f5faff" stroke-width="8" fill="none"/></svg>

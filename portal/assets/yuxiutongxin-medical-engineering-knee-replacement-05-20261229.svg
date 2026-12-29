@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="35" fill="#f5faff">
+<title>全膝置换示意｜看得见的金属和不易显影的垫片</title><rect width="1200" height="580" rx="24" fill="#09283c"/>
+<defs><linearGradient id="steel"><stop stop-color="#879db2"/><stop offset=".25" stop-color="#f9fdff"/><stop offset=".61" stop-color="#93aabc"/><stop offset="1" stop-color="#edf5fe"/></linearGradient></defs>
+<path stroke="#426075" d="M564 54V528"/>
+<g transform="translate(282 0)">
+<text y="59">模拟 X 光片</text>
+<g fill="#435968" stroke="#91a5b0" stroke-width="5">
+<path d="M-60 92 Q-52 159 -118 199 L-118 246 L118 246 L118 199 Q52 159 60 92"/>
+<path d="M-140 373 Q-138 420 -90 442 Q-60 459 -59 541 H59 Q60 459 90 442 Q138 420 140 373Z"/>
+</g>
+<g fill="white">
+<path d="M-118 200 L-118 241H118V200 C193 286 88 358 26 279 Q0 247 -26 279 C-88 358 -193 286 -118 200Z"/>
+<path d="M-147 346 H147 V374 H24 L13 463 H-13 L-24 374 H-147Z"/>
+</g>
+</g>
+<g transform="translate(820 0)">
+<text y="59">补上垫片后的示意</text>
+<g fill="#efd7ae" stroke="#ffedcd" stroke-width="5">
+<path d="M-60 92 Q-52 159 -118 199 L-118 246 L118 246 L118 199 Q52 159 60 92"/>
+<path d="M-140 373 Q-138 420 -90 442 Q-60 459 -59 541 H59 Q60 459 90 442 Q138 420 140 373Z"/>
+</g>
+<g fill="url(#steel)">
+<path d="M-118 200 L-118 241H118V200 C193 286 88 358 26 279 Q0 247 -26 279 C-88 358 -193 286 -118 200Z"/>
+<path d="M-147 346 H147 V374 H24 L13 463 H-13 L-24 374 H-147Z"/>
+</g>
+<path fill="#41e3ce" d="M-142 298 Q-80 333 -26 292 Q0 278 26 292 Q80 333 142 298 L142 346 H-142Z"/></g>
+<path d="M879 127H1010 M951 254H1010 M950 327H1010 M946 360H986L1010 399 M883 497H1010" stroke="#cbdbea" stroke-width="3" fill="none"/>
+<g text-anchor="start" x="1025" font-size="33"><text x="1025" y="138">股骨</text><text x="1025" y="265">金属弧</text><text x="1025" y="338" fill="#41e3ce">垫片</text><text x="1025" y="410">托盘</text><text x="1025" y="508">胫骨</text></g></svg>
