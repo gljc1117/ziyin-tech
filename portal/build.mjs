@@ -35,6 +35,19 @@ const synced=syncEditorial(files,routes,await publicCatalog(),JSON.parse(read('r
 buildReading(files, routes, read);
 addPlaces(files, routes, read);
 buildGuide(files, routes);
+// Recheck finished output after all overlays. A new public article must have
+// one canonical page, one listing per surface and a full-text record.
+const publishedHtml=['/news','/search'].map(p=>files.get(routes[p]));
+const fullText=files.get('index-text.js').toString();
+for(const [url,file] of Object.entries(synced)){
+  const html=files.get(file);
+  assert(html.includes('rel="canonical" href="https://www.chcomct.cn'+url+'"'),file);
+  assert(!/<h[23][^>]*>\s*#{1,6}\s/.test(html),'Unprocessed heading');
+  for(const surface of publishedHtml){
+    assert.equal(surface.split('href="'+url+'"').length,2,'Expected one link to '+url);
+  }
+  assert.equal(fullText.split(';window.siteText['+JSON.stringify(url)+']=').length,2,'Missing or duplicate index record '+url);
+}
 const pages=new Set(Object.values(routes));
 assert.equal(pages.size,508+Object.keys(synced).length);
 for(const f of pages) {

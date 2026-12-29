@@ -8,8 +8,16 @@ const str=value=>String(value??'').replaceAll('瑜秀曈芯','瑜秀瞳芯');
 const escape=value=>str(value).replaceAll('&','&amp;').replaceAll('<','&lt;')
  .replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 const isUUID=/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i;
-const isClinical=a=>!!a.caseProfile||/临床案例|临床病例|病例分享|病例报告|病例展示|病例总结|单病例|病例信息已经脱敏|患者知情同意|住院号|报告二维码/.test(
- [a.category,a.title,a.dateLabel,a.sourceAttribution,a.summary,a.referenceNote].join(' '));
+export function needsReview(a){
+ if(a.caseProfile||/临床案例|临床病例|病例分享|病例报告|病例展示|病例总结|单病例|病例信息已经脱敏|患者知情同意|住院号|报告二维码/.test(
+  [a.category,a.title,a.dateLabel,a.sourceAttribution,a.summary,a.referenceNote].join(' ')))return true;
+ // A mislabelled article can still contain case markers anywhere in its text.
+ // These checks are a backstop, not a substitute for the human release review.
+ const text=JSON.stringify([a.id,a.title,a.dateLabel,a.byline,a.summary,a.sourceAttribution,
+  a.sections,a.sectionTables,a.referenceNote,a.references,a.gallery,a.sectionImages,a.cover])
+  .normalize('NFKC').replace(/[\s\u200b-\u200d\ufeff]/gu,'');
+ return /单病例|本病例|该患者|病例已脱敏|个案报告|报告二维码|病历号|住院号|门诊号|就诊号|患者编号|患者姓名|病人姓名|身份证号|患者电话|Patient(?:ID|Name)|禁止公开|不予公开|不得公开|不允许公开|不同意公开|未经授权|未获授权|禁止外传|仅供内部|待脱敏|待授权|禁止发布|暂缓发布|未脱敏/i.test(text);
+}
 // Match the original editorial publication date, rather than the event date.
 function publication(a,dates){
  const suffix=/-([0-9]{4})([0-9]{2})([0-9]{2})$/.exec(a.id);
@@ -25,7 +33,7 @@ export function candidates({articles,dates,canDisplayNews},routes,now){
   if(!/^[a-z0-9][a-z0-9_-]{0,186}$/.test(a.id)||isUUID.test(a.id))continue;
   if(Object.hasOwn(routes,pathOf(a.id))){counts.existing++;continue}
   // Editorial approval cannot silently expand a clinical grant or identify a hospital.
-  if(isClinical(a)){counts.review++;continue}
+  if(needsReview(a)){counts.review++;continue}
   const date=publication(a,dates);
   if(date>now){counts.scheduled++;continue}
   assert(!results.has(a.id),'Duplicate new editorial slug');
@@ -55,12 +63,14 @@ function grid(t){
   '<thead><tr>'+cells(t.columns,'th')+'</tr></thead><tbody>'+
   t.rows.map(row=>'<tr>'+cells(row,'td')+'</tr>').join('')+'</tbody></table></div>';
 }
+// Preserve the limitation itself, changing the internal lead-in only.
+const lead=a=>str(a.summary).replaceAll('限定须保留：','证据局限：');
 function render(row,source,reading){
  const {a,path,category,date,by}=row;
- const title=escape(a.title),summary=escape(a.summary);
+ const title=escape(a.title),summary=escape(lead(a));
  const heads=[],grids=new Map(Object.entries(a.sectionTables||{}));
  const sections=a.sections.map((s,i)=>{
-  const h=escape(s.heading),tag=s.headingLevel===3?'h3':'h2';
+  const h=escape(str(s.heading).replace(/^\s*#{1,6}\s+/u,'')),tag=s.headingLevel===3?'h3':'h2';
   if(h)heads.push('<a href="#s'+i+'">'+h+'</a>');
   const t=grids.get(s.heading);grids.delete(s.heading);
   return (h?'<'+tag+' id="s'+i+'">'+h+'</'+tag+'>':'')+
@@ -83,7 +93,7 @@ function render(row,source,reading){
  const page=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
  <link rel="canonical" href="${domain}${path}"><script src="/zy-v6/entry.js"></script>
- <meta name="theme-color" content="#041728"><meta name="description" content="${escape(Array.from(a.summary||a.title).slice(0,155).join(''))}">
+ <meta name="theme-color" content="#041728"><meta name="description" content="${escape(Array.from(lead(a)||a.title).slice(0,155).join(''))}">
  <title>${title}｜子殷科技</title><link rel="stylesheet" href="/zy-v6/editorial.css">${top}
  <main id="main" tabindex="-1" class="inner articlepage"><section class="headline wrap">
  <div class="crumbs"><a href="/">首页</a><i>/</i><a href="/news">全部文章</a><i>/</i><span>${escape(category)}</span></div>
@@ -98,7 +108,7 @@ function render(row,source,reading){
  return {page,text:[a.title,by,category,date,text].map(str).join(' ')};
 }
 function card({a,path,category,date,by,channel},global){
- const intro=Array.from(a.summary||'');
+ const intro=Array.from(lead(a));
  return `<a class="readrow" href="${path}" data-cat="${global?'文章':channel}" data-label="${escape(category)}" data-date="${date}" data-author="${escape(by)}" hidden><div><span>${escape(category)}</span><time>${date}</time></div><div><h3>${escape(a.title)}</h3><p>${escape(intro.slice(0,145).join(''))}${intro.length>145?'…':''}</p></div><strong>${global?'查看':'阅读'} →</strong></a>`;
 }
 export function syncEditorial(files,routes,source,reading,now=new Date(Date.now()+8*3600000).toISOString().slice(0,10)){
