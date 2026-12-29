@@ -25,7 +25,7 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 const pages=new Set(Object.values(routes));
-assert.equal(pages.size,500);
+assert.equal(pages.size,506);
 for(const f of pages) {
   const s=files.get(f);
   assert(s && s.includes('rel="canonical"') && !/内部审阅|私密预览|预览页/.test(s),f);
@@ -46,6 +46,19 @@ for(const slug of ['guangyuan','xiaogan','tianjin','henan','shanghai-sixth','inn
   assert(a.includes('href="'+topic+'"')&&b.includes('href="'+hub+'"')&&b.includes('href="/cases/'),slug);
   assert(files.get('index-text.js').includes('"'+topic+'":'),topic);
 }
+const product=files.get(routes['/products']);
+const labPath='assets/field/joint-lab.webp';
+assert(product.includes(labPath)&&!product.includes('photo/hall.webp'));
+assert.equal(createHash('sha256').update(files.get(labPath)).digest('hex'),'5f20548534b0f0c46ff17df65da1c57c0d3e537d85ba3f60b5abbd61d46a6943');
+for (const item of ["/cases/shanghai-sixth-pediatric", "/cases/shanghai-sixth-ankle", "/cases/tianjin-joint", "/cases/tianjin-acetabulum", "/cases/henan-rehab", "/cases/henan-thoracic"]) {
+ const k=item.split('/')[2].replace(/-[^-]+$/,'');
+ const ctr='/centers/'+k;
+ assert(files.get(routes[ctr]).includes('href="'+item+'"'));
+ assert(files.get(routes[item]).includes('href="'+ctr+'"'));
+ assert(files.get('index-text.js').includes('"'+item+'":'));
+}
+assert(files.get(routes['/research/shanghai-sixth']).includes('CN 122721151 B'));
+assert(files.get(routes['/research/inner-mongolia']).includes('201920503726.5'));
 const hero='assets/hero.webp';
 assert.equal(createHash('sha256').update(files.get(hero)).digest('hex'),'dd8ef8e77663fbaf6765b4cd40250b583d4321903364ba4b56b7c4419ec860e6');
 assert(files.get('index.html').includes('骨盆模型 · AI 示意图'));
@@ -81,7 +94,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V11 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V12 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -108,7 +121,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V11 release: anonymous public news read failed');
-  console.log('V11 release: anonymous published news read verified');
+  assert(verified,'V12 release: anonymous public news read failed');
+  console.log('V12 release: anonymous published news read verified');
 }
 

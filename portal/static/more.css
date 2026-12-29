@@ -577,3 +577,68 @@ article.prose .threshold-compare tbody th{background:#f0f8f7;color:#14394c}
  .hop11 a{font-size:13px}
 }
 
+
+/* V12 | product banner & department field notes */
+.inner .inside-hero.lab12 .scene.field-photo img{object-position:57% 23%}
+.inner .inside-hero.lab12 .scene.field-photo:after{background:linear-gradient(90deg,#041a2b 41%,#041a2bc9 45%,transparent 58%),linear-gradient(0deg,#03162791,transparent 20%)}
+.inner .inside-hero.lab12 .caption{background:#031d31e3;border:1px solid #b8e5eb63;min-height:44px;padding:0 14px;z-index:2;line-height:1.3}
+.lab12 .caption svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.6;fill:none}
+.lab12 .caption:hover,.lab12 .caption:focus-visible{background:#07485b;color:var(--mint)}
+.inner .alt12{display:inline-flex;align-items:center;font-size:16px;min-height:46px;color:#04695e}
+.inner .paper12{display:flex;align-items:center;color:#dcfcfa;font-size:15px;min-height:44px;margin-top:8px;width:fit-content}
+.inner .paper12:hover{color:var(--mint)}
+.campus12,.relate12{padding-block:clamp(46px,5vw,86px)}
+.relate12 .more12{margin:0}
+.more12{margin-top:clamp(40px,4.2vw,68px)}
+.inner .more12 h2{font-size:clamp(24px,2vw,34px);margin:0 0 19px}
+.pair12,.papers12{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4%;margin-top:24px}
+.inner .pair12 a{display:block;position:relative;padding:24px 46px 25px 0;border-top:2px solid var(--teal);border-bottom:1px solid var(--line);color:var(--ink,#082339);text-decoration:none}
+.inner .pair12 a:after{display:none}
+.inner .pair12 span,.inner .papers12 small{display:block;color:#0a6b60;font-size:15px;line-height:1.7;margin-bottom:10px;font-weight:600}
+.pair12 strong{font-size:clamp(20px,1.55vw,26px);line-height:1.55;display:block;text-wrap:pretty}
+.pair12 a:hover strong{color:var(--teal)}
+.pair12 i{position:absolute;right:5px;top:21px;font:normal 27px/1 Arial;color:var(--teal)}
+.inner .clarify12{font-size:16px;color:#485e70;line-height:1.8;margin-top:14px}
+.papers12 article{border-top:2px solid #117567;padding-top:26px;display:flex;align-items:flex-start;flex-direction:column}
+.inner .papers12 h3{font-size:clamp(22px,1.7vw,27px);line-height:1.48;margin:2px 0 15px}
+.inner .papers12 p{line-height:1.9;font-size:17px;color:#405867;flex:1}
+.inner .papers12 a{margin-top:14px;min-height:44px;display:flex;align-items:center}
+.inner .register12{border-block:1px solid #8aafb4;margin-left:12%;padding:30px 0 22px;align-self:center}
+.register12 small{font-size:16px;color:#00685f;font-weight:600}
+.inner .register12 strong{font-size:clamp(31px,3.4vw,56px);color:#092a40;line-height:1.28;letter-spacing:.025em;margin:20px 0 8px}
+.inner .register12 p{font-size:17px;line-height:1.6;margin-bottom:11px}
+.register12 a{display:inline-flex;align-items:center;gap:12px;color:#04695b;min-height:44px;font-weight:600}
+.register12 a span{font-size:22px}
+.inner .book12{padding-top:16px}
+.inner .book12 .arrowlink{padding:12px 0;min-height:48px}
+.book12 a.external:after{display:none}
+.inner .note12{border-left:3px solid var(--teal);padding:18px 22px;background:#eff6f6;font-size:16px}
+.campus12,.more12,#sources,#reading,#band{scroll-margin-top:40px}
+@media(min-width:976px){.detail12 .worktop{grid-template-columns:1.15fr 1fr}}
+@media(max-width:975px){.inner .register12{margin:0}.inner .pair12 a{padding-right:30px}.inner .alt12{font-size:15px}}
+@media(max-width:760px){
+.inner .inside-hero.lab12{--art-height:min(69.6vw,472px)}
+.inner .inside-hero.lab12 .scene.field-photo img{object-position:center 15%}
+.inner .inside-hero.lab12 .scene.field-photo:after{background:linear-gradient(0deg,#041a2b,transparent 32%)}
+.inner .inside-hero.lab12 .caption{top:calc(var(--art-height) - 52px);font-size:12px;min-height:44px;padding-inline:10px}
+.inner .register12{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding-block:18px}
+.inner .register12 p{grid-column:1/-1;font-size:15px;margin:0}
+.inner .register12 strong{font-size:25px;margin:0}
+.inner .register12 small{grid-column:1/-1;font-size:14px}
+.inner .register12 a{grid-area:2/2;min-height:44px;font-size:14px;gap:5px;align-self:center}
+.inner .pair12,.inner .papers12{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:18px}
+.inner .pair12 a{padding:17px 36px 21px 0}
+.pair12 i{top:16px;right:0}.inner .pair12 span{margin-bottom:7px;font-size:14px}
+.inner .papers12 p,.inner .clarify12{font-size:16px}
+.inner .alt12{min-height:44px}
+.inner .more12 h2{font-size:23px;line-height:1.5}
+.inner .case-grid .record-label{line-height:1.65}
+}
+.inner .portrait12{max-width:330px;justify-self:center;width:100%}
+.inner .portrait12 figcaption{line-height:1.5;padding-top:9px}
+.inner .portrait12 button img{width:100%;height:auto;max-height:none}
+@media(max-width:760px){.inner .portrait12{max-width:276px}}
+.inner .doi12{color:#39596a;font-size:14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 9px;line-height:1.6;max-width:100%;margin:6px 0}
+.doi12 span{font:600 12px Arial;letter-spacing:.055em;color:#096358}
+.doi12 code{font:14px/1.7 ui-monospace,monospace;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+.inner .note-ref12{margin:20px 0 0;font-size:14px;line-height:1.7;color:#476273}
