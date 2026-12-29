@@ -1,3 +1,4 @@
+import {buildReading} from './reading.mjs';
 import { addIssue05 } from './issue-05.mjs';
 import fs from 'node:fs';
 import {join,dirname} from 'node:path';
@@ -26,6 +27,7 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 addIssue05(files, routes, read);
+buildReading(files, routes, read);
 const pages=new Set(Object.values(routes));
 assert.equal(pages.size,507);
 for(const f of pages) {
@@ -123,7 +125,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V15 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V16 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -150,7 +152,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V15 release: anonymous public news read failed');
-  console.log('V15 release: anonymous published news read verified');
+  assert(verified,'V16 release: anonymous public news read failed');
+  console.log('V16 release: anonymous published news read verified');
 }
 

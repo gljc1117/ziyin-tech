@@ -31,7 +31,15 @@ document.addEventListener('click',e=>{
  }
 });
 if($('#find')){
- const search=$('#find'),essays=all('[data-essay]'),stack=$('#essays'),order=$('.order');
+ const search=$('#find'),stack=$('#essays'),order=$('.order');
+ const essays=all('[data-essay]');
+ stack.addEventListener('series-update',()=>{
+  const forward=order.getAttribute('aria-pressed')==='true';
+  const seq=all('[data-essay]').sort((a,b)=>parseInt(b.textContent.match(/\d+/)[0],10)-parseInt(a.textContent.match(/\d+/)[0],10));
+  essays.splice(0,essays.length,...seq);
+  (forward?[...essays].reverse():essays).forEach(a=>stack.append(a));
+  find();
+ });
  const normalize=s=>s.toLowerCase().replace(/\s/g,'');
  function find(){
   const needle=normalize(search.value);let matches=0;

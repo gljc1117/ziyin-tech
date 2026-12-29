@@ -1,0 +1,4 @@
+{
+  "nav": "<nav aria-label=\"专栏导航\" id=\"nav\" data-reading><a href=\"/\">首页</a><a aria-current=\"page\" href=\"/journal\">医学工程专栏</a><a href=\"/journal#column\">系列目录</a><a href=\"/journal#field\">现场手记</a><a href=\"/news\">全部文章</a><a href=\"/search\" class=\"navsmall\">全站搜索</a></nav>",
+  "foot": "<footer data-education><div class=\"wrap\"><div class=\"foot-top\"><div><h2>瑜秀瞳芯讲医学工程</h2></div><a class=\"btn glass\" href=\"#main\">返回顶部 ↑</a></div><div class=\"legal\"><span>本页仅供知识交流，不替代个体诊疗建议。　<a href=\"/medical-disclaimer\">医疗信息与使用说明</a></span><span>© 上海子殷科技有限公司　<a href=\"https://beian.miit.gov.cn/\" rel=\"noopener\">蒙ICP备2025030436号-1</a>　<a href=\"/privacy\">隐私与数据安全</a></span></div></div></footer>"
+}
