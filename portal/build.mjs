@@ -85,7 +85,8 @@ for (const f of pages) {
  const html=files.get(f);
  if(!html.includes('class="scene13"'))continue;
  assert(html.includes('id="detail-view"') && html.includes('class="set14"'),f);
- assert.equal((html.match(/<img[^>]+src="\/zy-v6\/assets\/field\/plate-/g)||[]).length,2,f);
+ const plates=html.match(/<img[^>]+src="\/zy-v6\/assets\/field\/plate-/g)||[];
+ assert.equal(plates.length, f===routes['/cases/henan-rehab'] ? 3 : 2, f);
 }
 const hero='assets/hero.webp';
 assert.equal(createHash('sha256').update(files.get(hero)).digest('hex'),'dd8ef8e77663fbaf6765b4cd40250b583d4321903364ba4b56b7c4419ec860e6');
@@ -122,7 +123,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V14 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V15 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -149,7 +150,7 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V14 release: anonymous public news read failed');
-  console.log('V14 release: anonymous published news read verified');
+  assert(verified,'V15 release: anonymous public news read failed');
+  console.log('V15 release: anonymous published news read verified');
 }
 
