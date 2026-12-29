@@ -36,7 +36,7 @@ function issueDate(v){
 }
 function storyRow(path,article,global){
  const el=document.createElement('a');el.className='readrow';el.href=path;el.hidden=true;
- const label=article.category||'公司动态',kind=label==='学术观点'?'子殷洞察':['公司动态','临床案例'].includes(label)?'企业动态':'项目实践';
+ const label=article.category||'公司动态',kind=label==='学术观点'?'子殷洞察':label==='临床案例'?'临床案例':label==='公司动态'?'企业动态':'项目实践';
  el.dataset.cat=global?'文章':kind;el.dataset.label=label;el.dataset.author=article.byline||'';
  const info=document.createElement('div'),main=document.createElement('div');
  info.append(newsNode('span',label),newsNode('time',issueDate(article.published_at)));
@@ -48,17 +48,22 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
  const section=document.querySelector('#journal .journal-grid,.journal-page #more .related');
  if(!section)return;
  const feed=window.zyHomepageFeed=createNewsFeed();
- feed.load().then(()=>{
-  if(!feed.published.size)return;
-  const panel=document.createElement('div');panel.className='news-stream';
+ const local=Array.from(document.querySelector('#editorial-latest')?.content.querySelectorAll('a')||[],
+  a=>({path:a.getAttribute('href'),date:a.querySelector('time').textContent,title:a.querySelector('span').textContent}));
+ let panel;
+ function display(){
+  const online=Array.from(feed.published,([path,item])=>({path,title:item.title,date:issueDate(item.published_at)}));
+  const entries=online.concat(local).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
+  if(!entries.length)return;
+  if(!panel){panel=document.createElement('div');panel.className='news-stream';section.after(panel)}
   const head=newsNode('h3','子殷研究与实践'),allLink=newsNode('a','全部文章 →');allLink.href='/news';
-  head.append(allLink);panel.append(head);
-  for(const [path,item] of [...feed.published].slice(0,3)){
+  head.append(allLink);panel.replaceChildren(head);
+  for(const {path,title,date} of entries){
    const a=document.createElement('a');a.href=path;
-   a.append(newsNode('time',issueDate(item.published_at)),newsNode('span',item.title));panel.append(a);
+   a.append(newsNode('time',date),newsNode('span',title));panel.append(a);
   }
-  section.after(panel);
- }).catch(()=>{});
+ }
+ display();feed.load().then(display).catch(()=>{});
 })();
 
 'use strict';
@@ -72,6 +77,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
   const search=$('#lookup'),bar=$('.filteropts'),buttons=all('[data-type]'),pages=$('.pages'),rows=all('[data-cat]'),list=$('.records'),order=$('#sorter'),limit=Number(box.dataset.limit);
   let active=buttons.find(x=>x.dataset.type===qs.get('channel'))?.dataset.type||'全部',page=Number(qs.get('p')||qs.get('page'))||1,asc=qs.get('order')==='asc';
   const strip=s=>s.toLowerCase().replace(/\s+/g,'');
+  if(order)rows.sort((a,b)=>(b.dataset.date||'').localeCompare(a.dataset.date||''));
   const catalog=rows.map(row=>({row,text:strip(row.textContent+(row.dataset.keywords||'')+(row.dataset.author||'')+(window.siteText?.[row.getAttribute('href')]||''))}));
   const global=!!document.querySelector('.search-page'),isArticles=global||!!order;
   const staticRows=rows.slice(),feed=createNewsFeed(),message=newsNode('p','正在同步已发布文章…');

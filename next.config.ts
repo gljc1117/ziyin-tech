@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 import portal from "./portal/routes.json";
+import synced from "./portal/synced.json";
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["terminal.local"],
@@ -16,7 +17,7 @@ const nextConfig: NextConfig = {
     }));
   },
   async rewrites() {
-    const beforeFiles = Object.entries(portal).map(([source,name]) => ({
+    const beforeFiles = Object.entries({...portal,...synced}).map(([source,name]) => ({
       source,
       destination: "/zy-v6/" + name
     }));

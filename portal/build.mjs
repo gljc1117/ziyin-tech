@@ -1,3 +1,5 @@
+import {publicCatalog} from './catalog-source.mjs';
+import {syncEditorial} from './editorial.mjs';
 import {buildGuide} from './guide.mjs';
 import {addPlaces} from './places.mjs';
 import {buildReading} from './reading.mjs';
@@ -29,11 +31,25 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 addIssue05(files, routes, read);
+const synced=syncEditorial(files,routes,await publicCatalog(),JSON.parse(read('reading.json')));
 buildReading(files, routes, read);
 addPlaces(files, routes, read);
 buildGuide(files, routes);
+// Recheck finished output after all overlays. A new public article must have
+// one canonical page, one listing per surface and a full-text record.
+const publishedHtml=['/news','/search'].map(p=>files.get(routes[p]));
+const fullText=files.get('index-text.js').toString();
+for(const [url,file] of Object.entries(synced)){
+  const html=files.get(file);
+  assert(html.includes('rel="canonical" href="https://www.chcomct.cn'+url+'"'),file);
+  assert(!/<h[23][^>]*>\s*#{1,6}\s/.test(html),'Unprocessed heading');
+  for(const surface of publishedHtml){
+    assert.equal(surface.split('href="'+url+'"').length,2,'Expected one link to '+url);
+  }
+  assert.equal(fullText.split(';window.siteText['+JSON.stringify(url)+']=').length,2,'Missing or duplicate index record '+url);
+}
 const pages=new Set(Object.values(routes));
-assert.equal(pages.size,508);
+assert.equal(pages.size,508+Object.keys(synced).length);
 for(const f of pages) {
   const s=files.get(f);
   assert(s && s.includes('rel="canonical"') && !/内部审阅|私密预览|预览页/.test(s),f);
@@ -129,7 +145,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V18 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V19 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -156,7 +172,12 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V18 release: anonymous public news read failed');
-  console.log('V18 release: anonymous published news read verified');
+  assert(verified,'V19 release: anonymous public news read failed');
+  console.log('V19 release: anonymous published news read verified');
 }
 
+
+// Generated only after all guards pass. Both Next rewrites and sitemap read
+// this fresh manifest. No previous output or database article is carried over.
+fs.writeFileSync('portal/synced.json.tmp', JSON.stringify(synced,null,2)+'\n');
+fs.renameSync('portal/synced.json.tmp','portal/synced.json');
