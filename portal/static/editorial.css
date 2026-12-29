@@ -23,3 +23,10 @@
  .catalog-table tr{break-inside:avoid}
  .catalog-scroll{display:none}
 }
+.catalog-jump{display:none}
+@media screen and (max-width:930px){
+ .headline .catalog-jump{display:block;border-block:1px solid #cfdee3;margin-top:18px;padding:0 14px;background:#f1f8f8;text-align:left;color:var(--teal);font-size:16px}
+ .catalog-jump summary{padding:13px 0;font-weight:600;min-height:46px}
+ .catalog-jump a{display:block;border-top:1px solid var(--line);padding:11px 0;line-height:1.65;min-height:46px}
+ .articlepage .prose :is(h2,h3)[id]{scroll-margin-top:14px}
+}

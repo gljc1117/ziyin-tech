@@ -64,7 +64,9 @@ function grid(t){
   t.rows.map(row=>'<tr>'+cells(row,'td')+'</tr>').join('')+'</tbody></table></div>';
 }
 // Preserve the limitation itself, changing the internal lead-in only.
-const lead=a=>str(a.summary).replaceAll('限定须保留：','证据局限：');
+const publicLabels=value=>str(value).replace(/(^|[。！？])限定(?:必)?须保留：/gu,'$1证据局限：')
+ .replace(/(^|[。！？])时间必须标明：/gu,'$1时间说明：');
+const lead=a=>publicLabels(a.summary);
 function render(row,source,reading){
  const {a,path,category,date,by}=row;
  const title=escape(a.title),summary=escape(lead(a));
@@ -74,7 +76,7 @@ function render(row,source,reading){
   if(h)heads.push('<a href="#s'+i+'">'+h+'</a>');
   const t=grids.get(s.heading);grids.delete(s.heading);
   return (h?'<'+tag+' id="s'+i+'">'+h+'</'+tag+'>':'')+
-   s.paragraphs.map(p=>'<p>'+escape(p)+'</p>').join('')+
+   s.paragraphs.map(p=>'<p>'+escape(publicLabels(p))+'</p>').join('')+
    (s.items?.length?'<ul>'+s.items.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul>':'')+(t?grid(t):'');
  }).join('')+[...grids.values()].map(grid).join('');
  const refs=(a.references||[]).map(r=>'<li>'+reference(r)+'</li>').join('');
@@ -97,7 +99,8 @@ function render(row,source,reading){
  <title>${title}｜子殷科技</title><link rel="stylesheet" href="/zy-v6/editorial.css">${top}
  <main id="main" tabindex="-1" class="inner articlepage"><section class="headline wrap">
  <div class="crumbs"><a href="/">首页</a><i>/</i><a href="/news">全部文章</a><i>/</i><span>${escape(category)}</span></div>
- <h1>${title}</h1><div class="by"><time>${date}</time><span>${escape(by)}</span></div></section>
+ <h1>${title}</h1><div class="by"><time>${date}</time><span>${escape(by)}</span></div>
+ ${heads.length?'<details class="catalog-jump"><summary>本文目录</summary>'+heads.join('')+'</details>':''}</section>
  <div class="wrap storybody"><article class="prose">${content}<div class="endlinks"><a class="internal" href="/news">← 返回全部文章</a></div></article>
  <aside><div class="sticky-side"><strong>文章目录</strong><div class="contents">${heads.join('')}</div></div></aside></div>
  ${issue?'<section class="inside-block fog"><div class="wrap"><div class="overline"><i></i>继续阅读</div><div class="morelinks"></div></div></section>':''}</main>${foot}`;
