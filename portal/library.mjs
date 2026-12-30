@@ -26,16 +26,16 @@ function catalogue(rows) {
  const panel=topics.map(([url,tag,title])=>'<a href="'+url+'"><small>'+tag+'</small><span>'+title+'</span></a>').join('');
  return `<section class="desk21"><div class="wrap">
  <div><h1>全部文章</h1><a href="/journal#column">瑜秀瞳芯讲医学工程 · 系列目录 <span aria-hidden="true">↗</span></a></div>
- <form role="search" action="/news"><label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" name="q" id="lookup" maxlength="90" autocomplete="off" aria-label="搜索文章" placeholder="搜标题、摘要、作者或关键词"></label><button>搜索</button></form>
+ <form role="search" action="/news"><label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" name="q" id="lookup" maxlength="90" autocomplete="off" aria-label="搜索文章" placeholder="搜标题、摘要或作者"></label><button>搜索</button></form>
  </div></section>
  <div id="shelf21" class="wrap filtration" data-unit="篇" data-limit="12">
  <div class="filteropts" role="group" aria-label="文章分类">${opts}</div>
- <div class="shelf-body"><section aria-label="文章列表"><div class="shelf-filters">
+ <div class="shelf-body"><section aria-label="文章列表"><div class="tools21"><div class="shelf-filters">
  <select id="institution" aria-label="按医院关键词筛选"><option value="">全部医院</option>${centers.map(([id,name,aka])=>'<option value="'+id+'" data-terms="'+aka+'">'+name+'</option>').join('')}</select>
- <select id="month21" aria-label="按发表月份筛选"><option value="">全部月份</option></select>
- <button id="sorter" type="button" aria-pressed="false">最新优先 ↓</button></div>
+ <select id="month21" aria-label="按发表月份筛选"><option value="">全部月份</option></select></div>
+ <button id="sorter" type="button" aria-pressed="false">最新优先 ↓</button>
+ <span id="total" aria-live="polite">共 ${rows.length} 篇</span><button type="button" id="reset">清除筛选</button></div>
  <div id="hospital21" hidden></div>
- <div class="hits"><span id="total" aria-live="polite">共 ${rows.length} 篇</span><button type="button" id="reset">清除筛选</button></div>
  <div class="records">${rows.map(r=>r.html).join('')}</div>
  <p id="none" hidden>没有符合条件的文章。可清除筛选，或扩大到正文检索。</p><div class="pages" aria-label="文章分页"></div>
  <noscript>当前展示最近收录的文章。开启 JavaScript 后可使用分类检索、翻页并查看在线更新。</noscript></section>
