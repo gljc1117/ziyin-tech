@@ -663,4 +663,207 @@ export const NEWS_RESEARCH_20261231: CompanyNewsArticle[] = [
  ]
 
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片为 CT 切面截图与三维重建模型图，均取自病例总结文档；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-28",
+ "dateLabel": "2026年12月31日 · 陈倩 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2026-12-31",
+ "id": "right-acetabular-complex-fracture-3d-20261231",
+ "title": "右侧髋臼复杂骨折：多碎块移位与关节面破损的三维重建与虚拟复位一例",
+ "sourceTitle": "右侧髋臼复杂骨折：多碎块移位与关节面破损的三维重建与虚拟复位一例",
+ "summary": "67 岁男性右侧髋臼复杂骨折一例。普通 CT 冠状位、轴位、矢状位断层切片上骨折碎块互相重叠，难以直观看清全貌；经数字化三维重建，将每一块髋臼骨折碎片分色标记，骨折移位与关节面破损立体呈现。随后开展虚拟复位，在数字空间内将游离骨块逐一归位，模拟还原髋臼关节解剖形态，帮助预判术中复位难点，分色模型也有助于向患者家属讲解损伤程度。本例为单病例技术应用记录；原始记录未明确给出致伤机制、骨折分型归属、关键测量值与拟行术式，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至2026年12月28日。年龄、性别、骨折部位与模型所见来自病例总结文档；致伤机制、骨折分型归属（Judet-Letournel/AO）、关键测量值（骨块移位距离、关节面台阶等）、拟行术式与入路、合并损伤与随访结果原始记录未提供，文中标注缺项，未作推测性填充；参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/right-acetabular-complex-fracture-3d-20261231.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：右侧髋臼复杂骨折：多碎块移位与关节面破损的三维重建与虚拟复位一例。图示为本文框架。"
+ },
+ "gallery": [],
+ "status": "approved",
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "67 岁男性，右侧髋臼复杂骨折。基于骨盆 CT 完成三维分割重建与虚拟复位，将髋臼骨折碎片逐块分色标记，立体呈现骨折移位与关节面破损，并模拟游离骨块归位后的关节形态。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 67 岁男性，右侧髋臼复杂骨折。髋臼为髋关节承重关节面，解剖结构深、形态复杂；普通 CT 只能输出冠状位、轴位、矢状位一张张断层切片，骨折碎块互相重叠，很难直观看清骨折全貌（图 1–图 3），骨折移位方向、关节面破损范围与各碎块的空间关系判断存在局限。原始记录未提供致伤机制与骨折分型归属，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "借助数字化三维重建技术，把每一块髋臼骨折碎片做了分色标记，原本藏在二维影像里的骨折移位、关节面破损问题，全部立体地展现在眼前（图 4、图 5）。整体视图呈现骨盆与右侧髋臼的移位构型，独立视图可逐块确认碎片边界与关节面破损范围，为术前理解骨折损伤特点、预判复位难点提供立体参考。"
+   ]
+  },
+  {
+   "heading": "三、虚拟复位规划",
+   "paragraphs": [
+    "随后开展虚拟复位，在数字空间内将游离的骨块逐一归位，模拟还原髋臼原本光滑的关节解剖形态（图 6、图 7）。针对髋臼这类碎块多、结构复杂的骨折，虚拟复位既能帮助医生吃透骨折损伤特点、预判术中复位难点，色彩分明的三维模型也能打破专业壁垒，让患者家属看懂骨折损伤程度，实现高效的医患沟通。原始记录未提供拟行术式、手术入路与内固定选择，文中标注缺项，不作推测。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "髋臼骨折是典型的关节内骨折，关节面复位质量直接影响治疗决策。系统综述与荟萃分析汇总 17 项研究、889 例骨盆与髋臼骨折患者指出，三维打印与骨折图谱技术与手术时长、失血量、术中影像暴露及术后并发症减少、优良复位率提高相关[1]；针对髋臼骨折随机对照试验的荟萃分析汇总 19 项试验、1046 例患者，报告三维打印辅助切开复位内固定减少失血量、手术时间与术中透视、复位质量（Matta 评分）更好、并发症更少，Harris 评分未见显著差异[2]；更早的系统综述结论方向一致[3]。本例的价值在于以逐块分色模型与虚拟复位呈现复杂髋臼骨折的碎块构型与关节面破损；其局限同样明确：单病例记录，无致伤机制、分型归属、关键测量值、术式与随访结果，不能据此推断疗效。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "67 岁 / 男性"
+    ],
+    [
+     "部位",
+     "右侧髋臼"
+    ],
+    [
+     "技术路径",
+     "骨盆 CT 三维分割重建（碎片分色）＋虚拟复位"
+    ],
+    [
+     "缺项",
+     "致伤机制、分型归属、关键测量值、拟行术式、随访"
+    ]
+   ]
+  },
+  "二、三维重建与术前规划": {
+   "caption": "表 1　三维模型观察要点（模型观察结果，反映本次 CT 扫描时点的骨折状态）",
+   "columns": [
+    "观察项",
+    "所见"
+   ],
+   "rows": [
+    [
+     "骨折构型",
+     "右侧髋臼复杂骨折，多块碎片移位、互相重叠（图 4、图 5）"
+    ],
+    [
+     "关节面",
+     "破损，范围可在分色模型上逐块确认"
+    ],
+    [
+     "虚拟复位",
+     "游离骨块逐一归位，模拟恢复关节面形态（图 6、图 7）"
+    ],
+    [
+     "量化测量",
+     "原始记录未提供"
+    ]
+   ]
+  },
+  "三、虚拟复位规划": {
+   "caption": "表 2　复位前后对照（虚拟复位模拟，非术后影像）",
+   "columns": [
+    "对照项",
+    "复位前（图 4、图 5）",
+    "虚拟复位后（图 6、图 7）"
+   ],
+   "rows": [
+    [
+     "骨块位置",
+     "多块碎片移位、重叠",
+     "游离骨块逐一归位"
+    ],
+    [
+     "关节面",
+     "破损、形态不整",
+     "模拟恢复光滑关节形态"
+    ],
+    [
+     "骨盆构型",
+     "右侧髋臼构型紊乱",
+     "模拟恢复整体构型"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": [
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-ct-coronal.png",
+    "width": 535,
+    "height": 441,
+    "alt": "图 1　CT 冠状位切面：右侧髋臼骨折，骨折碎块与关节面破损可见"
+   },
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-ct-axial.png",
+    "width": 680,
+    "height": 486,
+    "alt": "图 2　CT 轴状位切面：右侧髋臼骨折碎块分离，股骨头与髋臼对位关系可见"
+   },
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-ct-sagittal.png",
+    "width": 535,
+    "height": 621,
+    "alt": "图 3　CT 矢状位切面：右侧髋臼骨折区域断层影像"
+   }
+  ],
+  "二、三维重建与术前规划": [
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-model-overall.png",
+    "width": 609,
+    "height": 481,
+    "alt": "图 4　三维重建整体视图：骨盆与右侧髋臼骨折碎片分色标记，移位构型立体呈现"
+   },
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-model-detail.png",
+    "width": 675,
+    "height": 741,
+    "alt": "图 5　三维重建独立视图：右侧髋臼各骨折碎片分色，关节面破损范围可见"
+   }
+  ],
+  "三、虚拟复位规划": [
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-reduced-overall.png",
+    "width": 787,
+    "height": 594,
+    "alt": "图 6　虚拟复位整体视图：模拟复位后骨盆与右侧髋臼构型恢复"
+   },
+   {
+    "url": "/images/news/right-acetabular-complex-fracture-3d-20261231-reduced-detail.png",
+    "width": 628,
+    "height": 691,
+    "alt": "图 7　虚拟复位独立视图：游离骨块逐一归位，髋臼关节面形态模拟恢复"
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Lee AK-X, Lin T-L, Hsu C-J, et al. Three-Dimensional Printing and Fracture Mapping in Pelvic and Acetabular Fractures: A Systematic Review and Meta-Analysis. J Clin Med. 2022;11(18):5258. DOI: 10.3390/jcm11185258",
+   "url": "https://doi.org/10.3390/jcm11185258",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Liu W, Zhang C, Liu J, et al. Efficacy and safety of three-dimensional printing technology assisted open reduction and internal fixation versus conventional surgery in the treatment of acetabular fractures: a meta-analysis of randomized controlled trials. J Orthop Surg Res. 2025;20:518. DOI: 10.1186/s13018-025-05940-8",
+   "url": "https://doi.org/10.1186/s13018-025-05940-8",
+   "verification": "primary_full_text"
+  },
+  {
+   "title": "Cao J, Zhu H, Gao C. A Systematic Review and Meta-Analysis of 3D Printing Technology for the Treatment of Acetabular Fractures. Biomed Res Int. 2021;2021:5018791. DOI: 10.1155/2021/5018791",
+   "url": "https://doi.org/10.1155/2021/5018791",
+   "verification": "search_summary"
+  }
+ ]
+},
 ];
