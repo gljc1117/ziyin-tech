@@ -1,5 +1,6 @@
 import {publicCatalog} from './catalog-source.mjs';
 import {syncEditorial} from './editorial.mjs';
+import {projectGuangyuan, connectGuangyuan} from './guangyuan.mjs';
 import {buildGuide} from './guide.mjs';
 import {addPlaces} from './places.mjs';
 import {buildReading} from './reading.mjs';
@@ -31,10 +32,12 @@ for(const f of fs.readdirSync('portal/static')) {
   files.set(f,read('static/'+f));
 }
 addIssue05(files, routes, read);
-const synced=syncEditorial(files,routes,await publicCatalog(),JSON.parse(read('reading.json')));
+const source=await projectGuangyuan(await publicCatalog(),files);
+const synced=syncEditorial(files,routes,source,JSON.parse(read('reading.json')));
 buildReading(files, routes, read);
 addPlaces(files, routes, read);
 buildGuide(files, routes);
+connectGuangyuan(files,routes,source.guangyuan);
 // Recheck finished output after all overlays. A new public article must have
 // one canonical page, one listing per surface and a full-text record.
 const publishedHtml=['/news','/search'].map(p=>files.get(routes[p]));
@@ -145,7 +148,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V19 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V20 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -172,8 +175,8 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V19 release: anonymous public news read failed');
-  console.log('V19 release: anonymous published news read verified');
+  assert(verified,'V20 release: anonymous public news read failed');
+  console.log('V20 release: anonymous published news read verified');
 }
 
 

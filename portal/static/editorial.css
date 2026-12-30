@@ -24,6 +24,30 @@
  .catalog-scroll{display:none}
 }
 .catalog-jump{display:none}
+.gy-gallery{display:grid;gap:clamp(12px,1.35vw,22px);align-items:start;margin:1.3em 0 2em}
+.gy-ct{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gy-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.inner .gy-gallery .gy-view{margin:0;min-width:0}
+.inner .gy-gallery .gy-view button{display:block;position:relative;width:100%;margin:0;padding:0;border:1px solid #d1dfe2;border-radius:8px;cursor:zoom-in;overflow:hidden}
+.inner .gy-gallery .gy-view button:focus-visible{outline:3px solid #027368;outline-offset:3px}
+.inner .prose .gy-gallery .gy-view button img{display:block;width:100%;height:clamp(244px,23vw,335px);max-height:none;object-fit:contain;background:#000}
+.inner .prose .gy-pair .gy-view button img{background:#e6ecee;height:clamp(300px,30vw,415px)}
+.inner .prose .gy-model .gy-view{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);background:#f0f6f7;border-radius:9px;align-items:center}
+.inner .prose .gy-model .gy-view button img{background:white;height:385px}
+.inner .gy-gallery .gy-view button span{position:absolute;bottom:9px;right:9px;border-radius:4px;color:white;background:rgba(3,30,47,.87);padding:4px 9px;font:500 13px/1.6 system-ui}
+.inner .gy-gallery .gy-view figcaption{display:block;line-height:1.65;font-size:15px;margin:12px 0 0;letter-spacing:0}
+.inner .gy-gallery .gy-view figcaption:before{display:none}
+.inner .gy-gallery .gy-view figcaption b{display:block;color:#00695f;font-size:16px;margin-bottom:4px}
+.inner .gy-model .gy-view figcaption{margin:0;padding:clamp(17px,3vw,36px)}
+.inner .gy-related .arrowlink{font-size:16px;text-decoration:none;display:flex;gap:12px;align-items:center}
+@media(max-width:630px){
+ .gy-ct,.gy-pair{grid-template-columns:minmax(0,1fr);gap:25px}
+ .inner .prose .gy-gallery .gy-view button img{height:clamp(255px,74vw,340px)}
+ .inner .prose .gy-pair .gy-view button img{height:clamp(290px,85vw,400px)}
+ .inner .prose .gy-model .gy-view{grid-template-columns:minmax(0,1fr)}
+ .inner .prose .gy-model .gy-view button img{height:345px}
+}
+@media print{.gy-view{break-inside:avoid}.gy-view button span{display:none}}
 @media screen and (max-width:930px){
  .headline .catalog-jump{display:block;border-block:1px solid #cfdee3;margin-top:18px;padding:0 14px;background:#f1f8f8;text-align:left;color:var(--teal);font-size:16px}
  .catalog-jump summary{padding:13px 0;font-weight:600;min-height:46px}

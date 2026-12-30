@@ -23,6 +23,10 @@ import ArticleComments from "@/components/comments/ArticleComments";
 import { allowsComments } from "@/lib/article-comments";
 export const dynamic = "force-dynamic";
 
+// Only the reviewed static edition may serve this address. Never fall back
+// to the legacy source or its preview metadata if the edition is withdrawn.
+const staticEdition = "right-lower-limb-complex-fracture-3d-20261230";
+
 
 const categoryColor: Record<string, string> = {
   学术观点: "bg-sky-500/20 text-blue-800",
@@ -43,6 +47,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
+  if (id === staticEdition) return { robots: { index: false, follow: false } };
   const data = (await getPublishedNews()).find((item) => item.id === id);
   if (!data) return { title: "新闻详情", robots: { index: false, follow: false } };
 
@@ -69,6 +74,7 @@ export default async function NewsDetailPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
+  if (id === staticEdition) notFound();
   const news = (await getPublishedNews()).find((item) => item.id === id);
   if (!news) notFound();
 

@@ -77,21 +77,22 @@ function render(row,source,reading){
   const t=grids.get(s.heading);grids.delete(s.heading);
   return (h?'<'+tag+' id="s'+i+'">'+h+'</'+tag+'>':'')+
    s.paragraphs.map(p=>'<p>'+escape(publicLabels(p))+'</p>').join('')+
-   (s.items?.length?'<ul>'+s.items.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul>':'')+(t?grid(t):'');
+   (s.items?.length?'<ul>'+s.items.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul>':'')+(t?grid(t):'')+
+   (row.figures?.[i]||'');
  }).join('')+[...grids.values()].map(grid).join('');
  const refs=(a.references||[]).map(r=>'<li>'+reference(r)+'</li>').join('');
  const notes=[a.referenceNote,a.sourceAttribution].filter(Boolean).map(n=>'<p>'+escape(n)+'</p>').join('');
  const issue=a.id.startsWith('yuxiutongxin-medical-engineering-');
- const protect=issue||category==='学术观点'||/医学工程科普|瑜秀瞳芯讲医学工程|健康科普/.test(by+title);
+ const protect=!!row.caseNav||issue||category==='学术观点'||/医学工程科普|瑜秀瞳芯讲医学工程|健康科普/.test(by+title);
  let top=source.navigation,foot=source.footer;
  if(protect){
-  top=top.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/,()=>reading.nav)
+  top=top.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/,()=>row.caseNav||reading.nav)
    .replace(/<a class="consult"[^>]*>[\s\S]*?<\/a>/g,'');
-  foot=foot.replace(/<footer\b[\s\S]*?<\/footer>/,()=>reading.foot);
+  foot=foot.replace(/<footer\b[\s\S]*?<\/footer>/,()=>row.caseNav?reading.foot.replace('瑜秀瞳芯讲医学工程','子殷科技 · 医学工程案例'):reading.foot);
  }
  const content='<div class="abstract">'+summary+'</div>'+sections+
   (notes?'<div class="catalog-source">'+notes+'</div>':'')+
-  (refs?'<details class="extra refs"><summary>参考资料（'+a.references.length+'）</summary><ol>'+refs+'</ol></details>':'');
+  (refs?'<details class="extra refs"><summary>参考资料（'+a.references.length+'）</summary><ol>'+refs+'</ol></details>':'')+(row.related||'');
  const page=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
  <link rel="canonical" href="${domain}${path}"><script src="/zy-v6/entry.js"></script>
@@ -116,6 +117,11 @@ function card({a,path,category,date,by,channel},global){
 }
 export function syncEditorial(files,routes,source,reading,now=new Date(Date.now()+8*3600000).toISOString().slice(0,10)){
  const {rows,counts}=candidates(source,routes,now);
+ if(source.guangyuan){
+  assert(!Object.hasOwn(routes,source.guangyuan.path));
+  rows.unshift(source.guangyuan);
+  rows.sort((a,b)=>b.date.localeCompare(a.date));
+ }
  const added={},index=[];
  for(const row of rows){
   const {path,a}=row,file='catalog-'+a.id+'.html';
