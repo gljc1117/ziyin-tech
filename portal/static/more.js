@@ -44,32 +44,13 @@ function storyRow(path,article,global){
  el.append(info,main,newsNode('strong',global?'查看 →':'阅读 →'));return el;
 }
 window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','/search'].includes(location.pathname))location.reload()});
-(()=>{
- const section=document.querySelector('#journal .journal-grid,.journal-page #more .related');
- if(!section)return;
- const feed=window.zyHomepageFeed=createNewsFeed();
- const local=Array.from(document.querySelector('#editorial-latest')?.content.querySelectorAll('a')||[],
-  a=>({path:a.getAttribute('href'),date:a.querySelector('time').textContent,title:a.querySelector('span').textContent}));
- let panel;
- function display(){
-  const online=Array.from(feed.published,([path,item])=>({path,title:item.title,date:issueDate(item.published_at)}));
-  const entries=online.concat(local).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
-  if(!entries.length)return;
-  if(!panel){panel=document.createElement('div');panel.className='news-stream';section.after(panel)}
-  const head=newsNode('h3','子殷研究与实践'),allLink=newsNode('a','全部文章 →');allLink.href='/news';
-  head.append(allLink);panel.replaceChildren(head);
-  for(const {path,title,date} of entries){
-   const a=document.createElement('a');a.href=path;
-   a.append(newsNode('time',date),newsNode('span',title));panel.append(a);
-  }
- }
- display();feed.load().then(display).catch(()=>{});
-})();
+// The homepage ticker and the centre switch share a single public feed.
+if(document.querySelector('#brief-list'))window.zyHomepageFeed=createNewsFeed();
 
 'use strict';
 (()=>{
  const qs=new URLSearchParams(location.search);
- const box=$('.filtration');
+ const box=$('.filtration:not(#shelf21)');
  const ci=location.hash.match(/^#category-([0-3])$/);
  if(ci&&document.querySelector('.qualifications-page')&&!qs.has('channel'))qs.set('channel',all('[data-type]')[Number(ci[1])+1].dataset.type);
  if(document.querySelector('.search-page')&&!qs.has('q')&&qs.has('keyword'))qs.set('q',qs.get('keyword'));
@@ -114,7 +95,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&['/','/journal','/news','
    const needle=strip(search.value);if(needle)fullIndex();
    if(needle&&document.querySelector('.search-page')&&!window.siteText&&!document.getElementById('deepsearch')){
     const msg=document.createElement('p');msg.setAttribute('role','status');msg.className='loading-query';msg.textContent='正在匹配正文…';list.before(msg);
-    const script=document.createElement('script');script.src='/zy-v6/index-text.js';script.id='deepsearch';
+    const script=document.createElement('script');script.src='/zy-v6/index-text.js?v=21';script.id='deepsearch';
     script.onload=()=>{msg.remove();rebuild();run()};
     script.onerror=()=>{msg.textContent='正文索引暂未加载，当前检索标题与摘要。'};document.head.append(script)
    }
