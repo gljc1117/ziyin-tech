@@ -193,7 +193,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
   numberedReferences?: boolean;
   referenceNote?: string;
   sectionTables?: Record<string, { caption: string; columns: string[]; rows: string[][] }>;
-  sectionImages?: Record<string, EditorialImage>;
+  sectionImages?: Record<string, EditorialImage | EditorialImage[]>;
   officialVideo?: {
     publisher: string;
     title: string;

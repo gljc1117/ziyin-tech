@@ -52,6 +52,7 @@ export default function EditorialArticleBody({ article }: { article: EditorialAr
     {"officialVideo" in article && article.officialVideo && <OfficialVideoCard video={article.officialVideo} />}
     {article.sections.map((section) => {
       const headingText = section.heading.replace(/^#+\s*/, "");
+      const sectionImage = "sectionImages" in article ? article.sectionImages?.[section.heading] : undefined;
       return <section key={section.heading} className="mt-10">
       {section.headingLevel === 3
         ? <h3 className="text-lg font-semibold leading-8 text-slate-900">{headingText}</h3>
@@ -65,7 +66,7 @@ export default function EditorialArticleBody({ article }: { article: EditorialAr
         </table>
       </div>}
       {section.items && <ol className="mt-4 list-decimal space-y-2 pl-6 text-slate-800">{section.items.map((item) => <li key={item}>{item}</li>)}</ol>}
-      {"sectionImages" in article && article.sectionImages?.[section.heading] && <Figure item={article.sectionImages[section.heading]} />}
+      {sectionImage && (Array.isArray(sectionImage) ? sectionImage.map((item) => <Figure key={item.url} item={item} />) : <Figure item={sectionImage} />)}
     </section>; })}
     {article.gallery.map((item) => <Figure key={item.url} item={item} />)}
     <EditorialSources article={article} />

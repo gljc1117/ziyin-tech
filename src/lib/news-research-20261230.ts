@@ -579,44 +579,7 @@ export const NEWS_RESEARCH_20261230: CompanyNewsArticle[] = [
   "height": 630,
   "alt": "原创示意：右下肢股骨、髌骨与胫腓骨复杂骨折：多部位骨折块分色标记与等比例打印模型辅助术前规划一例。图示为本文框架。"
  },
- "gallery": [
-  {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-coronal.png",
-   "width": 1158,
-   "height": 753,
-   "alt": "图 1　CT 冠状位切面：右下肢断层影像，股骨远端、膝关节与胫腓骨对应关系可见"
-  },
-  {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-axial.png",
-   "width": 1277,
-   "height": 837,
-   "alt": "图 2　CT 轴状位切面：膝关节水平横断面，股骨远端骨折块与髌骨碎块可见"
-  },
-  {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-sagittal.png",
-   "width": 1226,
-   "height": 862,
-   "alt": "图 3　CT 矢状位切面：右下肢纵行断层影像，股骨远端、髌骨与胫腓骨骨折形态可见"
-  },
-  {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-model-reconstruction.png",
-   "width": 1097,
-   "height": 1002,
-   "alt": "图 4　三维重建整体视图：股骨、髌骨、胫骨与腓骨全长呈现，各部位骨折块分色标记"
-  },
-  {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-full.png",
-   "width": 250,
-   "height": 681,
-   "alt": "图 5　三维打印等比例实体模型（整体摆放）：膝关节周围骨折块与胫腓骨骨折形态实物呈现（原图右侧报告二维码已裁除）"
-  },
-  {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-parts.png",
-   "width": 287,
-   "height": 326,
-   "alt": "图 6　三维打印实体模型（分段部件）：股骨、髌骨与胫腓骨分段打印部件并列展示（原图右侧报告二维码已裁除）"
-  }
- ],
+ "gallery": [],
  "status": "approved",
  "sections": [
   {
@@ -678,24 +641,46 @@ export const NEWS_RESEARCH_20261230: CompanyNewsArticle[] = [
   }
  },
  "sectionImages": {
-  "一、病例与难点": {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-coronal.png",
-   "width": 1158,
-   "height": 753,
-   "alt": "图 1　CT 冠状位切面：右下肢断层影像，股骨远端、膝关节与胫腓骨对应关系可见"
-  },
-  "二、三维重建与术前规划": {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-model-reconstruction.png",
-   "width": 1097,
-   "height": 1002,
-   "alt": "图 4　三维重建整体视图：股骨、髌骨、胫骨与腓骨全长呈现，各部位骨折块分色标记"
-  },
-  "讨论": {
-   "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-full.png",
-   "width": 250,
-   "height": 681,
-   "alt": "图 5　三维打印等比例实体模型（整体摆放）：膝关节周围骨折块与胫腓骨骨折形态实物呈现（原图右侧报告二维码已裁除）"
-  }
+  "一、病例与难点": [
+   {
+    "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-coronal.png",
+    "width": 1158,
+    "height": 753,
+    "alt": "图 1　CT 冠状位切面：右下肢断层影像，股骨远端、膝关节与胫腓骨对应关系可见"
+   },
+   {
+    "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-axial.png",
+    "width": 1277,
+    "height": 837,
+    "alt": "图 2　CT 轴状位切面：膝关节水平横断面，股骨远端骨折块与髌骨碎块可见"
+   },
+   {
+    "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-ct-sagittal.png",
+    "width": 1226,
+    "height": 862,
+    "alt": "图 3　CT 矢状位切面：右下肢纵行断层影像，股骨远端、髌骨与胫腓骨骨折形态可见"
+   }
+  ],
+  "二、三维重建与术前规划": [
+   {
+    "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-model-reconstruction.png",
+    "width": 1097,
+    "height": 1002,
+    "alt": "图 4　三维重建整体视图：股骨、髌骨、胫骨与腓骨全长呈现，各部位骨折块分色标记"
+   },
+   {
+    "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-full.png",
+    "width": 250,
+    "height": 681,
+    "alt": "图 5　三维打印等比例实体模型（整体摆放）：膝关节周围骨折块与胫腓骨骨折形态实物呈现（原图右侧报告二维码已裁除）"
+   },
+   {
+    "url": "/images/news/right-lower-limb-complex-fracture-3d-20261230-printed-model-parts.png",
+    "width": 287,
+    "height": 326,
+    "alt": "图 6　三维打印实体模型（分段部件）：股骨、髌骨与胫腓骨分段打印部件并列展示（原图右侧报告二维码已裁除）"
+   }
+  ]
  },
  "references": [
   {
