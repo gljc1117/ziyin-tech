@@ -1,0 +1,126 @@
+/* Evidence and decision notes share the site's measure, colours and type. */
+.inner .pw {
+  padding-block: clamp(38px, 3.8vw, 64px) clamp(30px, 3.2vw, 50px);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+.inner .pw :is(.pw-heading, .pw-column, .pw-notes, dd, a) { min-width: 0 }
+.inner .pw .pw-label {
+  color: var(--teal);
+  font-size: clamp(14px, 1.04vw, 16px);
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: .045em;
+}
+.inner .pw h2 {
+  margin: 9px 0 0;
+  color: var(--ink);
+  font-size: clamp(28px, 2.35vw, 40px);
+  letter-spacing: .005em;
+  line-height: 1.42;
+  text-wrap: balance;
+}
+.inner .pw h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(20px, 1.5vw, 25px);
+  line-height: 1.5;
+  letter-spacing: .005em;
+}
+.inner .pw p, .inner .pw dd, .inner .pw dt {
+  margin: 0;
+  font-size: clamp(16px, 1.13vw, 18px);
+  line-height: 1.82;
+  color: var(--quiet);
+  text-wrap: pretty;
+}
+.inner .pw p { margin: 10px 0 0 }
+.inner .pw .pw-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 clamp(16px, 1.6vw, 28px);
+  padding-top: 10px;
+}
+.inner .pw a {
+  color: var(--teal);
+  font-size: clamp(15px, 1.04vw, 16px);
+  font-weight: 600;
+  line-height: 1.52;
+  padding-block: 8px;
+  text-underline-offset: .24em;
+}
+.inner .pw a span { font-weight: 400; white-space: nowrap }
+.inner .pw a:hover, .inner .pw a:focus-visible { text-decoration: underline }
+
+/* Overview pages: give the three questions equal weight and align sources. */
+.inner .pw-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(22px, 3vw, 48px);
+  margin-top: clamp(22px, 2vw, 34px);
+}
+.inner .pw-column {
+  display: flex;
+  flex-direction: column;
+  padding-top: 17px;
+  border-top: 2px solid var(--teal);
+}
+.inner .pw-column .pw-links { margin-top: auto }
+
+/* Detail pages: left-hand context and a compact list of review notes. */
+.inner .pw-detail {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.6fr);
+  gap: clamp(38px, 5vw, 76px);
+  align-items: start;
+}
+.inner .pw-detail h2 { font-size: clamp(25px, 2.05vw, 34px) }
+.inner .pw-detail p { margin-top: 14px }
+.inner .pw-notes dl {
+  margin: 0;
+  border-top: 2px solid var(--teal);
+}
+.inner .pw-notes dl > div {
+  display: grid;
+  grid-template-columns: 6em minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 13px;
+  border-bottom: 1px solid var(--line);
+}
+.inner .pw-notes dt {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 960px) {
+  .inner .pw-detail { grid-template-columns: 1fr; gap: 24px }
+  .inner .pw-detail p { margin-top: 8px }
+  .inner .pw-columns { gap: 20px }
+}
+@media (max-width: 800px) {
+  .inner .pw { padding-block: 30px 22px }
+  .inner .pw h2 { font-size: clamp(22px, 5.65vw, 28px); margin-top: 6px }
+  .inner .pw h3 { font-size: 19px }
+  .inner .pw-columns { grid-template-columns: 1fr; margin-top: 18px; gap: 12px }
+  .inner .pw-column { border-top: 1px solid var(--line); padding-top: 14px }
+  .inner .pw-column:first-child { border-color: var(--teal) }
+  .inner .pw p { margin-top: 6px }
+  .inner .pw p, .inner .pw dt, .inner .pw dd { line-height: 1.72 }
+  .inner .pw .pw-links { padding-top: 3px; column-gap: 19px }
+  .inner .pw a { padding-block: 10px }
+  .inner .pw-detail { gap: 18px }
+  .inner .pw-notes dl > div { grid-template-columns: 5.1em minmax(0, 1fr); gap: 8px; padding-block: 11px }
+}
+@media (max-width: 540px) {
+  .inner .pw-notes dl > div { grid-template-columns: minmax(0, 1fr); gap: 2px }
+  .inner .pw .pw-links { column-gap: 16px }
+}
+@media print {
+  .inner .pw { width: 100%; padding-block: 15px }
+  .inner .pw-columns, .inner .pw-detail { display: block }
+  .inner .pw-column, .inner .pw-notes dl > div { break-inside: avoid }
+  .inner .pw-column, .inner .pw-notes { margin-top: 15px }
+}

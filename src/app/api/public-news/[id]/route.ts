@@ -1,3 +1,4 @@
+import { articleAccess } from "@/lib/portal-access";
 import reading from "../../../../../portal/reading.json";
 import { findPortalNews, responseHeaders } from "@/lib/portal-news";
 import { escapeText as esc, publicBody } from "@/lib/portal-markdown";
@@ -12,7 +13,7 @@ function respond(status: number, title: string, main: string, meta = "", educati
     '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">' +
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">' +
     '<meta name="theme-color" content="#041728"><title>' + esc(title) + '｜子殷科技</title>' +
-    meta + top + '<main id="main" tabindex="-1" class="inner articlepage">' +
+    meta + articleAccess(top, educational ? "/journal" : "/news/live") + '<main id="main" tabindex="-1" class="inner articlepage">' +
     main + '</main>' + bottom,
     { status, headers: {
       ...responseHeaders, "Content-Type": "text/html; charset=utf-8",

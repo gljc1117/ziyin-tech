@@ -1,3 +1,5 @@
+import {addPathways} from './pathways.mjs';
+import {buildLibrary} from './library.mjs';
 import {publicCatalog} from './catalog-source.mjs';
 import {syncEditorial} from './editorial.mjs';
 import {projectGuangyuan, connectGuangyuan} from './guangyuan.mjs';
@@ -38,6 +40,8 @@ buildReading(files, routes, read);
 addPlaces(files, routes, read);
 buildGuide(files, routes);
 connectGuangyuan(files,routes,source.guangyuan);
+addPathways(files,routes);
+buildLibrary(files,routes);
 // Recheck finished output after all overlays. A new public article must have
 // one canonical page, one listing per surface and a full-text record.
 const publishedHtml=['/news','/search'].map(p=>files.get(routes[p]));
@@ -148,7 +152,7 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
 }
-console.log('Ziyin V20 | '+pages.size+' public pages | '+files.size+' verified files');
+console.log('Ziyin V21 | '+pages.size+' public pages | '+files.size+' verified files');
 
 // Production feed check, before Vercel changes production aliases.
 // No drafts, authentication sessions or database payloads are copied into the build.
@@ -175,8 +179,8 @@ if (process.env.VERCEL_ENV === 'production' && (process.env.VERCEL_GIT_COMMIT_ME
     } catch {}
     if(!verified&&attempt<3)await new Promise(resolve=>setTimeout(resolve,1000*attempt));
   }
-  assert(verified,'V20 release: anonymous public news read failed');
-  console.log('V20 release: anonymous published news read verified');
+  assert(verified,'V21 release: anonymous public news read failed');
+  console.log('V21 release: anonymous published news read verified');
 }
 
 
