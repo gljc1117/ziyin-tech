@@ -515,4 +515,148 @@ export const NEWS_RESEARCH_20270101: CompanyNewsArticle[] = [
  }
 ],
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片取自病例总结文档并经脱敏检查，带姓名、医院名称或具体日期标识的图片已剔除不用；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-29",
+ "dateLabel": "2027年1月1日 · 臧文旭 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2027-01-01",
+ "id": "left-hilum-i125-seed-template-20270101",
+ "title": "左肺门旁病灶：降主动脉外后方 125I 粒子植入的 3D 打印穿刺导板与剂量学规划一例",
+ "sourceTitle": "左肺门旁病灶：降主动脉外后方 125I 粒子植入的 3D 打印穿刺导板与剂量学规划一例",
+ "summary": "60 岁男性左肺门旁病灶一例，病灶位于降主动脉外后方，行 3D 打印模板辅助 CT 引导下经皮碘-125 粒子植入术前规划。基于定位 CT 完成胸壁、肺及纵隔三维重建并勾画靶区，确定 6 针同层面进针，逐针给出进针点坐标、偏角与深度；按胸壁体表形态设计并打印个体化穿刺导板，设十字定位基准与 6 个穿刺孔。规划同时从影像与计划两个视角核对：三维模型与定位 CT 对照病灶和邻近血管的空间关系，剂量体积直方图评估靶区覆盖与主动脉、左肺动脉预计受量。本例为单病例技术应用记录；原始记录未提供病理诊断、既往治疗、术后剂量验证与随访结果，文中已标注缺项；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至 2026 年 12 月 31 日，按作者修改后的病例总结文档重新成稿。年龄、性别、病灶部位与进针方案来自总结文档；总结文档内嵌 6 图逐张脱敏检查（导板正反面、胸廓与导板三维透视、定位 CT 局部两张、剂量体积直方图），均无姓名、编号与日期标识，全部刊用。病理诊断、既往治疗、术后剂量验证与随访结果原始记录未提供，文中标注缺项，未作推测性填充。参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/left-hilum-i125-seed-template-20261230.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：左肺门旁病灶：降主动脉外后方 125I 粒子植入的 3D 打印穿刺导板与剂量学规划一例。图示为本文框架。"
+ },
+ "gallery": [],
+ "status": "approved",
+ "references": [
+  {
+   "title": "Ji Z, Sun H, Jiang Y, Guo F, Peng R, Fan J, Wang J. Comparative study for CT-guided 125I seed implantation assisted by 3D printing coplanar and non-coplanar template in peripheral lung cancer. J Contemp Brachytherapy. 2019;11(2):169-173. DOI: 10.5114/jcb.2019.84503",
+   "url": "https://doi.org/10.5114/jcb.2019.84503",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Ji Z, Sun H, Jiang Y, Chen Y, Guo F, Fan J, Wang J. Analysis on the accuracy of CT-guided radioactive I-125 seed implantation with 3D printing template assistance in the treatment of thoracic malignant tumors. J Radiat Res. 2021;62(5):910-917. DOI: 10.1093/jrr/rrab068",
+   "url": "https://doi.org/10.1093/jrr/rrab068",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Han X, Fang S, Sheng R, Wang Y, Zhou J, Wang J. Dosimetry verification of three-dimensional printed polylactic acid template-guided precision 125I seed implantation for lung cancer using a desktop three-dimensional printer. J Appl Clin Med Phys. 2021;22(10):202-209. DOI: 10.1002/acm2.13419",
+   "url": "https://doi.org/10.1002/acm2.13419",
+   "verification": "search_summary"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "60 岁男性，左肺门旁病灶位于降主动脉外后方，行 3D 打印模板辅助 CT 引导下经皮碘-125 粒子植入术前规划。定位 CT 上勾画靶区并重建胸壁、肺及纵隔，确定 6 针同层面进针、逐针给出进针点坐标、偏角与深度；个体化穿刺导板设十字定位基准与 6 个穿刺孔。剂量评估同步查看靶区覆盖与主动脉、左肺动脉预计受量。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 60 岁男性左肺门旁病灶，位于降主动脉外后方，拟行 3D 打印模板辅助 CT 引导下经皮碘-125 粒子植入。这例术前规划需要回答两个问题：病灶与邻近血管的空间关系如何，计划中的剂量在靶区和周围组织中如何分布。病灶贴近主动脉与左肺动脉，进针路径与布源范围既要覆盖靶区，又要控制邻近重要血管的受量，仅凭二维层面难以同时核对。原始记录未提供病理诊断与既往治疗情况，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "团队依据定位 CT 勾画靶区，重建胸壁、肺及纵隔结构，在同一模型中观察病灶与邻近血管的相对位置。随后依据胸壁体表形态设计并制作个体化穿刺导板，将影像规划中的定位信息体现在实体导板上：导板设十字定位基准与 6 个穿刺孔，确定 6 针同层面进针，并逐针给出进针点坐标、偏角与深度（图 1、图 2）。",
+    "三维模型展示导板与胸廓的相对位置（图 3）；定位 CT 局部图保留轮廓标记，便于对照不同层面的解剖关系（图 4、图 5）。术中导板贴附固定后，经穿刺孔引导穿刺，依深度与回撤刻度逐层布源。",
+    "从计划看剂量分布：团队在治疗计划中查看靶区的剂量覆盖情况，并结合剂量体积直方图评估邻近重要血管的预计受量（图 6，横轴为相对剂量、纵轴为体积百分比，红色曲线对应靶区，橙色和蓝色曲线分别对应主动脉和左肺动脉）。将这两项信息与三维模型对照，有助于临床团队讨论拟定方案时，同时考虑靶区覆盖和周围组织受量。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "3D 打印模板辅助粒子植入的价值，在于把术前计划的进针点、角度与深度固化到与体表贴合的实体导板上，减少术中逐针试穿与路径漂移。共面与非共面模板的对比研究显示，模板辅助有助于提高粒子分布与术前计划的一致性[1]；胸部肿瘤模板辅助植入的准确性研究亦报告了针道与计划偏差的量化评估方法[2]。剂量学上，打印模板材料本身对剂量分布的影响已有专门验证，规划时需将模板在位状态纳入考虑[3]。",
+    "本例的规划把空间与剂量两个视角并置：三维模型和定位 CT 回答病灶与血管的相对位置，剂量体积直方图回答靶区覆盖与血管受量，两者对照供临床团队讨论。原始记录未提供病理诊断、既往治疗、术后剂量验证与随访结果，本例仅作术前规划技术展示，不对疗效作断言。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；内容为医学工程技术交流，不构成诊疗建议。实际诊疗方案由主管医生及医疗机构结合患者情况确定。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "60 岁 / 男性"
+    ],
+    [
+     "部位",
+     "左肺门旁病灶（降主动脉外后方）"
+    ],
+    [
+     "方案",
+     "3D 打印模板辅助 CT 引导下经皮碘-125 粒子植入，6 针同层面进针"
+    ],
+    [
+     "技术路径",
+     "定位 CT 靶区勾画＋胸壁/肺/纵隔三维重建＋个体化穿刺导板（十字定位基准、穿刺孔、深度与回撤刻度）＋剂量体积直方图评估"
+    ],
+    [
+     "缺项",
+     "病理诊断、既往治疗、术后剂量验证、随访"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "二、三维重建与术前规划": [
+   {
+    "url": "/images/news/left-hilum-i125-seed-template-20261230-guide-front.png",
+    "width": 255,
+    "height": 237,
+    "alt": "图 1　穿刺导板正面局部：穿刺孔与十字定位标记"
+   },
+   {
+    "url": "/images/news/left-hilum-i125-seed-template-20261230-guide-back.png",
+    "width": 902,
+    "height": 632,
+    "alt": "图 2　穿刺导板背面：孔位与十字定位标记"
+   },
+   {
+    "url": "/images/news/left-hilum-i125-seed-template-20261230-thorax-guide-3d.png",
+    "width": 206,
+    "height": 143,
+    "alt": "图 3　胸廓与导板的三维透视图（原图局部）"
+   },
+   {
+    "url": "/images/news/left-hilum-i125-seed-template-20261230-ct-plan-1.png",
+    "width": 301,
+    "height": 191,
+    "alt": "图 4　定位 CT 局部视图一：靶区轮廓与邻近血管标记"
+   },
+   {
+    "url": "/images/news/left-hilum-i125-seed-template-20261230-ct-plan-2.png",
+    "width": 299,
+    "height": 190,
+    "alt": "图 5　定位 CT 局部视图二：靶区轮廓与邻近血管标记"
+   },
+   {
+    "url": "/images/news/left-hilum-i125-seed-template-20261230-dvh.png",
+    "width": 794,
+    "height": 499,
+    "alt": "图 6　剂量体积直方图：靶区、主动脉与左肺动脉曲线"
+   }
+  ]
+ }
+},
 ];
