@@ -98,10 +98,11 @@ assert(files.get(routes['/research/inner-mongolia']).includes('201920503726.5'))
 const photoUsage13=new Map();
 for (const f of pages) {
  const html=files.get(f);
- assertAnnualPhotos(f,html);
+ const annualReuse=assertAnnualPhotos(f,html);
  for(const tag of html.matchAll(/<main\b[^>]*>([\s\S]*?)<\/main>/g)) for(const match of tag[1].matchAll(/<img\b[^>]*?\bsrc="\/zy-v6\/(assets\/(?:field|photo)\/[^"]+\.webp)"/g)){
   const key=match[1];
   assert(files.has(key),key);
+  if(annualReuse.has(key))continue;
   assert(!photoUsage13.has(key),'Repeated photo: '+key+' in '+f);
   photoUsage13.set(key,f);
  }

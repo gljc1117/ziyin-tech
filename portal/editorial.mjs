@@ -83,8 +83,11 @@ function render(row,source,reading){
   const h=escape(str(s.heading).replace(/^\s*#{1,6}\s+/u,'')),tag=s.headingLevel===3?'h3':'h2';
   if(h)heads.push('<a href="#s'+i+'">'+h+'</a>');
   const t=grids.get(s.heading);grids.delete(s.heading);
-  return (h?'<'+tag+' id="s'+i+'">'+h+'</'+tag+'>':'')+
-   s.paragraphs.map((p,j)=>'<p>'+escape(publicLabels(p))+'</p>'+(row.paragraphFigures?.[i]?.[j]||'')).join('')+
+  return (row.sectionSeparators?.includes(i)?'<hr>':'')+(h?'<'+tag+' id="s'+i+'">'+h+'</'+tag+'>':'')+
+   s.paragraphs.map((p,j)=>{
+    const text=escape(publicLabels(p));
+    return '<p>'+(row.paragraphStrong?.[i]?.includes(j)?'<strong>'+text+'</strong>':text)+'</p>'+(row.paragraphFigures?.[i]?.[j]||'');
+   }).join('')+
    (s.items?.length?'<ul>'+s.items.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul>':'')+(t?grid(t):'')+
    (row.figures?.[i]||'');
  }).join('')+[...grids.values()].map(grid).join('');
