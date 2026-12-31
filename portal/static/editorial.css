@@ -24,7 +24,7 @@
  .catalog-scroll{display:none}
 }
 .catalog-jump{display:none}
-.inner .prose .annual-retrospective{margin:2em 0 2.5em}
+.inner .prose .annual-retrospective{margin:2em auto 2.5em}
 .inner .prose .annual-retrospective img{display:block;width:100%;height:auto;max-height:none;border-radius:8px}
 .inner .annual-retrospective figcaption a{display:inline-block;font-size:13px;text-underline-offset:3px}
 @media print{.annual-retrospective{break-inside:avoid}}

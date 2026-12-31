@@ -1,130 +1,132 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
 
-// Reviewed for the authorized 2026 retrospective only. Ordinary catalogue images
-// remain excluded. Reuse is attributed to the original public activity/site page.
+// Six individually reviewed source images, published only in this authorized
+// annual edition. No generic catalogue gallery or legacy image tree is copied.
 export const annualId='ziyin-2026-annual-review-20261231';
 export const annualFile='catalog-'+annualId+'.html';
 export const annualPhotos=[
   {
-    "file": "assets/field/xiaogan-visit.webp",
-    "sha256": "74658a5ff2d77e5718e938f6df0affdfc41dbd496e84f3748cdd45e270aafe31",
+    "file": "assets/annual2026/01-xiaogan-pelvis-model.png",
+    "sha256": "81ad9bc4f0bdf9e25c038c9c5b565501758173c975f6de8427f31953a71e9356",
     "section": 0,
     "heading": "",
-    "caption": "孝感市中心医院数智医学与临床转化中心现场交流。",
-    "source": "https://www.chcomct.cn/centers",
-    "sourceLabel": "孝感中心",
+    "afterParagraph": 2,
+    "anchor": "回望2026年，这两项服务让我们更清楚地看到，子殷选择的成长方式，需要怎样的专业能力，也需要怎样的团队。",
+    "caption": "孝感市中心医院复杂骨盆骨折报道中的实体骨盆模型。图源：院方原文配图。",
+    "alt": "孝感市中心医院复杂骨盆骨折报道中的实体骨盆模型。图源：院方原文配图。",
+    "source": "https://www.chcomct.cn/news/xiaogan-pelvis-fracture-surgery-3d-20261215",
+    "sourceLabel": "孝感骨盆模型报道",
     "width": 1080,
-    "height": 796
+    "height": 739
   },
   {
-    "file": "assets/field/tianjin-spine.webp",
-    "sha256": "1e553de3417c99ef31e762c707ce61fedcb4bca0e0528424c215b83f4e50998a",
+    "file": "assets/annual2026/02-xiaogan-pelvis-reconstruction.png",
+    "sha256": "7de1faf2e4650de5650388990473b64ca5a12213a0740795256c66776cfc2eba",
     "section": 1,
-    "heading": "把临床问题听明白，把工程工作做扎实",
-    "caption": "2026年12月，天津市天津医院脊柱外科一病区医学3D打印服务交流。",
-    "source": "https://www.chcomct.cn/news/tianjin-hospital-spine-ward1-20261216",
-    "sourceLabel": "天津医院",
-    "width": 885,
-    "height": 435
+    "heading": "一份骨盆模型，怎样参与术前准备",
+    "afterParagraph": 2,
+    "anchor": "依托医院与子殷共建的数智医学与临床转化中心，子殷工程团队根据两名患者各自的CT影像开展骨盆三维建模，分别制作等比例实体模型，并为模拟复位提供技术支持。医院骨科团队负责临床评估和手术方案判断。",
+    "caption": "孝感骨盆骨折数字化三维重建图，分色呈现骨性结构与骨块关系。图源：院方原文配图。",
+    "alt": "孝感骨盆骨折数字化三维重建图，分色呈现骨性结构与骨块关系。图源：院方原文配图。",
+    "source": "https://www.chcomct.cn/news/xiaogan-pelvis-fracture-surgery-3d-20261215",
+    "sourceLabel": "孝感骨盆模型报道",
+    "width": 538,
+    "height": 496
   },
   {
-    "file": "assets/field/henan-visit.webp",
-    "sha256": "94bb9ac7cf6b5548ef653a0c74b34f17bbc77215f1f3dba3447df2671dbf1b91",
+    "file": "assets/annual2026/03-xiaogan-lung-guide.jpeg",
+    "sha256": "38508e7a5e79596361d17e7d5763607701155c5cb4d3e0355657012596bb14d2",
     "section": 2,
-    "heading": "让院内中心成为持续服务的支点",
-    "caption": "河南中医药大学第一附属医院，专项协调会后参观中心。",
-    "source": "https://www.chcomct.cn/centers/henan",
-    "sourceLabel": "河南中医一附院",
-    "width": 1440,
-    "height": 1080
-  },
-  {
-    "file": "assets/field/guangyuan-meeting.webp",
-    "sha256": "1a8f051802f5ddb85230238f4cdabc102a6cc1420c77b89c92302925cfc0008d",
-    "section": 2,
-    "heading": "让院内中心成为持续服务的支点",
-    "caption": "2026年12月，广元市第一人民医院中心启动会上介绍临床技术服务。",
-    "source": "https://www.chcomct.cn/news/guangyuan-first-hospital-center-launch-20261217",
-    "sourceLabel": "广元一院",
-    "width": 1440,
-    "height": 810
-  },
-  {
-    "file": "assets/field/inner-mongolia-visit.webp",
-    "sha256": "e694a69f3f86590148ef332bf59043976f67f96c9a0469ce5998cb1948bfebc6",
-    "section": 5,
-    "heading": "从临床问题出发，把研究做扎实",
-    "caption": "内蒙古医科大学第二附属医院专家团赴沪交流，子殷代表参与。",
-    "source": "https://www.chcomct.cn/centers/inner-mongolia",
-    "sourceLabel": "内蒙古医科大学第二附属医院专家团赴沪交流",
+    "heading": "一块肺穿刺导板，怎样连接规划与操作",
+    "afterParagraph": 2,
+    "anchor": "据院方记录，团队基于影像重建肺部及相关胸廓结构，在三维环境中分析空间关系，规划进针方向与深度，再据此设计、打印个体化穿刺导板。导板与体表定位标记配合，将术前规划中的部分空间信息转化为实体定位参考。",
+    "caption": "孝感肺穿刺案例中的体表标记与个体化导板对应。图内角度比较为原稿个案经验描述，不代表比较研究结论。图源：院方原文配图。",
+    "alt": "孝感肺穿刺案例中的体表标记与个体化导板对应。图内角度比较为原稿个案经验描述，不代表比较研究结论。图源：院方原文配图。",
+    "source": "https://www.chcomct.cn/news/xiaogan-lung-biopsy-3d-guide-20260915",
+    "sourceLabel": "孝感肺穿刺报道",
     "width": 1080,
-    "height": 404
+    "height": 564
   },
   {
-    "file": "assets/field/shanghai-shop.webp",
-    "sha256": "e1beffe39734287a5c93c039ce5e93f04babba86d6cd5694ba15a36f877bdda9",
+    "file": "assets/annual2026/04-xiaogan-guide-demonstration.jpg",
+    "sha256": "446d57772327c2561d203768c6743782273a835007cd178e73a28b0b0db62592",
+    "section": 2,
+    "heading": "一块肺穿刺导板，怎样连接规划与操作",
+    "afterParagraph": 5,
+    "anchor": "同年11月，孝感医院团队在湖北省医学会呼吸病学分会学术年会上分享共建中心的导板应用，并通过现场连线展示。日常服务由此进入专业交流，接受更多临床意见。",
+    "caption": "2026年11月呼吸病学年会现场连线中，术者展示个体化穿刺定位导板。图源：年会交流记录。",
+    "alt": "2026年11月呼吸病学年会现场连线中，术者展示个体化穿刺定位导板。图源：年会交流记录。",
+    "source": "https://www.chcomct.cn/news/xiaogan-respiratory-meeting-3d-guide-20261114",
+    "sourceLabel": "孝感呼吸病学年会报道",
+    "width": 960,
+    "height": 544
+  },
+  {
+    "file": "assets/annual2026/05-guangyuan-gyn-model-discussion.jpg",
+    "sha256": "5d80dcfde441a0d681d9c4195dbce20296f5a0c856362736a04dcbc8be171da4",
     "section": 4,
-    "heading": "让产品有明确边界，让研发接受真实问题的检验",
-    "caption": "上海子殷松江研发中心设备间实景。",
-    "source": "https://www.chcomct.cn/about/shanghai",
-    "sourceLabel": "上海研发中心",
-    "width": 1441,
-    "height": 1080
+    "heading": "团队的成长，发生在一次次具体交接中",
+    "afterParagraph": 2,
+    "anchor": "12月23日，广元驻点团队走进妇科开展病例示例交流。医生拿起实体模型讨论其使用方式。对运营和工程同事而言，这类交流提供了了解需求的机会：对方关注哪些结构，准备在哪个环节使用，现有表达是否容易理解。把这些问题带回日常服务，才能让交流产生后续价值。",
+    "caption": "广元市第一人民医院妇科交流中，医生拿起实体模型，与子殷驻点工程师沟通需求。",
+    "alt": "广元市第一人民医院妇科交流中，医生拿起实体模型，与子殷驻点工程师沟通需求。",
+    "source": "https://www.chcomct.cn/news/guangyuan-gynecology-department-3d-printing-20261223",
+    "sourceLabel": "广元妇科交流报道",
+    "width": 1600,
+    "height": 900
   },
   {
-    "file": "assets/field/sixth-meeting.webp",
-    "sha256": "ce2b70b29abc5cb0ebdbe593a14714b62dd501be2a1b85ecd557172463fc2998",
+    "file": "assets/annual2026/06-xiaogan-workflow-presentation.jpg",
+    "sha256": "86fb7f50d04973168f5eda82af303882ffc57c8a189d565287a1634b3de3901e",
     "section": 5,
-    "heading": "从临床问题出发，把研究做扎实",
-    "caption": "2026年上海六院足踝外科专科联盟第三次会议暨足踝联盟学术研讨会现场。",
-    "source": "https://www.chcomct.cn/news/calcai-shanghai-sixth-foot-ankle-alliance-2026",
-    "sourceLabel": "上海六院足踝联盟",
-    "width": 1440,
-    "height": 959
-  },
-  {
-    "file": "assets/field/xinxiang-forum.webp",
-    "sha256": "5ec8ba661698a9046f7da66f4847b6cdaf30f3421d0456283e59aa316f5e92f8",
-    "section": 6,
-    "heading": "为下一阶段的发展，补足组织与人才基础",
-    "caption": "2026年12月，新乡学院校企对接活动，子殷团队进行项目汇报。",
-    "source": "https://www.chcomct.cn/about/shanghai",
-    "sourceLabel": "新乡校企对接",
-    "width": 1560,
-    "height": 722
+    "heading": "让一线的问题，成为研发的具体任务",
+    "afterParagraph": 1,
+    "anchor": "对于医学工程，模型生成之后仍有许多工作需要完成：关键结构是否便于检查，工程师能否修正，修订是否正确保存，再次打开工程时能否继续核对。随着服务持续开展，这些环节的重要性会越来越清楚。",
+    "caption": "2026年11月呼吸病学年会报告中的技术流程说明：三维重建、模型优化、医学确认，再形成数字模型与打印模板。",
+    "alt": "2026年11月呼吸病学年会报告中的技术流程说明：三维重建、模型优化、医学确认，再形成数字模型与打印模板。",
+    "source": "https://www.chcomct.cn/news/xiaogan-respiratory-meeting-3d-guide-20261114",
+    "sourceLabel": "孝感呼吸病学年会报道",
+    "width": 1080,
+    "height": 810
   }
 ];
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;')
  .replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 function figure(photo){
- return '<figure class="field-shot annual-retrospective"><img src="/zy-v6/'+photo.file+
-  '" width="'+photo.width+'" height="'+photo.height+'" alt="'+escape(photo.caption)+
+ return '<figure class="field-shot annual-retrospective" style="max-width:'+photo.width+'px"><img src="/zy-v6/'+photo.file+
+  '" width="'+photo.width+'" height="'+photo.height+'" alt="'+escape(photo.alt)+
   '" loading="'+(photo.section===0?'eager':'lazy')+'" decoding="async">'+
   '<figcaption><span>'+escape(photo.caption)+' <a href="'+escape(photo.source)+
   '">照片来源：'+escape(photo.sourceLabel)+'</a></span></figcaption></figure>';
 }
-export function projectAnnualReview(row,files){
+export function projectAnnualReview(row,files,read=file=>readFileSync(new URL('./static/'+file,import.meta.url))){
  if(row.a.id!==annualId)return row;
- const figures=[];
+ const paragraphFigures={};
  for(const photo of annualPhotos){
   assert.equal(row.a.sections[photo.section]?.heading,photo.heading,'Annual photo section changed');
-  const bytes=files.get(photo.file);
-  assert(bytes,'Missing reviewed annual photograph: '+photo.file);
-  assert.equal(createHash('sha256').update(bytes).digest('hex'),photo.sha256,'Annual photograph changed: '+photo.file);
-  figures[photo.section]=(figures[photo.section]||'')+figure(photo);
+  assert.equal(row.a.sections[photo.section]?.paragraphs[photo.afterParagraph],photo.anchor,'Annual photo paragraph changed');
+  assert(/^assets\/annual2026\/[\w-]+\.(?:png|jpe?g)$/.test(photo.file),'Unexpected annual asset path');
+  // Read only these six originals; never depend on a previous build's public/.
+  const bytes=read(photo.file);
+  assert.equal(hash(bytes),photo.sha256,'Annual photograph changed: '+photo.file);
+  if(files.has(photo.file))assert.equal(hash(files.get(photo.file)),photo.sha256,'Conflicting annual photograph');
+  files.set(photo.file,bytes);
+  paragraphFigures[photo.section]??={};
+  assert(!paragraphFigures[photo.section][photo.afterParagraph],'Duplicate annual photo placement');
+  paragraphFigures[photo.section][photo.afterParagraph]=figure(photo);
  }
- return {...row,figures,annualCover:annualPhotos[0]};
+ return {...row,paragraphFigures,annualCover:annualPhotos[0]};
 }
-// Cross-page reuse is only granted to this page, these exact eight photographs
-// and their reviewed captions/source links. Same-page duplicates are rejected.
-export function annualPhotoReuse(file,html){
- if(file!==annualFile)return new Set();
- const used=[...html.matchAll(/<img\b[^>]*?\bsrc="\/zy-v6\/(assets\/(?:field|photo)\/[^"]+\.webp)"/g)].map(m=>m[1]);
+export function assertAnnualPhotos(file,html){
+ if(file!==annualFile)return;
+ const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]||html;
+ const used=[...main.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(used.length,annualPhotos.length,'Annual photograph count changed');
  assert.equal(new Set(used).size,used.length,'Duplicate annual photograph');
  for(const photo of annualPhotos){
-  assert(used.includes(photo.file)&&html.includes(figure(photo)),'Annual photograph/source caption changed: '+photo.file);
+  assert(used.includes('/zy-v6/'+photo.file)&&html.includes(figure(photo)),'Annual photograph/source caption changed: '+photo.file);
  }
- return new Set(used);
 }

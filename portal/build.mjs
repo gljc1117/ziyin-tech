@@ -2,7 +2,7 @@ import {addPathways} from './pathways.mjs';
 import {buildLibrary} from './library.mjs';
 import {publicCatalog} from './catalog-source.mjs';
 import {syncEditorial} from './editorial.mjs';
-import {annualPhotoReuse} from './annual-2026.mjs';
+import {assertAnnualPhotos} from './annual-2026.mjs';
 import {projectGuangyuan, connectGuangyuan} from './guangyuan.mjs';
 import {buildGuide} from './guide.mjs';
 import {addPlaces} from './places.mjs';
@@ -31,6 +31,9 @@ for(const {parts,count,sha256} of Object.values(manifest)) {
   }
 }
 for(const f of fs.readdirSync('portal/static')) {
+  // The annual projection reads its six pinned originals from this directory.
+  // No other nested static assets are automatically published.
+  if(f==='assets'){assert(fs.statSync('portal/static/assets').isDirectory());continue;}
   assert(/^[\w-]+\.(css|js)$/.test(f));
   files.set(f,read('static/'+f));
 }
@@ -95,11 +98,10 @@ assert(files.get(routes['/research/inner-mongolia']).includes('201920503726.5'))
 const photoUsage13=new Map();
 for (const f of pages) {
  const html=files.get(f);
- const annualReuse=annualPhotoReuse(f,html);
+ assertAnnualPhotos(f,html);
  for(const tag of html.matchAll(/<main\b[^>]*>([\s\S]*?)<\/main>/g)) for(const match of tag[1].matchAll(/<img\b[^>]*?\bsrc="\/zy-v6\/(assets\/(?:field|photo)\/[^"]+\.webp)"/g)){
   const key=match[1];
   assert(files.has(key),key);
-  if(annualReuse.has(key))continue;
   assert(!photoUsage13.has(key),'Repeated photo: '+key+' in '+f);
   photoUsage13.set(key,f);
  }
