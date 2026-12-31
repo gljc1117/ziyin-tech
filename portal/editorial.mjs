@@ -84,7 +84,7 @@ function render(row,source,reading){
   if(h)heads.push('<a href="#s'+i+'">'+h+'</a>');
   const t=grids.get(s.heading);grids.delete(s.heading);
   return (h?'<'+tag+' id="s'+i+'">'+h+'</'+tag+'>':'')+
-   s.paragraphs.map(p=>'<p>'+escape(publicLabels(p))+'</p>').join('')+
+   s.paragraphs.map((p,j)=>'<p>'+escape(publicLabels(p))+'</p>'+(row.paragraphFigures?.[i]?.[j]||'')).join('')+
    (s.items?.length?'<ul>'+s.items.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul>':'')+(t?grid(t):'')+
    (row.figures?.[i]||'');
  }).join('')+[...grids.values()].map(grid).join('');
