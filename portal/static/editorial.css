@@ -24,6 +24,10 @@
  .catalog-scroll{display:none}
 }
 .catalog-jump{display:none}
+.inner .prose .annual-retrospective{margin:2em 0 2.5em}
+.inner .prose .annual-retrospective img{display:block;width:100%;height:auto;max-height:none;border-radius:8px}
+.inner .annual-retrospective figcaption a{display:inline-block;font-size:13px;text-underline-offset:3px}
+@media print{.annual-retrospective{break-inside:avoid}}
 .gy-gallery{display:grid;gap:clamp(12px,1.35vw,22px);align-items:start;margin:1.3em 0 2em}
 .gy-ct{grid-template-columns:repeat(3,minmax(0,1fr))}
 .gy-pair{grid-template-columns:repeat(2,minmax(0,1fr))}

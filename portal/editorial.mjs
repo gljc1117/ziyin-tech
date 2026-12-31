@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {annualId,projectAnnualReview} from './annual-2026.mjs';
 
 // All surfaces use the very same public projection. Never copy the raw catalogue,
 // operational notes, cover images, files or case profiles into public/ or JSON.
@@ -43,7 +44,9 @@ export function candidates({articles,dates,canDisplayNews},routes,now){
   const channel=category==='学术观点'?'子殷洞察':['合作动态','技术进展','学术动态','视频科普','项目实践'].includes(category)?'项目实践':'企业动态';
   results.set(a.id,{a,by,category,channel,date:date.replaceAll('-','.'),path:pathOf(a.id)});
  }
- const rows=[...results.values()].sort((x,y)=>y.date.localeCompare(x.date)||x.path.localeCompare(y.path));
+ // Feature the year-end report among same-day entries; later dates still lead.
+ const rows=[...results.values()].sort((x,y)=>y.date.localeCompare(x.date)||
+  Number(y.a.id===annualId)-Number(x.a.id===annualId)||x.path.localeCompare(y.path));
  return {rows,counts};
 }
 function reference(r){
@@ -70,6 +73,11 @@ const lead=a=>publicLabels(a.summary);
 function render(row,source,reading){
  const {a,path,category,date,by}=row;
  const title=escape(a.title),summary=escape(lead(a));
+ const annualSocial=row.annualCover?`<meta property="og:type" content="article">
+ <meta property="og:title" content="${title}"><meta property="og:description" content="${summary}">
+ <meta property="og:url" content="${domain}${path}"><meta property="og:image" content="${domain}/zy-v6/${row.annualCover.file}">
+ <meta property="og:image:width" content="${row.annualCover.width}"><meta property="og:image:height" content="${row.annualCover.height}">
+ <meta property="og:image:alt" content="${escape(row.annualCover.caption)}"><meta property="article:published_time" content="${escape(a.sourcePublishedAt)}">`:'';
  const heads=[],grids=new Map(Object.entries(a.sectionTables||{}));
  const sections=a.sections.map((s,i)=>{
   const h=escape(str(s.heading).replace(/^\s*#{1,6}\s+/u,'')),tag=s.headingLevel===3?'h3':'h2';
@@ -97,7 +105,7 @@ function render(row,source,reading){
  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
  <link rel="canonical" href="${domain}${path}"><script src="/zy-v6/entry.js"></script>
  <meta name="theme-color" content="#041728"><meta name="description" content="${escape(Array.from(lead(a)||a.title).slice(0,155).join(''))}">
- <title>${title}｜子殷科技</title><link rel="stylesheet" href="/zy-v6/editorial.css">${top}
+ <title>${title}｜子殷科技</title>${annualSocial}<link rel="stylesheet" href="/zy-v6/editorial.css">${top}
  <main id="main" tabindex="-1" class="inner articlepage"><section class="headline wrap">
  <div class="crumbs"><a href="/">首页</a><i>/</i><a href="/news">全部文章</a><i>/</i><span>${escape(category)}</span></div>
  <h1>${title}</h1><div class="by"><time>${date}</time><span>${escape(by)}</span></div>
@@ -126,7 +134,7 @@ export function syncEditorial(files,routes,source,reading,now=new Date(Date.now(
  for(const row of rows){
   const {path,a}=row,file='catalog-'+a.id+'.html';
   assert(!files.has(file));
-  const {page,text}=render(row,source,reading);
+  const {page,text}=render(projectAnnualReview(row,files),source,reading);
   files.set(file,page);added[path]=file;
   index.push(';window.siteText['+JSON.stringify(path)+']='+JSON.stringify(text)+';');
  }

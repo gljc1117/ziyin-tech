@@ -1,3 +1,4 @@
+import { ZIYIN_2026_ANNUAL_REVIEW } from "./ziyin-2026-annual-review-20261231";
 import { MEDICAL_ENGINEERING_KNEE_REPLACEMENT_05 } from "./yuxiutongxin-medical-engineering-knee-replacement-05-20261229";
 import { LET_ME_SEE_MY_OWN_BONES_20261224 } from "./let-me-see-my-own-bones-20261224";
 import { IN_HOUSE_3D_VSP_GUIDE_VERIFICATION_20261225 } from "./in-house-3d-vsp-guide-verification-20261225";
@@ -203,6 +204,7 @@ export type CompanyNewsArticle = Omit<EditorialArticle, "caseProfile"> & {
 };
 
 export const COMPANY_NEWS_ARTICLES: CompanyNewsArticle[] = [
+  ZIYIN_2026_ANNUAL_REVIEW,
   MEDICAL_ENGINEERING_KNEE_REPLACEMENT_05,
   LET_ME_SEE_MY_OWN_BONES_20261224,
   IN_HOUSE_3D_VSP_GUIDE_VERIFICATION_20261225,
