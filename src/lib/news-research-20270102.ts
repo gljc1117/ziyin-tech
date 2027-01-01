@@ -519,4 +519,199 @@ export const NEWS_RESEARCH_20270102: CompanyNewsArticle[] = [
   }
  ]
 },
+{
+ "category": "临床案例",
+ "numberedReferences": true,
+ "sourceAttribution": "子殷科技临床案例 · 三维重建与术前规划。本文为单病例技术应用记录，病例信息已经脱敏处理（不含姓名、住院号、就诊日期与医院名称），文中图片取自病例总结文档并经脱敏检查，带姓名、医院名称或具体日期标识的图片已剔除不用；内容为医学工程技术交流，不构成诊疗建议。",
+ "eventDate": "2026-12-30",
+ "dateLabel": "2027年1月2日 · 臧文旭 · 子殷科技 · 临床案例",
+ "sourcePublishedAt": "2027-01-02",
+ "id": "left-total-hip-arthroplasty-planning-20270102",
+ "title": "左髋全髋关节置换：骨盆正位校正、假体型号量化选择与臼杯覆盖率模拟的数字化术前规划一例",
+ "sourceTitle": "左髋全髋关节置换：骨盆正位校正、假体型号量化选择与臼杯覆盖率模拟的数字化术前规划一例",
+ "summary": "58 岁女性左髋全髋关节置换术前数字化规划一例。以薄层 CT 为基础重建骨盆及左侧股骨近端，规划围绕两个问题展开：髋臼杯放置后能获得怎样的骨性覆盖，股骨柄与近端髓腔是否匹配。结合冠状位、轴位、矢状位影像与三维模型对照空间关系，以耻骨联合和骶骨中线校正骨盆正位，在统一参考平面上测量髋臼与股骨头径线、偏心距与颈干角，沿股骨近端比较多个层面的髓腔横径；模拟髋臼杯与股骨柄置入，核对臼杯覆盖、柄体与髓腔匹配、截骨线位置与模拟置入后的偏心距，拟定假体型号并预留备选型号。本例为单病例技术应用记录；原始记录未提供诊断与病因、假体品牌与具体型号、手术实施情况与随访结果，文中已标注缺项；图中测量线保留以说明方法，具体读数已隐去；病例信息已经脱敏处理。",
+ "referenceNote": "资料核验截至 2026 年 12 月 31 日，按作者修改后的病例总结文档重新成稿。年龄、性别与规划路径来自总结文档；总结文档内嵌 14 图逐张脱敏检查，均无姓名、编号、日期与医院标识，测量读数已按总结文档口径隐去，全部刊用并按上下文归入对应章节。诊断与病因、既往治疗、假体品牌与股骨柄具体型号、手术实施情况与随访结果原始记录未提供，文中标注缺项，未作推测性填充。参考文献出处与 DOI 已逐条核对。",
+ "cover": {
+  "url": "/images/news/left-total-hip-arthroplasty-planning-20261231.svg",
+  "width": 1200,
+  "height": 630,
+  "alt": "原创示意：左髋全髋关节置换：骨盆正位校正、假体型号量化选择与臼杯覆盖率模拟的数字化术前规划一例。图示为本文框架。"
+ },
+ "gallery": [],
+ "status": "approved",
+ "references": [
+  {
+   "title": "Moralidou M, Di Laura A, Henckel J, Hothi H, Hart AJ. Three-dimensional pre-operative planning of primary hip arthroplasty: a systematic literature review. EFORT Open Rev. 2020;5(12):845-855. DOI: 10.1302/2058-5241.5.200046",
+   "url": "https://doi.org/10.1302/2058-5241.5.200046",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Crutcher JP, Hameed D, Dubin J, Mont MA. Comparison of three-versus two-dimensional pre-operative planning for total hip arthroplasty. J Orthop. 2024;47:100-105. DOI: 10.1016/j.jor.2023.11.001",
+   "url": "https://doi.org/10.1016/j.jor.2023.11.001",
+   "verification": "search_summary"
+  },
+  {
+   "title": "Crone TP, Cornelissen BMW, Van Oldenrijk J, Bos PK, Veltman ES. Intraoperative application of three-dimensional printed guides in total hip arthroplasty: a systematic review. World J Orthop. 2024;15(7):660-667. DOI: 10.5312/wjo.v15.i7.660",
+   "url": "https://doi.org/10.5312/wjo.v15.i7.660",
+   "verification": "search_summary"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "病例要点",
+   "paragraphs": [
+    "58 岁女性，左髋行全髋关节置换术前数字化规划。薄层 CT 重建骨盆与左侧股骨近端，校正骨盆正位后测量髋臼与股骨头径线、偏心距、颈干角及股骨近端多层面髓腔横径；模拟髋臼杯与股骨柄置入，核对臼杯骨性覆盖、柄体与髓腔匹配、截骨线与模拟置入后偏心距，拟定假体型号并预留备选型号。"
+   ]
+  },
+  {
+   "heading": "一、病例与难点",
+   "paragraphs": [
+    "本例为 58 岁女性，左髋拟行全髋关节置换，术前行数字化规划。规划围绕两个问题展开：髋臼杯放置后能获得怎样的骨性覆盖，以及股骨柄与近端髓腔是否匹配。骨盆在扫描时的旋转与倾斜会扭曲径线与角度读数，髋臼、股骨头与髓腔的真实形态也难以仅凭二维层面逐一对应。原始记录未提供诊断与病因、既往治疗情况，文中标注缺项。"
+   ]
+  },
+  {
+   "heading": "二、三维重建与术前规划",
+   "paragraphs": [
+    "从断层影像到三维模型：结合冠状位、轴位和矢状位影像观察左髋（图 1–图 3），再从正面和侧面对照髋臼、股骨头及股骨近端的空间关系（图 4、图 5）。",
+    "骨盆定位与股骨测量：以耻骨联合和骶骨中线为参照校正骨盆正位（图 6）。在统一的参考平面上测量髋臼和股骨头的上下径、前后径（图 7），并以股骨头旋转中心和股骨干轴线为参照评估偏心距与颈干角（图 8）。沿股骨近端比较粗隆下缘、小转子及其下方多个层面的髓腔横径，观察髓腔由近端向远端的形态变化，为股骨柄选型提供依据（图 9）。",
+    "髋臼杯位置与股骨柄匹配：在多个 CT 平面上对照髋臼杯的模拟轮廓（图 10），再从三维视角观察臼杯朝向及其与骨性髋臼的覆盖关系（图 11）。股骨侧结合髓腔形态模拟股骨柄置入，从不同方向观察柄体与髓腔的匹配情况，据此拟定假体型号并预留备选型号（图 12）。",
+    "截骨位置与偏心距复核：在股骨后侧观上，以小转子为解剖标志核对计划截骨线的位置（图 13）。随后在假体模拟置入模型上复核股骨头旋转中心与股骨干轴线的关系（图 14）；本例模拟置入后的股骨偏心距较术前增大，该变化用于比较术前方案中的假体位置与原有解剖关系，供临床团队复核。"
+   ]
+  },
+  {
+   "heading": "讨论",
+   "paragraphs": [
+    "三维术前规划在初次全髋置换中的价值，首先在于把假体型号、位置与方位在术前定量化：系统综述汇总的规划与实际值平均差，腿长与偏心距约 1 mm、旋转中心约 2 mm，股骨柄与臼杯型号预测准确率在不同研究中分别为 34%–100% 与 41%–100%，差异与规划工具和执行方式有关[1]。与二维模板相比，CT 三维规划在髋臼型号预测上优势明显——290 例初次全髋置换的前瞻性对比中，三维规划髋臼型号准确率 99.7%，二维仅 39%，股骨侧型号与股骨偏心距的规划亦更可靠[2]。在三维模型基础上进一步使用 3D 打印导板与患者特异性器械的系统综述（8 项研究、236 髋）显示，其有助于改善臼杯定位与术前杯号规划[3]。",
+    "本例的技术路径是先校正骨盆正位、再在统一坐标系下完成径线、偏心距、颈干角与髓腔横径的测量，最后以臼杯覆盖、柄体匹配、截骨线与偏心距复核收口。原始记录未提供诊断与病因、假体品牌与具体型号、手术实施情况与随访结果，本文仅展示个体化术前规划，不对手术效果作断言。"
+   ]
+  },
+  {
+   "heading": "声明",
+   "paragraphs": [
+    "本文为单病例技术应用记录，病例信息已经脱敏处理，不含姓名、住院号、就诊日期与医院名称；图中测量线保留以说明测量方法，具体读数已隐去。内容为医学工程技术交流，不构成诊疗建议，实际诊疗方案由主管医生结合患者情况确定。"
+   ]
+  }
+ ],
+ "sectionTables": {
+  "病例要点": {
+   "caption": "病例要点",
+   "columns": [
+    "项目",
+    "内容"
+   ],
+   "rows": [
+    [
+     "年龄/性别",
+     "58 岁 / 女性"
+    ],
+    [
+     "部位与术式",
+     "左髋，全髋关节置换术前数字化规划"
+    ],
+    [
+     "规划问题",
+     "髋臼杯骨性覆盖；股骨柄与近端髓腔匹配"
+    ],
+    [
+     "技术路径",
+     "薄层 CT 三维重建＋骨盆正位校正＋径线/偏心距/颈干角/髓腔横径测量＋假体模拟置入与覆盖、匹配、截骨线、偏心距复核"
+    ],
+    [
+     "缺项",
+     "诊断与病因、既往治疗、假体品牌与具体型号、手术实施情况、随访"
+    ]
+   ]
+  }
+ },
+ "sectionImages": {
+  "一、病例与难点": [
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-ct-coronal.png",
+    "width": 441,
+    "height": 377,
+    "alt": "图 1　左髋冠状位 CT"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-ct-axial.png",
+    "width": 441,
+    "height": 330,
+    "alt": "图 2　左髋轴位 CT"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-ct-sagittal.png",
+    "width": 306,
+    "height": 363,
+    "alt": "图 3　左髋矢状位 CT"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-model-front.png",
+    "width": 644,
+    "height": 599,
+    "alt": "图 4　左髋三维模型正面观"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-model-left.png",
+    "width": 543,
+    "height": 596,
+    "alt": "图 5　左髋三维模型左侧观"
+   }
+  ],
+  "二、三维重建与术前规划": [
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-pelvis-alignment.png",
+    "width": 675,
+    "height": 516,
+    "alt": "图 6　校正骨盆正位的参考线"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-head-acetabulum-size.png",
+    "width": 945,
+    "height": 660,
+    "alt": "图 7　股骨头与髋臼径线测量（读数已隐去）"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-offset-neckshaft.png",
+    "width": 690,
+    "height": 669,
+    "alt": "图 8　左股骨偏心距与颈干角测量（读数已隐去）"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-canal-measurement.png",
+    "width": 510,
+    "height": 684,
+    "alt": "图 9　股骨近端不同层面的髓腔横径（读数已隐去）"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-cup-simulation.png",
+    "width": 542,
+    "height": 568,
+    "alt": "图 10　多平面影像与髋臼杯模拟位置"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-cup-coverage.png",
+    "width": 960,
+    "height": 665,
+    "alt": "图 11　髋臼杯与骨性髋臼的覆盖关系"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-stem-simulation.png",
+    "width": 735,
+    "height": 690,
+    "alt": "图 12　股骨柄在髓腔内的模拟位置"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-osteotomy-line.png",
+    "width": 423,
+    "height": 678,
+    "alt": "图 13　后侧观的截骨线与小转子位置关系"
+   },
+   {
+    "url": "/images/news/left-total-hip-arthroplasty-planning-20261231-postop-offset.png",
+    "width": 677,
+    "height": 687,
+    "alt": "图 14　模拟置入后的股骨偏心距（读数已隐去）"
+   }
+  ]
+ }
+},
 ];
