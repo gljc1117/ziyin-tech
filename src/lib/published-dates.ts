@@ -2,6 +2,7 @@
 // 由仓库提交历史回填：文章 id 首次出现的提交日期。列表按发布日期排序、展示发布日期时以此为准；
 // 未收录的 id 由 published-news.ts 按 id 尾部日期后缀、来源日期、事件日期依次兜底。
 export const PUBLISHED_DATES: Record<string, string> = {
+  "multiscale-curvature-fracture-validation-protocol-20270102": "2027-01-02",
   "3d-printing-hospital-daily-use-20261117": "2026-11-17",
   "3d-titanium-cage-fusion-evidence-20261113": "2026-11-13",
   "a2z-omni-triage-fda-clearance-20261120": "2026-11-20",
