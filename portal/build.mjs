@@ -157,6 +157,12 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   const qr='images/company/wechat-official.png';
   fs.mkdirSync('public/images/company',{recursive:true});
   fs.copyFileSync(join(tmp,qr),join('public',qr));
+  // News article images are actively referenced by src/lib articles
+  // (/images/news/...); quarantining them 404s every article figure.
+  // Keep the rest of the legacy image tree quarantined.
+  if(fs.existsSync(join(tmp,'images/news'))) {
+    fs.cpSync(join(tmp,'images/news'),'public/images/news',{recursive:true});
+  }
 }
 console.log('Ziyin V21 | '+pages.size+' public pages | '+files.size+' verified files');
 
