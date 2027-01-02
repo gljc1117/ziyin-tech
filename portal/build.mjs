@@ -159,9 +159,13 @@ if(process.env.VERCEL==='1' && fs.existsSync('public/images')) {
   fs.copyFileSync(join(tmp,qr),join('public',qr));
   // News article images are actively referenced by src/lib articles
   // (/images/news/...); quarantining them 404s every article figure.
-  // Keep the rest of the legacy image tree quarantined.
-  if(fs.existsSync(join(tmp,'images/news'))) {
-    fs.cpSync(join(tmp,'images/news'),'public/images/news',{recursive:true});
+  // about/editorial/si/products/demos are likewise referenced by live
+  // pages (34 images, verified 2027-01-02); restore those too.
+  // Keep the rest (cases, company extras) quarantined.
+  for(const dir of ['news','about','editorial','si','products','demos']) {
+    if(fs.existsSync(join(tmp,'images/'+dir))) {
+      fs.cpSync(join(tmp,'images/'+dir),'public/images/'+dir,{recursive:true});
+    }
   }
 }
 console.log('Ziyin V21 | '+pages.size+' public pages | '+files.size+' verified files');
